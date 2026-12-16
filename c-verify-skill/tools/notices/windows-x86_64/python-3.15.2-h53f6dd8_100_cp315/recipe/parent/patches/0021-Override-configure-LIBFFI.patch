@@ -1,0 +1,22 @@
+From f69e684cd2027f789e7e0fe00911f11ec270b832 Mon Sep 17 00:00:00 2001
+From: "Uwe L. Korn" <uwe.korn@quantco.com>
+Date: Tue, 5 Sep 2023 21:51:31 +0200
+Subject: [PATCH 21/28] Override configure LIBFFI
+
+---
+ configure | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/configure b/configure
+index ac58bc5..a800960 100755
+--- a/configure
++++ b/configure
+@@ -15959,7 +15959,7 @@ if test "x$ac_cv_lib_ffi_ffi_call" = xyes
+ then :
+ 
+                 have_libffi=yes
+-        LIBFFI_CFLAGS=${LIBFFI_CFLAGS-"-I${SDKROOT}/usr/include/ffi -DUSING_APPLE_OS_LIBFFI=1"}
++        LIBFFI_CFLAGS=${LIBFFI_CFLAGS-"-I${PREFIX}/include -DUSING_APPLE_OS_LIBFFI=0"}
+         LIBFFI_LIBS=${LIBFFI_LIBS-"-lffi"}
+ 
+ fi

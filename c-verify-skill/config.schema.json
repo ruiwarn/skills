@@ -1,71 +1,121 @@
 {
-    "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "C Verify Skill Configuration",
-    "description": "C/C++ 静态分析工具配置文件架构",
-    "type": "object",
-    "properties": {
-        "$schema": {
-            "type": "string",
-            "description": "JSON Schema 引用"
-        },
-        "_comment": {
-            "type": "string",
-            "description": "配置文件说明"
-        },
-        "clang_tidy_checks": {
-            "type": "string",
-            "description": "clang-tidy 检查规则，逗号分隔",
-            "default": "bugprone-*,clang-analyzer-*",
-            "examples": [
-                "bugprone-*,clang-analyzer-*",
-                "bugprone-*,clang-analyzer-*,modernize-*",
-                "-*,bugprone-*"
-            ]
-        },
-        "header_filter": {
-            "type": "string",
-            "description": "clang-tidy 头文件过滤正则表达式",
-            "examples": [
-                "^.*/code/.*",
-                "^.*/Project/.*"
-            ]
-        },
-        "ignore_checks": {
-            "type": "array",
-            "description": "忽略的检查项列表（部分匹配）",
-            "items": {
-                "type": "string"
-            },
-            "examples": [
-                ["bugprone-reserved-identifier", "easily-swappable-parameters"]
-            ]
-        },
-        "exclude_directories": {
-            "type": "array",
-            "description": "排除的目录列表",
-            "items": {
-                "type": "string"
-            },
-            "default": ["drivers/", "Output/"]
-        },
-        "severity_mapping": {
-            "type": "object",
-            "description": "严重程度映射配置",
-            "properties": {
-                "error": {
-                    "type": "array",
-                    "items": { "type": "string" }
-                },
-                "warning": {
-                    "type": "array",
-                    "items": { "type": "string" }
-                },
-                "info": {
-                    "type": "array",
-                    "items": { "type": "string" }
-                }
-            }
-        }
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "C-Verify project configuration",
+  "type": "object",
+  "required": ["schema_version"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": 2},
+    "static": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cppcheck_enable": {"type": "string"},
+        "cppcheck_defines": {"type": "array", "items": {"type": "string"}},
+        "cppcheck_includes": {"type": "array", "items": {"type": "string"}},
+        "misra_c2012": {"type": "boolean"},
+        "extra_args": {"type": "array", "items": {"type": "string"}},
+        "allow_without_compdb": {"type": "boolean"},
+        "compile_commands": {"type": "string"}
+      }
     },
-    "additionalProperties": false
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "style": {"const": "file"},
+        "config": {"type": ["string", "null"]},
+        "required": {"type": "boolean"}
+      }
+    },
+    "exclude_directories": {"type": "array", "items": {"type": "string"}},
+    "cyclomatic": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "required": {"type": "boolean"},
+        "policy": {"enum": ["report_only", "blocking"]},
+        "metric_policies": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ccn": {"enum": ["report_only", "blocking"]},
+            "nloc": {"enum": ["report_only", "blocking"]},
+            "length": {"enum": ["report_only", "blocking"]}
+          }
+        },
+        "ccn_threshold": {"type": "integer", "minimum": 1},
+        "nloc_threshold": {"type": "integer", "minimum": 1},
+        "length_threshold": {"type": "integer", "minimum": 1}
+      }
+    },
+    "commands": {"$ref": "#/definitions/commands"},
+    "suppressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check", "reason"],
+        "properties": {
+          "check": {"type": "string", "minLength": 1},
+          "path": {"type": "string"},
+          "message": {"type": "string"},
+          "reason": {"type": "string", "minLength": 1},
+          "needs_manual_confirmation": {"type": "boolean"}
+        }
+      }
+    },
+    "coverage": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["binary", "profraw"],
+      "properties": {
+        "id": {"type": "string"},
+        "required": {"type": "boolean"},
+        "binary": {"type": "string"},
+        "profraw": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "profdata": {"type": "string"},
+        "sources": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "fuzz": {"$ref": "#/definitions/commands"},
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "description": {"type": "string"},
+          "tests": {"type": "array", "items": {"type": "string"}},
+          "manual": {"type": "string"}
+        }
+      }
+    }
+  },
+  "definitions": {
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "argv"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+          "kind": {"enum": ["build", "test", "fuzz", "project_rule"]},
+          "argv": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "cwd": {"type": "string"},
+          "env": {"type": "object", "additionalProperties": {"type": "string"}},
+          "timeout_s": {"type": "number", "exclusiveMinimum": 0},
+          "required": {"type": "boolean"},
+          "evidence": {"type": "array", "items": {"type": "string"}},
+          "requirements": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
 }

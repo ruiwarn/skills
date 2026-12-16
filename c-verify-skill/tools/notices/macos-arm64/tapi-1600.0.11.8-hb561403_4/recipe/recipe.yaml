@@ -1,0 +1,69 @@
+schema_version: 1
+
+context:
+  version: 1600.0.11.8
+  commit: 593d29141bf176d24021208c75af54a2ef23c38b
+package:
+  name: tapi
+  version: ${{ version }}
+
+source:
+  # latest commit from branch called `{{ version }}`
+  - url: https://github.com/tpoechtrager/apple-libtapi/archive/${{ commit }}.tar.gz
+    sha256: dbad2a41f2351b052367db1fe251bebe43ee9ca5815e46b725c4bc71c339186f
+    patches:
+      # fix issues in upstream CMake files
+      - patches/cmake-fix.patch
+      # backport of
+      # https://github.com/llvm/llvm-project/commit/d54dfdd1b53ff72344287d250c2b67329792c840
+      - patches/gcc-14-arm.patch
+      # add missing GetDarwinLinkerVersion.cmake; from
+      # https://github.com/llvm/llvm-project/commit/3bc71c2abfa00413fd15cf0e5c08af6ec0d4768b
+      - patches/cmake-darwin-linker.patch
+      # fix for unknown archs like arm64e.x1
+      - patches/0001-apple-libtapi-skip-unrecognized-architecture-slices-in-tbd.patch
+
+build:
+  number: 4
+  skip: win
+  script:
+    env:
+      GIT_COMMIT: ${{ commit }}
+
+requirements:
+  build:
+    - ${{ compiler('cxx') }}
+    - ${{ stdlib('c') }}
+    # C-compiler only for bin/x86_64-conda-linux-gnu-cc symlink;
+    - ${{ compiler('c') }}
+    - if: build_platform != target_platform
+      then: ncurses
+    - cmake
+    - ninja
+  host:
+    - if: osx
+      then:
+        - libcxx
+        - ncurses
+  run:
+    - if: osx and cxx_compiler_version is defined
+      then: libcxx >=${{ cxx_compiler_version }}.0.0.a0
+
+tests:
+  - script:
+      - test -f $PREFIX/lib/libtapi${SHLIB_EXT}
+      - test -f $PREFIX/include/tapi/tapi.h
+
+about:
+  license: NCSA
+  license_file:
+    - LICENSE.APPLE-LIBTAPI.txt
+    - LICENSE.LLVM.txt
+  summary: TAPI is a Text-based Application Programming Interface
+  homepage: https://opensource.apple.com/source/tapi
+  repository: https://github.com/ributzka/tapi
+  documentation: https://opensource.apple.com/source/tapi/tapi-${{ version }}/Readme.md
+
+extra:
+  recipe-maintainers:
+    - isuruf

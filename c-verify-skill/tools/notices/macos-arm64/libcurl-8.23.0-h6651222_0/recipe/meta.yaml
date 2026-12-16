@@ -1,0 +1,108 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libcurl
+  version: 8.23.0
+source:
+  url: http://curl.haxx.se/download/curl-8.23.0.tar.bz2
+  sha256: 95b22eb32bf6d1fa6e3e9463bdb61cece3efc56d86576a9b3cbd428246a6d854
+build:
+  run_exports:
+    - libcurl >=8.23.0,<9.0a0
+  number: 0
+  string: h6651222_0
+requirements:
+  build:
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - cctools_impl_osx-arm64 1030.6.3 llvm21_1_h2e2604f_6
+    - cctools_osx-arm64 1030.6.3 llvm21_1_h8e84c17_6
+    - clang-21 21.1.8 default_h4399b93_7
+    - clang_impl_osx-arm64 21.1.8 default_hc11f16d_7
+    - clang_osx-arm64 21.1.8 h15b5089_34
+    - compiler-rt 21.1.8 hce30654_2
+    - compiler-rt21 21.1.8 hdb3d66b_2
+    - compiler-rt21_osx-arm64 21.1.8 hb8825d9_2
+    - compiler-rt_osx-arm64 21.1.8 hce30654_2
+    - icu 78.3 py310h579977c_2
+    - ld64_osx-arm64 956.6 llvm21_1_h1a10cc4_6
+    - libclang-cpp21.1 21.1.8 default_h4399b93_7
+    - libcompiler-rt 21.1.8 hdb3d66b_2
+    - libcxx 23.1.3 h55c6f16_0
+    - libiconv 1.18 he4c29f2_3
+    - libllvm21 21.1.8 h759d1ac_1
+    - liblzma 5.8.3 h8088a28_1
+    - libsigtool 0.1.3 h98dc951_1
+    - libxml2 2.15.4 h550178d_1
+    - libxml2-16 2.15.4 heb56d2d_1
+    - libzlib 1.3.2 h8088a28_3
+    - llvm-tools 21.1.8 hdb3d66b_1
+    - llvm-tools-21 21.1.8 h79441dc_1
+    - macosx_deployment_target_osx-arm64 11.0 h214bdd9_7
+    - ncurses 6.6 he64c551_1
+    - openssl 3.6.5 h55eecbc_0
+    - sdkroot_env_osx-arm64 26.0 ha3f98da_7
+    - sigtool-codesign 0.1.3 h98dc951_1
+    - tapi 1600.0.11.8 hb561403_4
+    - zstd 1.5.7 hf451053_7
+  host:
+    - c-ares 1.34.8 h74c22ad_2
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - icu 78.3 py310h579977c_2
+    - krb5 1.22.2 h34f8a20_2
+    - libcxx 23.1.3 h55c6f16_0
+    - libedit 3.1.20260512 pl5321h26f1114_0
+    - libev 4.33 h1a92334_3
+    - libnghttp2 1.68.1 h435687b_1
+    - libpsl 0.23.1 hdb0c161_1
+    - libssh2 1.11.1 hbf2880b_1
+    - libzlib 1.3.2 h8088a28_3
+    - ncurses 6.6 he64c551_1
+    - openssl 3.5.9 h55eecbc_0
+    - zlib 1.3.2 h8088a28_3
+    - zstd 1.5.7 hf451053_7
+  run:
+    - __osx >=11.0
+    - krb5 >=1.22.2,<1.23.0a0
+    - libnghttp2 >=1.68.1,<2.0a0
+    - libpsl >=0.23.1,<0.24.0a0
+    - libssh2 >=1.11.1,<2.0a0
+    - libzlib >=1.3.2,<2.0a0
+    - openssl >=3.5.9,<4.0a0
+    - zstd >=1.5.7,<1.6.0a0
+test:
+  commands:
+    - curl-config --features
+    - curl-config --protocols
+    - test -f ${PREFIX}/lib/pkgconfig/libcurl.pc
+    - test -f ${PREFIX}/lib/libcurl${SHLIB_EXT}
+    - test ! -f ${PREFIX}/lib/libcurl.a
+    - CURL_SSL_BACKENDS=$(curl-config --ssl-backends)
+    - if ! echo $CURL_SSL_BACKENDS | grep -q "OpenSSL"; then exit 1; fi
+about:
+  home: http://curl.haxx.se/
+  license: curl
+  license_family: MIT
+  license_file: COPYING
+  summary: tool and library for transferring data with URL syntax
+  description: 'Curl is an open source command line tool and library for transferring
+    data
+
+    with URL syntax. It is used in command lines or scripts to transfer data.
+
+    '
+  doc_url: https://curl.haxx.se/docs/
+  dev_url: https://github.com/curl/curl
+  doc_source_url: https://github.com/curl/curl/tree/master/docs
+extra:
+  recipe-maintainers:
+    - h-vetinari
+    - jakirkham
+    - mingwandroid
+    - msarahan
+    - ocefpaf
+  final: true
+  copy_test_source_files: true
+  flow_run_id: azure_20261014.2.2
+  remote_url: https://github.com/conda-forge/curl-feedstock
+  sha: d770c46d773d7e2c81555d606720c3d6435b216f

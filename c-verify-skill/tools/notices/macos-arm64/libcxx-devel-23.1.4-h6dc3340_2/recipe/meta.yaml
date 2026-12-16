@@ -1,0 +1,73 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libcxx-devel
+  version: 23.1.4
+source:
+  - url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+    sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+    patches:
+      - patches/0002-custom-error-message-for-old-sdk.patch
+      - patches/0003-disable-_LIBCPP_AVAILABILITY_HAS_INIT_PRIMARY_EXCEPT.patch
+      - patches/0004-Work-around-stray-nostdlib-flags-causing-errors-with.patch
+      - patches/0005-patch-__libcpp_tzdb_directory-to-allow-use-on-osx.patch
+      - patches/0006-make-headers-platform-neutral-for-conda-forge.patch
+      - patches/0007-Fix-compiling-with-gcc.patch
+build:
+  string: h6dc3340_2
+  number: 2
+requirements:
+  host:
+    - libcxx 23.1.4 h55c6f16_2
+    - libcxx-headers 23.1.4 h707e725_2
+  run:
+    - libcxx * h*
+    - libcxx >=23.1.4
+    - libcxx-headers >=23.1.4,<23.1.5.0a0
+test:
+  requires:
+    - cctools
+    - clang >=19
+    - ld64
+    - llvm-tools
+  files:
+    - compile_test.sh
+    - test_sources
+  commands:
+    - echo 1
+    - echo post-12
+    - test -f $PREFIX/include/c++/v1/iterator
+    - if [ 0 -ne $(cat ${PREFIX}/include/c++/v1/__configuration/availability.h | grep
+      "availability(macos" | grep -vE "(conda-forge|10.9|10.1[0-3])" | wc -l) ]; then
+      exit 1; fi
+    - if [ -f $PREFIX/lib/libc++abi.dylib ]; then exit 1; fi
+    - ls -lL /usr/share/zoneinfo
+    - if [ 0 -ne $(ls -lL /usr/share/zoneinfo | grep leap-seconds.list | wc -l) ];
+      then exit 1; fi
+    - bash compile_test.sh
+  downstreams:
+    - openturns
+    - python-symengine
+about:
+  home: http://libcxx.llvm.org/
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: libcxx/LICENSE.TXT
+  license_family: Apache
+  summary: LLVM C++ standard library
+  dev_url: https://github.com/llvm/llvm-project
+extra:
+  recipe-maintainers:
+    - SylvainCorlay
+    - beckermr
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+    - timsnyder
+  feedstock-name: libcxx
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_39933868599
+  remote_url: https://github.com/conda-forge/libcxx-feedstock
+  sha: f1a6ecf281e73a53a1aa00a94e10b453831a6860

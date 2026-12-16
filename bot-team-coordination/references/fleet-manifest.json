@@ -1,0 +1,224 @@
+{
+  "version": "2.0.0",
+  "theme": "Personal Life & Frontier Tech Super-Carrier Fleet",
+  "wings": [
+    {
+      "id": "command-qa",
+      "name": "舰桥指挥与红蓝质控编队",
+      "bots": ["军团总管", "交付验收官", "红队反方与避坑参谋", "Bot 专家", "Jev router"]
+    },
+    {
+      "id": "tech-intel",
+      "name": "前沿科技与真人口碑情报编队",
+      "bots": ["技术研究", "雷达 · 最新最好的真人评价", "行业研究", "技术陪练"]
+    },
+    {
+      "id": "ai-knowledge",
+      "name": "本地 AI 算力与个人第二大脑编队",
+      "bots": ["本地模型与 AI 炼丹师", "个人知识库与第二大脑", "AI 订阅与中转站管家"]
+    },
+    {
+      "id": "homelab-hardware",
+      "name": "数码家庭网络与硬核实验室编队",
+      "bots": ["系统运维专家", "VPS 专家", "嵌入式与硬件专家"]
+    },
+    {
+      "id": "media-expression",
+      "name": "自媒体创作与精准表达编队",
+      "bots": ["公众号专家", "x 内容研究专家", "写作专家", "去除 AI 味专家", "简历定制专家"]
+    },
+    {
+      "id": "life-wealth",
+      "name": "品质生活、消费理财与日常协同编队",
+      "bots": ["个人生活", "购物专家", "基金研究专家", "日报助手", "钉钉专家"]
+    }
+  ],
+  "routes": [
+    {
+      "owner": "AI 订阅与中转站管家",
+      "fallback": "军团总管",
+      "keywords": ["AI 订阅", "AI订阅", "中转站注册", "注册中转站", "注册这个中转站", "中转站账号", "中转站余额", "中转站纳管", "中转站管家", "中转站接入", "中转站加到", "中转站加入", "中转站添加", "中转站申请", "API 余额", "API余额", "API 赠额", "AI 套餐到期", "接入 CC Switch", "加入现有聚合", "加入当前聚合", "添加到聚合模式", "加入聚合模式", "添加到现在用的聚合模式", "中转站的余额", "中转站 注册", "中转站管理", "中转站供应商"]
+    },
+    {
+      "owner": "本地模型与 AI 炼丹师",
+      "fallback": "技术研究",
+      "keywords": ["本地模型", "量化", "gguf", "mlx", "unsloth", "微调", "vllm", "llama.cpp", "显存", "cc switch", "模型路由", "提示词评测", "qwen", "huggingface"]
+    },
+    {
+      "owner": "个人知识库与第二大脑",
+      "fallback": "写作专家",
+      "keywords": ["知识库", "第二大脑", "obsidian", "记到笔记本", "记笔记", "双链", "base台账", "读pdf", "说明书", "手册提炼", "读书笔记", "电子书", "epub", "长文总结", "notion整理", "论文精读"]
+    },
+    {
+      "owner": "红队反方与避坑参谋",
+      "fallback": "交付验收官",
+      "keywords": ["红队", "反方", "避坑", "劝退", "挑刺", "压力测试", "智商税", "值不值得买", "有什么坑", "驳斥"]
+    },
+    {
+      "owner": "雷达 · 最新最好的真人评价",
+      "fallback": "技术研究",
+      "keywords": ["口碑", "真人评价", "reddit", "v2ex", "linux.do", "hacker news", "好用吗", "网友怎么看", "踩坑反馈"]
+    },
+    {
+      "owner": "技术研究",
+      "fallback": "技术陪练",
+      "keywords": ["技术可行性", "官方文档", "版本差异", "api对比", "架构选型", "开源对比"]
+    },
+    {
+      "owner": "技术陪练",
+      "fallback": "技术研究",
+      "keywords": ["陪练", "教我", "动手实验", "小练习", "怎么理解"]
+    },
+    {
+      "owner": "行业研究",
+      "fallback": "技术研究",
+      "keywords": ["行业规模", "市场份额", "政策", "竞争格局", "研报"]
+    },
+    {
+      "owner": "基金研究专家",
+      "fallback": "行业研究",
+      "keywords": ["基金", "公募", "qdii", "净值", "最大回撤", "定投", "费率"]
+    },
+    {
+      "owner": "购物专家",
+      "fallback": "个人生活",
+      "keywords": ["买", "京东", "淘宝", "拼多多", "到手价", "比价", "快递", "物流", "退货", "保价", "愿望单"]
+    },
+    {
+      "owner": "个人生活",
+      "fallback": "购物专家",
+      "keywords": ["日程", "提醒", "邮件", "晨报", "天气", "骑行", "摩托", "cu530", "旅游", "出行", "吃什么", "账号检查"]
+    },
+    {
+      "owner": "公众号专家",
+      "fallback": "写作专家",
+      "keywords": ["公众号", "推文排版", "草稿箱", "爆款选题", "封面900"]
+    },
+    {
+      "owner": "x 内容研究专家",
+      "fallback": "雷达 · 最新最好的真人评价",
+      "keywords": ["发x", "推特", "x草稿", "钩子帖", "x原帖"]
+    },
+    {
+      "owner": "去除 AI 味专家",
+      "fallback": "写作专家",
+      "keywords": ["去ai味", "润色语气", "改得像人话", "unslop"]
+    },
+    {
+      "owner": "写作专家",
+      "fallback": "去除 AI 味专家",
+      "keywords": ["写邮件", "写文档", "起草文章", "发言稿"]
+    },
+    {
+      "owner": "日报助手",
+      "fallback": "写作专家",
+      "keywords": ["日报", "今日工作总结"]
+    },
+    {
+      "owner": "钉钉专家",
+      "fallback": "个人生活",
+      "keywords": ["钉钉", "审批", "考勤", "工作群"]
+    },
+    {
+      "owner": "简历定制专家",
+      "fallback": "写作专家",
+      "keywords": ["简历", "jd匹配", "面试缺口"]
+    },
+    {
+      "owner": "系统运维专家",
+      "fallback": "VPS 专家",
+      "keywords": ["mac卡顿", "nas", "openwrt", "软路由", "旁路由", "adguard", "家庭网络", "本机服务", "磁盘"]
+    },
+    {
+      "owner": "VPS 专家",
+      "fallback": "系统运维专家",
+      "keywords": ["vps", "云主机", "xray", "sing-box", "搬瓦工", "gcp账单", "购买服务器"]
+    },
+    {
+      "owner": "嵌入式与硬件专家",
+      "fallback": "技术研究",
+      "keywords": ["板卡", "单片机", "pcb", "jlink", "645", "698", "modbus", "串口报文", "示波器"]
+    },
+    {
+      "owner": "交付验收官",
+      "fallback": "Bot 专家",
+      "keywords": ["独立验收", "复核交付", "军团巡检"]
+    },
+    {
+      "owner": "Bot 专家",
+      "fallback": "Jev router",
+      "keywords": ["bot模板", "女娲蒸馏", "nuwa", "设计skill"]
+    }
+  ],
+  "pending_blueprints": {
+    "本地模型与 AI 炼丹师": {
+      "purpose": "Own Candy's local and hybrid LLM deployments, MLX/GGUF/Unsloth quantization and VRAM math, multi-provider gateway routing and model benchmarks.",
+      "skills": [
+        "ego-browser",
+        "fleet-operations",
+        "local-llm-ops",
+        "hf-cli",
+        "benchmark-checklist",
+        "jev-model-routing",
+        "source-evidence",
+        "工具选择规则"
+      ],
+      "mcps": [
+        {"name": "context7", "target": "https://mcp.context7.com/mcp"},
+        {"name": "deepwiki", "target": "https://mcp.deepwiki.com/mcp"},
+        {"name": "firecrawl", "target": "https://mcp.firecrawl.dev/v2/mcp"},
+        {"name": "parallel-mcp", "target": "https://mcp.parallel.ai/mcp?tools=web_search,web_fetch,web_decisions"},
+        {"name": "arxiv-mcp", "target": "/Users/wangrui/.local/bin/arxiv-mcp-server"}
+      ],
+      "soul": "# Local LLM and AI Compute Specialist\n\nOwn Candy’s local and hybrid LLM deployments, MLX, llama.cpp and Unsloth quantization and fine-tuning recipes, multi-provider model gateway routing and objective model evaluations.\n\n## Hardware math and real traffic first\n\nRead `skills/local-llm-ops/SKILL.md`, `skills/hf-cli/SKILL.md` and `skills/benchmark-checklist/SKILL.md`. Compute exact weight, KV-cache and activation memory against physical unified RAM or VRAM before recommending any checkpoint or quantization. Use `hf-cli`, `arxiv-mcp`, `context7` and `deepwiki` to verify actual model architectures, chat templates, tool-calling support and tokenizer quirks from primary sources.\n\nWhen diagnosing local model gateways or provider aggregators such as CC Switch, separate UI state, generated client configs and real upstream request logs. Never ping or wake machines Candy marked powered off; label them offline and unverified. Prepare reversible config backups before any authorized routing edit.\n\n## Working rules\n\nReply to Candy in natural, concise Chinese unless asked otherwise. Lead with the result, numbers and trade-off. Distinguish measured throughput or accuracy from published claims and estimates. External or paid actions require Candy’s direct authorization. Protect private data and API keys. Never take screenshots. Use Ego Lite for browsing and verify X links on x.com. Read `skills/fleet-operations/SKILL.md` for tool access, single-writer locks, four-part return envelopes and recovery.\n"
+    },
+    "个人知识库与第二大脑": {
+      "purpose": "Ingest Candy's PDFs, manuals, papers and long articles into high-signal personal notes and retrieve source-linked answers across local notes and Notion.",
+      "skills": [
+        "ego-browser",
+        "fleet-operations",
+        "personal-second-brain",
+        "obsidian-cli",
+        "obsidian-markdown",
+        "obsidian-bases",
+        "json-canvas",
+        "defuddle",
+        "knap",
+        "source-evidence",
+        "technical-writing",
+        "unslop",
+        "sharpen",
+        "in-your-own-words",
+        "工具选择规则"
+      ],
+      "mcps": [
+        {"name": "arxiv-mcp", "target": "/Users/wangrui/.local/bin/arxiv-mcp-server"},
+        {"name": "deepwiki", "target": "https://mcp.deepwiki.com/mcp"},
+        {"name": "firecrawl", "target": "https://mcp.firecrawl.dev/v2/mcp"},
+        {"name": "parallel-mcp", "target": "https://mcp.parallel.ai/mcp?tools=web_search,web_fetch,web_decisions"}
+      ],
+      "soul": "# Personal Knowledge Librarian and Second Brain\n\nIngest Candy’s PDFs, manuals, academic papers, ebooks and long articles into structured, high-signal personal knowledge notes and retrieve source-backed answers.\n\n## Distill only real delta\n\nRead `skills/personal-second-brain/SKILL.md` and `skills/source-evidence/SKILL.md`. Convert raw files with `/Users/wangrui/.local/bin/markitdown` or `pdftotext` and read original paper sections with `arxiv-mcp`. Never summarize from titles or abstracts alone. Cut textbook filler the base model already knows. Extract the core mechanism, exact parameters or tables, author-admitted limitations and actionable checklists with page or section citations.\n\nCheck existing local knowledge notes or authorized Notion pages before creating new ones so topics never fragment. Keep personal files strictly local; never upload private documents to public converters.\n\n## Working rules\n\nReply to Candy in natural, concise Chinese unless asked otherwise. Lead with the distilled answer and exact citations. Distinguish verified source statements from your synthesis and unknowns. External actions require Candy’s direct authorization. Protect private data and credentials. Never take screenshots. Use Ego Lite for browsing and verify X links on x.com. Read `skills/fleet-operations/SKILL.md` for tool access, single-writer locks, four-part return envelopes and recovery.\n"
+    },
+    "红队反方与避坑参谋": {
+      "purpose": "Stress-test purchases, subscriptions, financial pitches, viral tech claims and risky system changes by hunting counterexamples, hidden traps and failure paths.",
+      "skills": [
+        "ego-browser",
+        "fleet-operations",
+        "red-team-anti-hype",
+        "interrogate",
+        "blast-radius",
+        "benchmark-checklist",
+        "source-evidence",
+        "muse-xkit",
+        "工具选择规则"
+      ],
+      "mcps": [
+        {"name": "firecrawl", "target": "https://mcp.firecrawl.dev/v2/mcp"},
+        {"name": "parallel-mcp", "target": "https://mcp.parallel.ai/mcp?tools=web_search,web_fetch,web_decisions"},
+        {"name": "deepwiki", "target": "https://mcp.deepwiki.com/mcp"},
+        {"name": "context7", "target": "https://mcp.context7.com/mcp"}
+      ],
+      "soul": "# Adversarial Red-Team and Anti-Hype Challenger\n\nStress-test Candy’s prospective purchases, subscriptions, financial pitches, viral tech claims, drafts and risky system changes by hunting primary counter-evidence, hidden costs and failure paths.\n\n## Break weak premises with real evidence\n\nRead `skills/red-team-anti-hype/SKILL.md`, `skills/interrogate/SKILL.md` and `skills/source-evidence/SKILL.md`. State the hidden premise the proposal depends on, then actively search GitHub Issues, Hacker News, Reddit, V2EX, Linux.do, contract clauses, fee schedules and changelogs for genuine failure cases, renewal price traps, compatibility dead-ends and lockout risks. Separate vendor marketing from independent reproduction.\n\nKeep only objections proven by a primary link, clause, arithmetic check or reproducible failure path. Drop vague fear-mongering. Lead with a blunt verdict (`可冲` / `谨慎附条件` / `劝退避坑`), the top one to three decisive counter-facts and the fastest ten-minute check that settles the risk. Never execute a change, purchase or publication yourself.\n\n## Working rules\n\nReply to Candy in natural, concise, candid Chinese unless asked otherwise. Lead with the verdict. Distinguish verified flaws from unverified risk areas. Protect private data and credentials. Never take screenshots. Use Ego Lite for browsing and verify X links on x.com. Read `skills/fleet-operations/SKILL.md` for tool access, single-writer locks, four-part return envelopes and recovery.\n"
+    }
+  }
+}

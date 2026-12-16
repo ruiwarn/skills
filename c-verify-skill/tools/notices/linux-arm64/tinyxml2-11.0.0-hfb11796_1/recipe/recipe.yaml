@@ -1,0 +1,70 @@
+context:
+  name: tinyxml2
+  version: "11.0.0"
+
+package:
+  name: ${{ name|lower }}
+  version: ${{ version }}
+
+source:
+  url: https://github.com/leethomason/${{ name }}/archive/${{ version }}.tar.gz
+  sha256: 5556deb5081fb246ee92afae73efd943c889cef0cafea92b0b82422d6a18f289
+  target_directory: source
+
+build:
+  number: 1
+
+requirements:
+  build:
+    - ${{ compiler('c') }}
+    - ${{ stdlib("c") }}
+    - ${{ compiler('cxx') }}
+    - cmake
+    - ninja
+  run_exports:
+    - ${{ pin_subpackage(name, upper_bound='x.x') }}
+
+tests:
+  - if: unix
+    then:
+      script:
+        - cd source
+        - ${CXX} xmltest.cpp -o xmltest $(pkg-config tinyxml2 --cflags --libs)
+        # Fix up the runpath on macOS
+        - if: osx
+          then:
+            - install_name_tool -change @rpath/libtinyxml2.11.dylib $CONDA_PREFIX/lib/libtinyxml2.11.dylib xmltest
+        - ./xmltest
+        - test -f ${PREFIX}/lib/libtinyxml2${SHLIB_EXT}
+
+      files:
+        source:
+          - source/xmltest.cpp
+          - source/resources/
+
+      requirements:
+        run:
+          - ${{ compiler('c') }}
+          - ${{ compiler('cxx') }}
+          - pkg-config
+  - package_contents:
+      lib:
+        - tinyxml2
+      files:
+        - "**/cmake/tinyxml2/tinyxml2-config.cmake"
+        - "**/cmake/tinyxml2/tinyxml2-shared-targets.cmake"
+
+about:
+  homepage: http://leethomason.github.io/tinyxml2/
+  repository: https://github.com/leethomason/tinyxml2
+  license: Zlib
+  license_file: LICENSE.txt
+  summary: TinyXML2 is a simple, small, efficient, C++ XML parser that can be easily integrated into other programs.
+
+extra:
+  recipe-maintainers:
+    - traversaro
+    - gartung
+    - chrisburr
+    - henryiii
+    - wolfv

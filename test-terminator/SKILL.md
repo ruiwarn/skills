@@ -541,7 +541,7 @@ TT 可与以下 skill 协同工作，但必须明确分工：
 | ----------------------- | ---------------- | ---------------------------------------------- |
 | `security-review`       | 功能测试场景覆盖、需求→代码映射 | 安全漏洞、注入、越权、加密                                  |
 | `code-review`           | 测试场景缺口、路径映射      | 代码风格、结构、可读性、性能                                 |
-| `c-verify-skill`        | 逻辑场景推导           | 静态分析的代码级漏洞（buffer overflow、null dereference 等） |
+| `openembeddlint`        | 逻辑场景推导           | 静态分析的代码级漏洞（buffer overflow、null dereference 等） |
 | `embedded-cross-review` | 通用场景拆解           | 嵌入式领域特定知识（芯片 errata、外设时序、RTOS 行为）              |
 
 **多 Skill 冲突解决**：

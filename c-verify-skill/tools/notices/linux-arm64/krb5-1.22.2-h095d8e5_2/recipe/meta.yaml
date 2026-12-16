@@ -1,0 +1,108 @@
+# This file created by conda-build 26.7.0
+# meta.yaml template originally from:
+# /home/conda/recipe_root, last modified Sat Aug 15 02:44:03 2026
+# ------------------------------------------------
+
+package:
+  name: krb5
+  version: 1.22.2
+source:
+  url: https://github.com/krb5/krb5/archive/krb5-1.22.2-final.tar.gz
+  sha256: 289f5bb81d1f2f8d5eecebe56a056aeed95d35fd9bb4a7071c5dd7ad4b3fe888
+  patches: null
+build:
+  number: '2'
+  run_exports:
+    - krb5 >=1.22.2,<1.23.0a0
+  string: h095d8e5_2
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - autoconf 2.72 pl5321hbecfd40_1
+    - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_102
+    - binutils_linux-aarch64 2.46.1 default_hf1166c9_102
+    - bison 3.8.2 h2f0025b_0
+    - bzip2 1.0.8 h4777abc_10
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - flex 2.6.4 h884eca8_1004
+    - gcc_impl_linux-aarch64 15.3.0 h7f08dc7_1
+    - gcc_linux-aarch64 15.3.0 h2b28b3f_0
+    - gettext 0.25.1 h5ad3122_0
+    - gettext-tools 0.25.1 h5ad3122_0
+    - gxx_impl_linux-aarch64 15.3.0 hcb04d1e_1
+    - gxx_linux-aarch64 15.3.0 ha3b55ed_0
+    - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+    - ld_impl_linux-aarch64 2.46.1 default_h1979696_102
+    - libasprintf 0.25.1 h5e0f5ae_0
+    - libasprintf-devel 0.25.1 h5e0f5ae_0
+    - libexpat 2.8.1 hfae3067_1
+    - libffi 3.7.0 h376a255_0
+    - libgcc 16.1.0 h205dda4_1
+    - libgcc-devel_linux-aarch64 15.3.0 h6e7e4e0_101
+    - libgcc-ng 16.1.0 he9431aa_1
+    - libgettextpo 0.25.1 h5ad3122_0
+    - libgettextpo-devel 0.25.1 h5ad3122_0
+    - libgomp 16.1.0 h8acb6b2_1
+    - libltdl 2.4.3a h5ad3122_0
+    - liblzma 5.8.3 he30d5cf_1
+    - libmpdec 4.0.0 he30d5cf_2
+    - libsanitizer 15.3.0 he541324_1
+    - libsqlite 3.53.4 h022381a_0
+    - libstdcxx 16.1.0 hef695bb_1
+    - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_101
+    - libstdcxx-ng 16.1.0 hdbbeba8_1
+    - libtool 2.5.4 h5ad3122_0
+    - libuuid 2.42.2 h1022ec0_0
+    - libxcrypt 4.4.38 h80f16a2_0
+    - libzlib 1.3.2 hdc9db2a_3
+    - m4 1.4.21 he30d5cf_0
+    - make 4.4.1 he30d5cf_3
+    - ncurses 6.6 h2b6f883_1
+    - openssl 3.6.3 h546c87b_1
+    - perl 5.32.1 7_h31becfc_perl5
+    - pkg-config 0.29.2 h36a561e_1011
+    - python 3.14.6 h1a34557_102_cp314
+    - python_abi 3.14 8_cp314
+    - readline 8.3 hb682ff5_0
+    - sysroot_linux-aarch64 2.17 h68829e0_18
+    - tk 8.6.13 noxft_h5cf4473_3
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 h9d15635_7
+  host:
+    - _openmp_mutex 4.5 20_gnu
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - keyutils 1.6.3 h5bc82ec_1
+    - libedit 3.1.20250104 pl5321hc48eb74_1
+    - libgcc 16.1.0 h205dda4_1
+    - libgomp 16.1.0 h8acb6b2_1
+    - libstdcxx 16.1.0 hef695bb_1
+    - ncurses 6.6 h2b6f883_1
+    - openssl 3.5.7 h546c87b_1
+  run:
+    - keyutils >=1.6.3,<2.0a0
+    - libedit >=3.1.20250104,<3.2.0a0
+    - libedit >=3.1.20250104,<4.0a0
+    - libgcc >=15
+    - libstdcxx >=15
+    - openssl >=3.5.7,<4.0a0
+test:
+  commands:
+    - test -f ${PREFIX}/lib/libkrb5${SHLIB_EXT}
+about:
+  home: http://web.mit.edu/kerberos/
+  license: MIT
+  license_file: doc/notice.rst
+  summary: A network authentication protocol.
+  dev_url: https://github.com/krb5/krb5
+extra:
+  recipe-maintainers:
+    - h-vetinari
+    - mariusvniekerk
+    - ocefpaf
+    - pelson
+    - wolfv
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_31859950712
+  remote_url: https://github.com/conda-forge/krb5-feedstock
+  sha: 39e6b3c27e0762e320d9518e069c3df9f26b5bf9

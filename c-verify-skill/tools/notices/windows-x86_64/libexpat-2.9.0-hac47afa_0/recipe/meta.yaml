@@ -1,0 +1,59 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libexpat
+  version: 2.9.0
+source:
+  url: https://github.com/libexpat/libexpat/releases/download/R_2_9_0/expat-2.9.0.tar.xz
+  sha256: 1e6371862cc31999b368c3b89b49994f0677e1bab5f1b2b85ae3741f5d803051
+build:
+  ignore_run_exports_from:
+    - vs2022_win-64
+  number: 0
+  string: hac47afa_0
+requirements:
+  build:
+    - cmake-no-system 4.4.4 hac47afa_0
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+    - vs2022_win-64 19.44.35207 ha74f236_41
+    - vs_win-64 2022.14 ha74f236_41
+    - vswhere 3.1.7 h40126e0_1
+  run_constrained:
+    - expat 2.9.0.*
+  host:
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+  run:
+    - ucrt >=10.0.20348.0
+    - vc >=14.3,<15
+    - vc14_runtime >=14.44.35208
+test: {}
+about:
+  home: https://libexpat.github.io
+  dev_url: https://github.com/libexpat/libexpat
+  license: MIT
+  license_family: MIT
+  license_file: COPYING
+  summary: Expat XML parser library in C
+extra:
+  feedstock-name: expat
+  recipe-maintainers:
+    - danyeaw
+    - isuruf
+    - kwilcox
+    - mingwandroid
+    - msarahan
+    - ocefpaf
+    - pelson
+    - scopatz
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_40413440740
+  remote_url: https://github.com/conda-forge/expat-feedstock
+  sha: 526798d77bd4c62b7e83a139a6b5f86db26d1e30

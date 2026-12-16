@@ -1,0 +1,56 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libcxx-headers
+  version: 23.1.4
+source:
+  - url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+    sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+    patches:
+      - patches/0002-custom-error-message-for-old-sdk.patch
+      - patches/0003-disable-_LIBCPP_AVAILABILITY_HAS_INIT_PRIMARY_EXCEPT.patch
+      - patches/0004-Work-around-stray-nostdlib-flags-causing-errors-with.patch
+      - patches/0005-patch-__libcpp_tzdb_directory-to-allow-use-on-osx.patch
+      - patches/0006-make-headers-platform-neutral-for-conda-forge.patch
+      - patches/0007-Fix-compiling-with-gcc.patch
+build:
+  noarch: generic
+  number: 2
+  string: h707e725_2
+requirements:
+  run:
+    - __unix
+  run_constrained:
+    - clangxx >=19
+    - gxx_linux-64 >=14
+    - gxx_osx-64 >=14
+    - gxx_osx-arm64 >=14
+    - libcxx-devel 23.1.4
+  build: []
+test:
+  commands:
+    - test -d $PREFIX/share/libc++
+    - test -f $PREFIX/lib/libc++.modules.json
+about:
+  home: http://libcxx.llvm.org/
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: libcxx/LICENSE.TXT
+  license_family: Apache
+  summary: LLVM C++ standard library
+  dev_url: https://github.com/llvm/llvm-project
+extra:
+  recipe-maintainers:
+    - SylvainCorlay
+    - beckermr
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+    - timsnyder
+  feedstock-name: libcxx
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_39933868599
+  remote_url: https://github.com/conda-forge/libcxx-feedstock
+  sha: f1a6ecf281e73a53a1aa00a94e10b453831a6860

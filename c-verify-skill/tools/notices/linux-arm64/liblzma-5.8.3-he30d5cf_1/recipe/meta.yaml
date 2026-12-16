@@ -1,0 +1,68 @@
+# This file created by conda-build 26.7.0
+# ------------------------------------------------
+
+package:
+  name: liblzma
+  version: 5.8.3
+source:
+  url: https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.gz
+  sha256: 3d3a1b973af218114f4f889bbaa2f4c037deaae0c8e815eec381c3d546b974a0
+build:
+  run_exports:
+    - liblzma >=5.8.3,<6.0a0
+  number: 1
+  string: he30d5cf_1
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_102
+    - binutils_linux-aarch64 2.46.1 default_hf1166c9_102
+    - gcc_impl_linux-aarch64 14.4.0 hb6a19a8_1
+    - gcc_linux-aarch64 14.4.0 hab84b30_0
+    - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+    - ld_impl_linux-aarch64 2.46.1 default_h1979696_102
+    - libgcc 16.1.0 h205dda4_1
+    - libgcc-devel_linux-aarch64 14.4.0 ha8b83fe_101
+    - libgomp 16.1.0 h8acb6b2_1
+    - libsanitizer 14.4.0 h5c092e3_1
+    - libstdcxx 16.1.0 hef695bb_1
+    - libstdcxx-devel_linux-aarch64 14.4.0 hc896aa5_101
+    - libzlib 1.3.2 hdc9db2a_3
+    - make 4.4.1 he30d5cf_3
+    - sysroot_linux-aarch64 2.17 h68829e0_18
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 h85ac4a6_6
+  run_constrained:
+    - xz 5.8.3.*
+  host:
+    - _openmp_mutex 4.5 20_gnu
+    - libgcc 16.1.0 h205dda4_1
+    - libgomp 16.1.0 h8acb6b2_1
+  run:
+    - libgcc >=14
+test:
+  commands:
+    - test ! -f ${PREFIX}/lib/liblzma.a
+    - test ! -f ${PREFIX}/lib/liblzma${SHLIB_EXT}
+    - test -f ${PREFIX}/lib/liblzma.so.*.*
+about:
+  home: http://tukaani.org/xz/
+  dev_url: http://git.tukaani.org/
+  summary: a compression library with an API similar to that of zlib
+  license: 0BSD
+  license_file:
+    - COPYING
+    - COPYING.0BSD
+extra:
+  recipe-maintainers:
+    - mingwandroid
+    - msarahan
+    - nehaljwani
+    - ocefpaf
+    - scopatz
+    - xhochy
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_31367687498
+  remote_url: https://github.com/conda-forge/xz-feedstock
+  sha: bc37fbf54469221332fc589c1404294a159f403b

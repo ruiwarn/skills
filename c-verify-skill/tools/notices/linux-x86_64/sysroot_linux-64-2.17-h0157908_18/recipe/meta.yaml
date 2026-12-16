@@ -1,0 +1,92 @@
+# This file created by conda-build 24.11.2
+# ------------------------------------------------
+
+package:
+  name: sysroot_linux-64
+  version: '2.17'
+source:
+  - folder: binary
+    sha256: 49eb081de1ddd13f5440abdbb3b42cdd01d11b74d624793ae1b80a1cf432551b
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/glibc-2.17-317.el7.x86_64.rpm
+  - folder: binary-glibc-common
+    sha256: e89e472b20c02c25fd69047abc7a0e7e3b1deeb4d5b88b17886318c8af8439d7
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/glibc-common-2.17-317.el7.x86_64.rpm
+  - folder: binary-glibc-devel
+    sha256: 57e04523b12c9aa5a0632cbfa2ff13e33f1ecec5e6bd0b609a77d9c24cebf8c4
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/glibc-devel-2.17-317.el7.x86_64.rpm
+  - folder: binary-glibc-headers
+    sha256: b7e4e19b362cbd73e09e6ee5eff3d70dbeb7cc2c702a927b8f646f324d4ec4a3
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/glibc-headers-2.17-317.el7.x86_64.rpm
+  - folder: binary-glibc-static
+    sha256: 18ee19487ec11ccebe39f52018f3d3aab7e1826bf754779ab1665104473806b7
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/glibc-static-2.17-317.el7.x86_64.rpm
+  - folder: binary-kernel-headers
+    sha256: 81b4e4f401d2402736ceba4627eaafd5b615c2cc45aa4d4f941ea79562045139
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/kernel-headers-3.10.0-1160.el7.x86_64.rpm
+  - folder: binary-freebl
+    sha256: 9949831b67f6eb68dc9df6df3e4570bd5f9301de3c7d67c41512fcaaadb40da5
+    url: https://vault.centos.org/centos/7.9.2009/os/x86_64/Packages/nss-softokn-freebl-3.44.0-8.el7_7.x86_64.rpm
+build:
+  binary_relocation: false
+  detect_binary_files_with_prefix: false
+  noarch: generic
+  number: 18
+  run_exports:
+    strong:
+      - __glibc >=2.17,<3.0.a0
+  string: h0157908_18
+requirements:
+  build: []
+  run:
+    - kernel-headers_linux-64 3.10.0 he073ed8_18
+    - tzdata
+test:
+  commands:
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/lib/libc.so.6
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/sbin/ldconfig
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/usr/lib/crt1.o
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/usr/include/limits.h
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/usr/include/gnu/stubs-64.h
+    - test -d $PREFIX/x86_64-conda-linux-gnu/sysroot/usr/share/locale
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/usr/bin/ldd
+    - test -f $PREFIX/x86_64-conda-linux-gnu/sysroot/lib/libc.so.6
+about:
+  description: 'The glibc package contains standard libraries which are used by multiple
+
+    programs on the system. In order to save disk space and memory, as well as to
+
+    make upgrading easier, common system code is kept in one place and shared
+
+    between programs. This particular package contains the most important sets of
+
+    shared libraries: the standard C library and the standard math library.
+
+    Without these two libraries, a Linux system will not function.
+
+
+    Kernel-headers includes the C header files that specify the interface between
+
+    the Linux kernel and userspace libraries and programs.  The header files
+
+    define structures and constants that are needed for building most standard
+
+    programs and are also needed for rebuilding the glibc package.
+
+    '
+  home: https://vault.centos.org/centos/7.9.2009
+  license: LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+    AND MPL-2.0
+  license_family: GPL
+  license_file: nss-license
+  summary: (CDT) The GNU libc libraries and header files for the Linux kernel for
+    use by glibc
+extra:
+  copy_test_source_files: true
+  final: true
+  flow_run_id: azure_20241227.2.1
+  recipe-maintainers:
+    - beckermr
+    - isuruf
+    - scopatz
+  remote_url: https://github.com/conda-forge/linux-sysroot-feedstock
+  sha: 9e4c12a3bb78a625149b4b2a8c7d3a2702b3abf7

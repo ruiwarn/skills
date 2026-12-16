@@ -1,0 +1,98 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: cctools_impl_osx-arm64
+  version: 1030.6.3
+source:
+  - url: https://github.com/tpoechtrager/cctools-port/archive/e5dfc5633cb9060a94d16b8d78a01eb0b3620021.tar.gz
+    sha256: 71b56ff5dd5ce4ee4aa70113cae73fc349968518839222b0ba391e06f04dec66
+    patches:
+      - patches/0001-Don-t-link-with-libc-abi.patch
+      - patches/0002-ld64-add-conda-specific-env-vars-to-modify-lib-searc.patch
+      - patches/0003-macos-system-dispatch.patch
+      - patches/0004-avoid-stripping-out-C-stdlib-too-zealously.patch
+      - patches/0005-fix-as-triple.patch
+      - patches/0006-Find-sigtool-codesign-first.patch
+build:
+  string: llvm23_1_hf5e010b_7
+  activate_in_script: true
+  ignore_run_exports:
+    - zlib
+  number: 7
+requirements:
+  build:
+    - autoconf 2.72 pl5321hd3c70e0_1
+    - automake 1.19 h820172f_0
+    - clang_bootstrap_osx-arm64 21.1.8 hd5368c5_35
+    - libiconv 1.18 he4c29f2_3
+    - libintl 0.25.1 hae62183_2
+    - m4 1.4.21 h84a0fba_0
+    - macosx_deployment_target_osx-arm64 11.0 h214bdd9_7
+    - make 4.4.1 h63fc045_4
+    - perl 5.44.0 1_hb001647_perl5
+    - sed 4.10 h5c09db4_0
+  host:
+    - ca-certificates 2026.10.23 hbd8a1cb_0
+    - icu 78.3 py310h579977c_2
+    - ld64_osx-arm64 >=956.6,<956.7.0a0
+    - libcxx 23.1.4 h55c6f16_2
+    - libiconv 1.18 he4c29f2_3
+    - libllvm23 23.1.4 h759d1ac_1
+    - liblzma 5.8.3 h8088a28_1
+    - libsigtool 0.1.3 h98dc951_1
+    - libxml2 2.15.4 h550178d_1
+    - libxml2-16 2.15.4 heb56d2d_1
+    - libzlib 1.3.2 h8088a28_3
+    - llvm 23.1.4 he9a5262_1
+    - llvm-tools 23.1.4 hdb3d66b_1
+    - llvm-tools-23 23.1.4 h79441dc_1
+    - llvmdev 23.1.4 h79441dc_1
+    - ncurses 6.6 he64c551_1
+    - openssl 3.6.5 h55eecbc_0
+    - sigtool-codesign 0.1.3 h98dc951_1
+    - tapi 1600.0.11.8 hb561403_4
+    - zlib 1.3.2 h8088a28_3
+    - zstd 1.5.7 hf451053_7
+  run:
+    - __osx >=11.0
+    - ld64_osx-arm64 >=956.6,<956.7.0a0
+    - libcxx
+    - libllvm23 >=23.1.4,<23.2.0a0
+    - libzlib >=1.3.2,<2.0a0
+    - llvm-tools 23.1.*
+    - sigtool-codesign
+  run_constrained:
+    - cctools 1030.6.3.*
+    - clang 23.1.*
+    - ld64 956.6.*
+test:
+  commands:
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-ar
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-as
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-ld
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-install_name_tool
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-otool
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-ranlib
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-strip
+    - test -f $PREFIX/bin/arm64-apple-darwin20.0.0-c++filt
+    - $PREFIX/bin/arm64-apple-darwin20.0.0-otool -l $PREFIX/bin/arm64-apple-darwin20.0.0-otool
+    - unset PATH
+    - $PREFIX/bin/arm64-apple-darwin20.0.0-otool --version
+about:
+  home: https://github.com/tpoechtrager/cctools-port
+  license: APSL-2.0
+  license_family: Other
+  license_file: cctools/APPLE_LICENSE
+  summary: Assembler, archiver, ranlib, libtool, otool et al for Darwin Mach-O files
+extra:
+  recipe-maintainers:
+    - davidbrochart
+    - h-vetinari
+    - isuruf
+    - katietz
+  final: true
+  copy_test_source_files: true
+  flow_run_id: azure_20261029.2.1
+  remote_url: https://github.com/conda-forge/cctools-and-ld64-feedstock
+  sha: 4abb7f08f1f1420ebd1b291081578bdee0891e95

@@ -1,0 +1,52 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: compiler-rt
+  version: 23.1.4
+source:
+  url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+  sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+  patches:
+    - patches/0001-no-code-sign.patch
+    - patches/0002-Revert-Declare-_availability_version_check-as-weak_i.patch
+build:
+  number: '0'
+  noarch: false
+  noarch_python: false
+  python_version_independent: false
+  string: ha770c72_0
+requirements:
+  run:
+    - compiler-rt23 23.1.4 h7148c6a_0
+    - libcompiler-rt 23.1.4 h7148c6a_0
+  run_constrained:
+    - clang 23.1.4
+  build: []
+test:
+  commands:
+    - test -f $PREFIX/lib/clang/23/include/sanitizer/asan_interface.h
+about:
+  home: http://llvm.org/
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: compiler-rt/LICENSE.TXT
+  summary: compiler-rt runtime libraries
+  dev_url: https://github.com/llvm/llvm-project
+  description: "builtins - low-level target-specific hooks required by code generation\
+    \ and other\n  runtime components\nsanitizer runtimes - AddressSanitizer, ThreadSanitizer,\
+    \ UndefinedBehaviorSanitizer,\n  MemorySanitizer, LeakSanitizer, DataFlowSanitizer\n\
+    profile - library which is used to collect coverage information\nBlocksRuntime\
+    \ - target-independent implementation of Apple \"Blocks\" runtime\n  interfaces\n"
+extra:
+  recipe-maintainers:
+    - SylvainCorlay
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+  feedstock-name: compiler-rt
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_39560420085
+  remote_url: https://github.com/conda-forge/compiler-rt-feedstock
+  sha: fbd73061e7ac0a23e4731f4a7c95d3271da8c6f6

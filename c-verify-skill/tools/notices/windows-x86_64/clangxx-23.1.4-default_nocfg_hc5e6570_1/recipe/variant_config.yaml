@@ -1,0 +1,14 @@
+TARGET: x86_64-pc-windows-msvc
+TARGET_NO_VER: x86_64-pc-windows-msvc
+build_platform: win-64
+c_stdlib: vs
+channel_sources: conda-forge
+channel_targets: conda-forge main
+clang: 23.1.4 default_nocfg_hf5e0f4b_1
+cxx_compiler: vs2022
+libxml2_devel: '2.15'
+target_platform: win-64
+variant: default
+with_cfg: false
+zlib: '1'
+zstd: '1.5'

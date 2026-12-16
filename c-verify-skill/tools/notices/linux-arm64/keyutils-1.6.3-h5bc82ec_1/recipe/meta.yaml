@@ -1,0 +1,78 @@
+# This file created by conda-build 26.7.0
+# meta.yaml template originally from:
+# /home/conda/recipe_root, last modified Fri Aug 14 20:24:38 2026
+# ------------------------------------------------
+
+package:
+  name: keyutils
+  version: 1.6.3
+source:
+  url: https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz
+  sha256: a61d5706136ae4c05bd48f86186bcfdbd88dd8bd5107e3e195c924cfc1b39bb4
+  patches:
+    - patches/0001-Make-endian-detection-in-work-on-non-RHEL-distributi.patch
+    - patches/0002-Fix-installing-shared-library-symlinks-with-DESTDIR.patch
+build:
+  number: '1'
+  run_exports:
+    - keyutils >=1.6.3,<2.0a0
+  string: h5bc82ec_1
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_102
+    - binutils_linux-aarch64 2.46.1 default_hf1166c9_102
+    - conda-gcc-specs 15.3.0 hbdd0822_1
+    - file 5.48 h3053828_1
+    - gcc 15.3.0 hfdd745d_1
+    - gcc_impl_linux-aarch64 15.3.0 h7f08dc7_1
+    - gcc_linux-aarch64 15.3.0 h2b28b3f_0
+    - gxx 15.3.0 h15173b7_1
+    - gxx_impl_linux-aarch64 15.3.0 hcb04d1e_1
+    - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+    - ld_impl_linux-aarch64 2.46.1 default_h1979696_102
+    - libgcc 16.1.0 h205dda4_1
+    - libgcc-devel_linux-aarch64 15.3.0 h6e7e4e0_101
+    - libgomp 16.1.0 h8acb6b2_1
+    - libmagic 5.48 h1abf092_1
+    - libsanitizer 15.3.0 he541324_1
+    - libstdcxx 16.1.0 hef695bb_1
+    - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_101
+    - libzlib 1.3.2 hdc9db2a_3
+    - make 4.4.1 he30d5cf_3
+    - sysroot_linux-aarch64 2.17 h68829e0_18
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 h9d15635_7
+  host:
+    - _openmp_mutex 4.5 20_gnu
+    - libgcc 16.1.0 h205dda4_1
+    - libgomp 16.1.0 h8acb6b2_1
+  run:
+    - libgcc >=15
+test:
+  commands:
+    - test -f ${PREFIX}/lib/libkeyutils.so
+    - keyctl --version | grep '1.6.3'
+about:
+  home: https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/
+  license: LGPL-2.1-or-later
+  license_file: LICENCE.LGPL
+  summary: Linux Key Management Utilities
+  description: 'Keyutils is a set of utilities for managing the key retention facility
+    in
+
+    the kernel, which can be used by filesystems, block devices and more to
+
+    gain and retain the authorization and encryption keys required to perform
+
+    secure operations.
+
+    '
+extra:
+  recipe-maintainers:
+    - chrisburr
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_31837762806
+  remote_url: https://github.com/conda-forge/keyutils-feedstock
+  sha: 42ba6a5b07dc968ff22743db1f52fb8500181e3a

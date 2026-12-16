@@ -1,0 +1,115 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: llvm-tools
+  version: 23.1.4
+source:
+  url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+  sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+  patches:
+    - patches/0001-pass-through-QEMU_LD_PREFIX-SDKROOT.patch
+build:
+  activate_in_script: true
+  number: 1
+  string: h7148c6a_1
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - binutils_impl_linux-64 2.46.1 default_hfdba357_103
+    - binutils_linux-64 2.46.1 default_h4852527_103
+    - bzip2 1.0.8 hda65f42_10
+    - c-ares 1.34.9 hebe6cf0_0
+    - ca-certificates 2026.10.19 hbd8a1cb_0
+    - cmake 4.4.4 hff7ac6b_0
+    - gcc_impl_linux-64 15.3.0 h6ad849d_7
+    - gcc_linux-64 15.3.0 h7df7c86_2
+    - gxx_impl_linux-64 15.3.0 h90d9265_7
+    - gxx_linux-64 15.3.0 h39dd401_2
+    - icu 78.3 py310h44b86e0_2
+    - kernel-headers_linux-64 3.10.0 he073ed8_18
+    - keyutils 1.6.3 h7cc23a3_1
+    - krb5 1.22.2 hbc21106_2
+    - ld_impl_linux-64 2.46.1 default_hbd61a6d_103
+    - libcurl 8.23.0 ha042cf0_0
+    - libedit 3.1.20260512 pl5321h373387f_0
+    - libev 4.33 h280c20c_3
+    - libexpat 2.8.5 hd2095e1_0
+    - libffi 3.7.0 h81df57d_1
+    - libgcc 16.2.0 ha9f2e26_7
+    - libgcc-devel_linux-64 15.3.0 h2b852eb_107
+    - libgomp 16.2.0 he0feb66_7
+    - liblzma 5.8.3 hb03c661_1
+    - libmpdec 4.0.0 hb03c661_2
+    - libnghttp2 1.68.1 h74cf4be_1
+    - libpsl 0.23.1 hd9e3e90_1
+    - libsanitizer 15.3.0 h54950a5_7
+    - libsqlite 3.54.1 h13e7031_0
+    - libssh2 1.11.1 h6154650_1
+    - libstdcxx 16.2.0 h934c35e_7
+    - libstdcxx-devel_linux-64 15.3.0 hb2c5482_107
+    - libuuid 2.42.4 hcfc3c73_0
+    - libuv 1.52.1 h280c20c_1
+    - libzlib 1.3.2 h25fd6f3_3
+    - ncurses 6.6 hdb14827_1
+    - ninja 1.13.2 h171cf75_1
+    - openssl 3.6.5 h781a0a9_0
+    - python 3.15.0 h6e52b48_101_cp315
+    - python_abi 3.15 9_cp315
+    - rhash 1.4.6 hb03c661_2
+    - sysroot_linux-64 2.17 h0157908_18
+    - tk 8.6.13 noxft_h1df4ec4_4
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 hb78ec9c_7
+  host:
+    - _openmp_mutex 4.5 20_gnu
+    - icu 78.3 py310h44b86e0_2
+    - libgcc 16.2.0 ha9f2e26_7
+    - libgomp 16.2.0 he0feb66_7
+    - libiconv 1.18 h0cb94f2_3
+    - libllvm23 23.1.4 h474f4eb_1
+    - liblzma 5.8.3 hb03c661_1
+    - libstdcxx 16.2.0 h934c35e_7
+    - libxml2 2.15.4 h7df9aa5_1
+    - libxml2-16 2.15.4 hf3af7cc_1
+    - libzlib 1.3.2 h25fd6f3_3
+    - llvm-tools-23 23.1.4 h7399f5f_1
+    - zstd 1.5.7 hb78ec9c_7
+  run:
+    - __glibc >=2.17,<3.0.a0
+    - libgcc >=15
+    - libllvm23 23.1.4 h474f4eb_1
+    - libstdcxx >=15
+    - llvm-tools-23 23.1.4 h7399f5f_1
+  run_constrained:
+    - clang       23.1.4
+    - clang-tools 23.1.4
+    - llvm        23.1.4
+    - llvmdev     23.1.4
+test:
+  commands:
+    - $PREFIX/bin/llc -version
+    - test ! -f $PREFIX/bin/llvm-config
+about:
+  home: http://llvm.org/
+  dev_url: https://github.com/llvm/llvm-project
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: llvm/LICENSE.TXT
+  license_family: Apache
+  summary: Development headers and libraries for LLVM
+extra:
+  recipe-maintainers:
+    - JohanMabille
+    - SylvainCorlay
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+    - timsnyder
+    - xhochy
+  feedstock-name: llvmdev
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_39554235662
+  remote_url: https://github.com/conda-forge/llvmdev-feedstock
+  sha: eb01e2c416c1bb347af1bb03c6707386d0ca0a15

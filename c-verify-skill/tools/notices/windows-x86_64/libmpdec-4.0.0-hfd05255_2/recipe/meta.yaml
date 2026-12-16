@@ -1,0 +1,49 @@
+# This file created by conda-build 26.7.0
+# ------------------------------------------------
+
+package:
+  name: libmpdec
+  version: 4.0.0
+source:
+  url: https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-4.0.0.tar.gz
+  sha256: 942445c3245b22730fd41a67a7c5c231d11cb1b9936b9c0f76334fb7d0b4468c
+  patches:
+    - fix-dll-name.diff
+    - fix-win-arm64-config.diff
+build:
+  number: '2'
+  noarch: false
+  noarch_python: false
+  python_version_independent: false
+  string: hfd05255_2
+requirements:
+  build:
+    - vs2022_win-64 19.44.35207 ha74f236_41
+    - vs_win-64 2022.14 ha74f236_41
+    - vswhere 3.1.7 h40126e0_1
+  host:
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+  run:
+    - ucrt >=10.0.20348.0
+    - vc >=14.3,<15
+    - vc14_runtime >=14.44.35208
+test:
+  commands:
+    - if not exist %LIBRARY_BIN%\libmpdec-4.dll exit 1
+about:
+  home: https://www.bytereef.org/mpdecimal/index.html
+  summary: A package for correctly-rounded arbitrary precision decimal floating point
+    arithmetic
+  license: BSD-2-Clause
+  license_file: COPYRIGHT.txt
+extra:
+  recipe-maintainers:
+    - isuruf
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_31737235328
+  remote_url: https://github.com/conda-forge/mpdecimal-feedstock
+  sha: e5502b4306f23ce83ba14385f5914d0f95d2bb53

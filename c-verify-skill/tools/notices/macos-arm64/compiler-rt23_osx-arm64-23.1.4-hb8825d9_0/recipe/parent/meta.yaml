@@ -1,0 +1,163 @@
+{% set version = "23.1.4" %}
+{% set major_ver = version.split('.')[0] %}
+
+package:
+  name: compiler-rt-packages
+  version: {{ version }}
+
+source:
+  url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-{{ version.replace(".rc", "-rc") }}.tar.gz
+  sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+  patches:
+    - patches/0001-no-code-sign.patch
+    - patches/0002-Revert-Declare-_availability_version_check-as-weak_i.patch
+
+build:
+  number: 0
+
+requirements:
+  build:
+    - cmake >=3.4.3
+    - {{ compiler('cxx') }}
+    - {{ stdlib('c') }}
+    - python *
+    - ninja
+    - llvmdev {{ version }}     # [build_platform != target_platform]
+    - clang                     # [win]
+  host:
+    - llvmdev {{ version }}
+    - libcxx   # [osx]
+    - zlib
+    - libxml2-devel
+
+outputs:
+  - name: libcompiler-rt
+    build:
+      # clang_rt.asan_dynamic-x86_64.dll is the only DLL for x64;
+      # as of LLVM v22, asan isn't being built for win-arm64
+      skip: true  # [win and arm64]
+      run_exports:
+        - {{ pin_subpackage("libcompiler-rt", max_pin=None) }}
+    requirements:
+      build:
+        - {{ compiler('cxx') }}
+        - {{ stdlib('c') }}
+      host:
+      run:
+      run_constrained:
+        # This is when compiler-rt and compiler-rt_{{ target_platform }} split
+        - compiler-rt >=9.0.1
+    files:
+      - lib/libclang_rt*.so        # [linux]
+      - lib/libclang_rt*.dylib     # [osx]
+      - Library/bin/clang_rt*.dll  # [win]
+    test:
+      commands:
+        - test -f $PREFIX/lib/libclang_rt.asan_osx_dynamic.dylib               # [osx]
+        - test -f $PREFIX/lib/libclang_rt.tsan-x86_64.so                       # [linux and x86_64]
+        - if not exist %LIBRARY_BIN%\clang_rt.asan_dynamic-x86_64.dll exit 1   # [win and x64_64]
+        - if not exist %LIBRARY_BIN%\clang_rt.asan_dynamic-aarch64.dll exit 1  # [win and arm64]
+
+  - name: compiler-rt{{ major_ver }}_{{ target_platform }}
+    build:
+      noarch: generic
+      ignore_run_exports_from:
+        - {{ compiler('cxx') }}
+        - {{ stdlib('c') }}
+      detect_binary_files_with_prefix: false  # [win]
+    requirements:
+      build:
+        - {{ compiler('cxx') }}
+        - {{ stdlib('c') }}
+      host:
+      run:
+      run_constrained:
+        # This is when compiler-rt and compiler-rt_{{ target_platform }} split
+        - compiler-rt >=9.0.1
+    files:
+      - lib/clang/{{ major_ver }}/lib   # [unix]
+      # avoid "Library\" for noarch output
+      - lib\clang\{{ major_ver }}\lib   # [win]
+    test:
+      commands:
+        - test -f $PREFIX/lib/clang/{{ major_ver }}/lib/darwin/libclang_rt.osx.a                            # [osx]
+        - if not exist %PREFIX%\lib\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-x86_64.lib exit 1   # [win and x64_64]
+        - if not exist %PREFIX%\lib\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-aarch64.lib exit 1  # [win and arm64]
+
+  - name: compiler-rt{{ major_ver }}
+    requirements:
+      build:
+        - {{ compiler('cxx') }}
+        - {{ stdlib('c') }}
+      host:
+      run:
+        - compiler-rt{{ major_ver }}_{{ target_platform }} {{ version }}
+    files:
+      - lib/clang/{{ major_ver }}/share             # [unix]
+      - lib/clang/{{ major_ver }}/include           # [unix]
+      # standard windows layout for arch-specific output
+      - Library\lib\clang\{{ major_ver }}\share     # [win]
+      - Library\lib\clang\{{ major_ver }}\include   # [win]
+      - Library\lib\clang\{{ major_ver }}\lib       # [win]
+    test:
+      # files:
+      #   - test.c.in
+      commands:
+        # TODO: move this test to clang
+        # {% set NEW_TARGET="10." ~ (((MACOSX_DEPLOYMENT_TARGET|default("10.13")).split(".")[1])|int + 1) %}
+        # - sed "s/@MACOSX_DEPLOYMENT_TARGET@/{{ NEW_TARGET }}/g" test.c.in > test.c
+        # - clang -mmacosx-version-min={{ MACOSX_DEPLOYMENT_TARGET }} test.c  # [osx]
+        - test -f $PREFIX/lib/clang/{{ major_ver }}/include/sanitizer/asan_interface.h                       # [unix]
+        - if not exist %LIBRARY_LIB%\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-x86_64.lib exit 1   # [win and x64_64]
+        - if not exist %LIBRARY_LIB%\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-aarch64.lib exit 1  # [win and arm64]
+
+  - name: compiler-rt_{{ target_platform }}
+    build:
+      noarch: generic
+    requirements:
+      run:
+        - {{ pin_subpackage("compiler-rt" ~ major_ver ~ "_" ~ target_platform, exact=True) }}
+      run_constrained:
+        - clang {{ version }}
+    test:
+      commands:
+        - test -f $PREFIX/lib/clang/{{ major_ver }}/lib/darwin/libclang_rt.osx.a                            # [osx]
+        - if not exist %PREFIX%\lib\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-x86_64.lib exit 1   # [win and x64_64]
+        - if not exist %PREFIX%\lib\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-aarch64.lib exit 1  # [win and arm64]
+
+  - name: compiler-rt
+    requirements:
+      run:
+        - {{ pin_subpackage("compiler-rt" ~ major_ver, exact=True) }}
+        - {{ pin_subpackage("libcompiler-rt", exact=True) }}            # [not (win and arm64)]
+      run_constrained:
+        - clang {{ version }}
+    test:
+      commands:
+        - test -f $PREFIX/lib/clang/{{ major_ver }}/include/sanitizer/asan_interface.h                       # [unix]
+        - if not exist %LIBRARY_LIB%\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-x86_64.lib exit 1   # [win and x64_64]
+        - if not exist %LIBRARY_LIB%\clang\{{ major_ver }}\lib\windows\clang_rt.builtins-aarch64.lib exit 1  # [win and arm64]
+
+about:
+  home: http://llvm.org/
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: compiler-rt/LICENSE.TXT
+  summary: compiler-rt runtime libraries
+  dev_url: https://github.com/llvm/llvm-project
+  description: |
+    builtins - low-level target-specific hooks required by code generation and other
+      runtime components
+    sanitizer runtimes - AddressSanitizer, ThreadSanitizer, UndefinedBehaviorSanitizer,
+      MemorySanitizer, LeakSanitizer, DataFlowSanitizer
+    profile - library which is used to collect coverage information
+    BlocksRuntime - target-independent implementation of Apple "Blocks" runtime
+      interfaces
+
+extra:
+  recipe-maintainers:
+    - SylvainCorlay
+    - inducer
+    - jakirkham
+    - isuruf
+    - h-vetinari
+  feedstock-name: compiler-rt

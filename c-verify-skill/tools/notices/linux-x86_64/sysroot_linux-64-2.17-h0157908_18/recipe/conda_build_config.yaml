@@ -1,0 +1,45 @@
+CI: azure
+c_compiler: gcc
+cdt_name: conda
+centos_machine: x86_64
+channel_sources: conda-forge
+channel_targets: conda-forge main
+cpu_optimization_target: nocona
+cran_mirror: https://cran.r-project.org
+cross_target_platform: linux-64
+ctng_vendor: conda
+cxx_compiler: gxx
+docker_image: quay.io/condaforge/linux-anvil-x86_64:alma9
+extend_keys:
+- extend_keys
+- ignore_build_only_deps
+- ignore_version
+- pin_run_as_build
+fortran_compiler: gfortran
+ignore_build_only_deps:
+- numpy
+- python
+lua: '5'
+numpy: '1.26'
+perl: 5.26.2
+pin_run_as_build:
+  python:
+    max_pin: x.x
+    min_pin: x.x
+  r-base:
+    max_pin: x.x
+    min_pin: x.x
+python: '3.12'
+r_base: '3.5'
+sysroot_cdt_arch: x86_64
+sysroot_cdt_name: cos7
+target_machine: x86_64
+target_platform: linux-64
+with_crypt: 'false'
+zip_keys:
+- - target_machine
+  - cross_target_platform
+  - centos_machine
+  - sysroot_cdt_arch
+- - channel_targets
+  - with_crypt

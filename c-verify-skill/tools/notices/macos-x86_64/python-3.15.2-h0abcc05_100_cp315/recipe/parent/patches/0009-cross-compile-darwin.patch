@@ -1,0 +1,78 @@
+From e907c26cabb5b057db06fc0790af24bf9cc72530 Mon Sep 17 00:00:00 2001
+From: Ray Donnelly <mingw.android@gmail.com>
+Date: Fri, 2 Oct 2020 00:03:12 +0200
+Subject: [PATCH 09/28] cross compile darwin
+
+By Isuru Fernando.
+---
+ Lib/platform.py | 7 ++++++-
+ configure       | 6 ++++++
+ configure.ac    | 6 ++++++
+ 3 files changed, 18 insertions(+), 1 deletion(-)
+
+diff --git a/Lib/platform.py b/Lib/platform.py
+index 36489d4..3727884 100644
+--- a/Lib/platform.py
++++ b/Lib/platform.py
+@@ -474,7 +474,12 @@ def win32_ver(release='', version='', csd='', ptype=''):
+ def _mac_ver_xml():
+     fn = '/System/Library/CoreServices/SystemVersion.plist'
+     if not os.path.exists(fn):
+-        return None
++        if 'SDKROOT' in os.environ:
++            fn = os.environ['SDKROOT'] + fn
++            if not os.path.exists(fn):
++                return None
++        else:
++            return None
+ 
+     try:
+         import plistlib
+diff --git a/configure b/configure
+index 6f7ff1b..1c7a694 100755
+--- a/configure
++++ b/configure
+@@ -4157,6 +4157,9 @@ then
+ 	*-*-linux*)
+ 		ac_sys_system=Linux
+ 		;;
++	*-*-darwin*)
++		ac_sys_system=Darwin
++		;;
+ 	*-*-cygwin*)
+ 		ac_sys_system=Cygwin
+ 		;;
+@@ -4640,6 +4643,9 @@ if test "$cross_compiling" = yes; then
+ 		esac
+ 		;;
+ 	*-gnu)
++		_host_ident=$host_cpu
++                ;;
++	*-*-darwin*)
+ 		_host_ident=$host_cpu
+ 		;;
+ 	*-*-cygwin*)
+diff --git a/configure.ac b/configure.ac
+index 9923805..022ff40 100644
+--- a/configure.ac
++++ b/configure.ac
+@@ -339,6 +339,9 @@ then
+ 	*-*-linux*)
+ 		ac_sys_system=Linux
+ 		;;
++	*-*-darwin*)
++		ac_sys_system=Darwin
++		;;
+ 	*-*-cygwin*)
+ 		ac_sys_system=Cygwin
+ 		;;
+@@ -792,6 +795,9 @@ if test "$cross_compiling" = yes; then
+ 	*-gnu)
+ 		_host_ident=$host_cpu
+ 		;;
++	*-*-darwin*)
++		_host_ident=$host_cpu
++		;;
+ 	*-*-cygwin*)
+ 		_host_ident=
+ 		;;

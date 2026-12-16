@@ -1,0 +1,1597 @@
+recipe:
+  schema_version: 1
+  context:
+    version: 23.1.4
+    build_number: 1
+    major_version: '23'
+    tail_version: '4'
+    maj_min: '23.1'
+    extra: ''
+    sover: '23.1'
+    cli_version: 23.1.4
+    libclang_soversion: '13'
+  package:
+    name: clang_impl_linux-aarch64
+    version: 23.1.4
+  build:
+    number: 1
+    string: default_hdc023f8_1
+    script: []
+    files:
+    - bin/aarch64-conda-linux-gnu-clang
+    - bin/aarch64-conda-linux-gnu-clang-cpp
+    variant:
+      down_prioritize_variant: 0
+  requirements:
+    run:
+    - pin_subpackage:
+        name: clang-23
+        exact: true
+    - compiler-rt_linux-aarch64 ==23.1.4
+    - compiler-rt ==23.1.4
+    - binutils_impl_linux-aarch64
+    - libgcc-devel_linux-aarch64
+    - sysroot_linux-aarch64
+  tests:
+  - script:
+    - aarch64-conda-linux-gnu-clang --version
+    - aarch64-conda-linux-gnu-clang-cpp --version
+  about:
+    homepage: http://llvm.org/
+    repository: https://github.com/llvm/llvm-project
+    documentation: https://clang.llvm.org/
+    license: Apache-2.0 WITH LLVM-exception
+    license_file:
+    - clang/LICENSE.TXT
+    summary: Development headers and libraries for Clang
+  extra:
+    recipe-maintainers:
+    - JohanMabille
+    - inducer
+    - isuruf
+    - jakirkham
+    - katietz
+    - SylvainCorlay
+    - timsnyder
+    - chrisburr
+    - xhochy
+    - h-vetinari
+    feedstock-name: clangdev
+  staging_caches:
+  - name: clangdev-stage
+    build:
+      string: null
+      script:
+        env:
+          PKG_VERSION: 23.1.4
+          TARGET: aarch64-conda-linux-gnu
+          TARGET_NO_VER: aarch64-conda-linux-gnu
+        file: build
+    requirements:
+      build:
+      - sysroot_linux-aarch64 2.17.*
+      - gxx_linux-aarch64 15.*
+      - cmake
+      - python >3
+      - make
+      host:
+      - llvmdev ==23.1.4
+      - libxml2-devel
+      - zlib
+      - zstd
+    source:
+    - url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+      sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+      patches:
+      - patches/0001-Find-conda-gcc-installation.patch
+      - patches/0002-Fix-sysroot-detection-for-linux.patch
+      - patches/0003-clang-add-conda-specific-env-var-CONDA_BUILD_SYSROOT.patch
+      - patches/0004-Fix-normalizeProgramName-s-handling-of-dots-outside-.patch
+      - patches/0005-set-libclang-SOVERSION-unconditionally.patch
+      - patches/0006-Make-PIE-default-on-macOS-too.patch
+      - patches/0007-Find-ROCm-device-library-in-conda-layout.patch
+      - patches/0008-Add-conda-mingw-paths.patch
+      - patches/0009-Look-for-libLTO.dylib-in-the-versioned-ResourceDir.patch
+      filter:
+      - cmake/*
+      - clang/*
+      - clang-tools-extra/*
+  inherits_from:
+    cache_name: clangdev-stage
+    inherit_run_exports: true
+build_configuration:
+  target_platform: linux-aarch64
+  host_platform:
+    platform: linux-aarch64
+    virtual_packages:
+    - __unix=0=0
+    - __linux=7.0.0=0
+    - __glibc=2.39=0
+    - __archspec=1=neoverse_n2
+  build_platform:
+    platform: linux-aarch64
+    virtual_packages:
+    - __unix=0=0
+    - __linux=7.0.0=0
+    - __glibc=2.39=0
+    - __archspec=1=neoverse_n2
+  variant:
+    TARGET: aarch64-conda-linux-gnu
+    TARGET_NO_VER: aarch64-conda-linux-gnu
+    build_platform: linux-aarch64
+    c_stdlib: sysroot
+    c_stdlib_version: '2.17'
+    channel_sources: conda-forge
+    channel_targets: conda-forge main
+    clang_23: 23.1.4 default_h807fe02_1
+    cxx_compiler: gxx
+    cxx_compiler_version: '15'
+    libxml2_devel: '2.15'
+    target_platform: linux-aarch64
+    variant: default
+    zlib: '1'
+    zstd: '1.5'
+  hash:
+    hash: dc023f8
+  directories:
+    host_prefix: /home/conda/feedstock_root/build_artifacts/bld/rattler-build_clangdev_1793320081/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place
+    build_prefix: /home/conda/feedstock_root/build_artifacts/bld/rattler-build_clangdev_1793320081/build_env
+    work_dir: /home/conda/feedstock_root/build_artifacts/bld/rattler-build_clangdev_1793320081/work
+    build_dir: /home/conda/feedstock_root/build_artifacts/bld/rattler-build_clangdev_1793320081
+  channels:
+  - https://conda.anaconda.org/conda-forge
+  channel_priority: strict
+  solve_strategy: highest
+  timestamp: 2026-10-30T00:28:01.850788112Z
+  subpackages:
+    clang-23:
+      name: clang-23
+      version: 23.1.4
+      build_string: default_h807fe02_1
+    clang_impl_linux-aarch64:
+      name: clang_impl_linux-aarch64
+      version: 23.1.4
+      build_string: default_hdc023f8_1
+    libclang:
+      name: libclang
+      version: 23.1.4
+      build_string: default_h19ca436_1
+    libclang-cpp:
+      name: libclang-cpp
+      version: 23.1.4
+      build_string: default_h807fe02_1
+    libclang-cpp23.1:
+      name: libclang-cpp23.1
+      version: 23.1.4
+      build_string: default_h01b09c7_1
+    libclang13:
+      name: libclang13
+      version: 23.1.4
+      build_string: default_h807fe02_1
+  packaging_settings:
+    archive_type: conda
+    compression_level: 15
+finalized_dependencies:
+  build: null
+  host: null
+  run:
+    depends:
+    - pin_subpackage: clang-23
+      exact: true
+      spec: clang-23 ==23.1.4 default_h807fe02_1
+    - source: compiler-rt_linux-aarch64 ==23.1.4
+    - source: compiler-rt ==23.1.4
+    - source: binutils_impl_linux-aarch64
+    - source: libgcc-devel_linux-aarch64
+    - source: sysroot_linux-aarch64
+    - spec: libstdcxx >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    - spec: libgcc >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    - spec: libzlib >=1.3.2,<2.0a0
+      from: host
+      run_export: zlib
+    - spec: libxml2
+      from: host
+      run_export: libxml2-devel
+    - spec: libxml2-16 >=2.15.4
+      from: host
+      run_export: libxml2-devel
+    - spec: zstd >=1.5.7,<1.6.0a0
+      from: host
+      run_export: zstd
+    constraints: []
+finalized_sources: []
+finalized_cache_dependencies:
+  build:
+    specs:
+    - source: sysroot_linux-aarch64 2.17.*
+    - source: gxx_linux-aarch64 15.*
+    - source: cmake
+    - source: python >3
+    - source: make
+    resolved:
+    - build: h68829e0_18
+      build_number: 18
+      depends:
+      - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+      - tzdata
+      license: LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later AND MPL-2.0
+      license_family: GPL
+      md5: 5af44a8494602d062a4c6f019bcb6116
+      name: sysroot_linux-aarch64
+      noarch: generic
+      run_exports: {}
+      sha256: 1e478bfd87c296829e62f0cae37e591568c2dcfc90ee6228c285bb1c7130b915
+      size: 15739604
+      subdir: noarch
+      timestamp: 1735290496248
+      version: '2.17'
+      fn: sysroot_linux-aarch64-2.17-h68829e0_18.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-aarch64-2.17-h68829e0_18.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h05a177a_18
+      build_number: 18
+      constrains:
+      - sysroot_linux-aarch64 ==2.17
+      depends: []
+      license: LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later AND MPL-2.0
+      license_family: GPL
+      md5: 40ebaa9844bc99af99fc1beaed90b379
+      name: kernel-headers_linux-aarch64
+      noarch: generic
+      run_exports: {}
+      sha256: 99731884b26d5801c931f6ed4e1d40f0d1b2efc60ab2d1d49e9b3a6508a390df
+      size: 1113306
+      subdir: noarch
+      timestamp: 1729794501866
+      version: 4.18.0
+      fn: kernel-headers_linux-aarch64-4.18.0-h05a177a_18.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-aarch64-4.18.0-h05a177a_18.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h239444a_2
+      build_number: 2
+      depends:
+      - gxx_impl_linux-aarch64 15.3.0.*
+      - gcc_linux-aarch64 ==15.3.0 h2b28b3f_2
+      - binutils_linux-aarch64
+      - sysroot_linux-aarch64
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 87b26b4afd83ddf11567874792b4dc9d
+      name: gxx_linux-aarch64
+      run_exports:
+        strong:
+        - libstdcxx >=15
+        - libgcc >=15
+      sha256: fa3fd554ed0d7688bb2467695f98ff0e6e343c0a5e84d7b587939e41e9d97391
+      size: 28579
+      subdir: linux-aarch64
+      timestamp: 1789573336077
+      version: 15.3.0
+      fn: gxx_linux-aarch64-15.3.0-h239444a_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/gxx_linux-aarch64-15.3.0-h239444a_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h2b28b3f_2
+      build_number: 2
+      depends:
+      - gcc_impl_linux-aarch64 15.3.0.*
+      - binutils_linux-aarch64
+      - sysroot_linux-aarch64
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 806246faaa4f3b6380c34831bd56f037
+      name: gcc_linux-aarch64
+      run_exports:
+        strong:
+        - libgcc >=15
+      sha256: 4e91b2c53f769a935b7c0492bab3b26aac110f8679c59e859e317d3712577b0b
+      size: 30145
+      subdir: linux-aarch64
+      timestamp: 1789573336077
+      version: 15.3.0
+      fn: gcc_linux-aarch64-15.3.0-h2b28b3f_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc_linux-aarch64-15.3.0-h2b28b3f_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hcbeb305_0
+      build_number: 0
+      depends:
+      - libstdcxx >=15
+      - libgcc >=15
+      - libuv >=1.52.1,<2.0a0
+      - ncurses >=6.6,<7.0a0
+      - liblzma >=5.8.3,<6.0a0
+      - libzlib >=1.3.2,<2.0a0
+      - bzip2 >=1.0.8,<2.0a0
+      - rhash >=1.4.6,<2.0a0
+      - zstd >=1.5.7,<1.6.0a0
+      - libcurl >=8.23.0,<9.0a0
+      - libexpat >=2.9.0,<3.0a0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: e67d6face714b570ca9243958ab26b49
+      name: cmake
+      run_exports: {}
+      sha256: 03939657116236bf5591870357e6afcc82da502d61dde217b0eb0a5d97264a7b
+      size: 25498035
+      subdir: linux-aarch64
+      timestamp: 1793157042358
+      version: 4.4.5
+      fn: cmake-4.4.5-hcbeb305_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/cmake-4.4.5-hcbeb305_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h4154aff_0
+      build_number: 0
+      constrains:
+      - expat 2.9.0.*
+      depends:
+      - libgcc >=15
+      license: MIT
+      license_family: MIT
+      md5: cb3ce9ae94bc74f792c119312e03bcf7
+      name: libexpat
+      run_exports: {}
+      sha256: d3327ab1086334309cab3cf533c95f70c44dcbb8f66a99a92b23fb0f3f20f1da
+      size: 80340
+      subdir: linux-aarch64
+      timestamp: 1793054214232
+      version: 2.9.0
+      fn: libexpat-2.9.0-h4154aff_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libexpat-2.9.0-h4154aff_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h86273da_0
+      build_number: 0
+      depends:
+      - krb5 >=1.22.2,<1.23.0a0
+      - libgcc >=15
+      - libnghttp2 >=1.68.1,<2.0a0
+      - libpsl >=0.23.1,<0.24.0a0
+      - libssh2 >=1.11.1,<2.0a0
+      - libzlib >=1.3.2,<2.0a0
+      - openssl >=3.5.9,<4.0a0
+      - zstd >=1.5.7,<1.6.0a0
+      license: curl
+      license_family: MIT
+      md5: 23729bcd7d0045ad537a9cfa6329ac51
+      name: libcurl
+      run_exports:
+        weak:
+        - libcurl >=8.23.0,<9.0a0
+      sha256: 4a9bc4ef7f6ddaef61a900d360214fb285c6aa474a3d7e1c5e4e42b4b2e36697
+      size: 529565
+      subdir: linux-aarch64
+      timestamp: 1791990806492
+      version: 8.23.0
+      fn: libcurl-8.23.0-h86273da_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libcurl-8.23.0-h86273da_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h0c7c799_100_cp315
+      build_number: 100
+      depends:
+      - bzip2 >=1.0.8,<2.0a0
+      - ld_impl_linux-aarch64 >=2.36.1
+      - libedit >=3.1.20260512,<3.2.0a0
+      - libexpat >=2.8.5,<3.0a0
+      - libffi >=3.7.0,<3.8.0a0
+      - libgcc >=15
+      - liblzma >=5.8.3,<6.0a0
+      - libmpdec >=4.0.0,<5.0a0
+      - libsqlite >=3.54.1,<4.0a0
+      - libuuid >=2.42.4,<3.0a0
+      - libzlib >=1.3.2,<2.0a0
+      - ncurses >=6.6,<7.0a0
+      - openssl >=3.5.9,<4.0a0
+      - python_abi 3.15.* *_cp315
+      - tk >=8.6.13,<8.7.0a0
+      - tzdata
+      - zstd >=1.5.7,<1.6.0a0
+      license: Python-2.0
+      md5: 9874b7ceebe929da370eddcc23314fa3
+      name: python
+      python_site_packages_path: lib/python3.15/site-packages
+      run_exports:
+        weak:
+        - python_abi 3.15.* *_cp315
+        noarch:
+        - python
+      sha256: 788a8c701af3fb86e7e7d8f40335804959e796c705b7b7e9a409de2eea8ded18
+      size: 27765007
+      subdir: linux-aarch64
+      timestamp: 1793015442708
+      version: 3.15.2
+      fn: python-3.15.2-h0c7c799_100_cp315.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/python-3.15.2-h0c7c799_100_cp315.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hd6fdeab_0
+      build_number: 0
+      depends:
+      - libgcc >=15
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 9d63e86dc027166aaaeb0c99a0a90fd7
+      name: libuuid
+      run_exports:
+        weak:
+        - libuuid >=2.42.4,<3.0a0
+      sha256: 4d94770cc7c47eb4a0d7b92f16d7a450506d1a82406d63c987d6208ab2fb8a16
+      size: 36296
+      subdir: linux-aarch64
+      timestamp: 1790121454455
+      version: 2.42.4
+      fn: libuuid-2.42.4-hd6fdeab_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: pl5321hc48eb74_0
+      build_number: 0
+      depends:
+      - ncurses
+      - libgcc >=14
+      - ncurses >=6.6,<7.0a0
+      license: BSD-2-Clause
+      license_family: BSD
+      md5: 3ffb447961508502fc81e063ca2071cb
+      name: libedit
+      run_exports:
+        weak:
+        - libedit >=3.1.20260512,<3.2.0a0
+      sha256: 58fd637d0219016bb69edf2973b089975de283e8a38149d69ef586b8fc4ad90b
+      size: 149680
+      subdir: linux-aarch64
+      timestamp: 1791327362947
+      version: 3.1.20260512
+      fn: libedit-3.1.20260512-pl5321hc48eb74_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libedit-3.1.20260512-pl5321hc48eb74_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hfbd14cd_4
+      build_number: 4
+      depends:
+      - libgcc >=15
+      license: GPL-3.0-or-later
+      license_family: GPL
+      md5: ba510918efe95cb0acc5e084e9d7a34b
+      name: make
+      run_exports: {}
+      sha256: d2accef9d131077ad74894e05e533038e843739bd8bc3cb97a209d9f49bd176c
+      size: 587092
+      subdir: linux-aarch64
+      timestamp: 1792070309619
+      version: 4.4.1
+      fn: make-4.4.1-hfbd14cd_4.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/make-4.4.1-hfbd14cd_4.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h5d301ff_0
+      build_number: 0
+      depends: []
+      license: LicenseRef-Public-Domain
+      md5: abccc3810d2b97e570dee487f2b46e38
+      name: tzdata
+      noarch: generic
+      run_exports: {}
+      sha256: 2b7ca858879f183ce2dcc65b300f48a0133d5430550f35b23d80d405a0788dbf
+      size: 119208
+      subdir: noarch
+      timestamp: 1792758382821
+      version: 2026e
+      fn: tzdata-2026e-h5d301ff_0.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hcb04d1e_7
+      build_number: 7
+      depends:
+      - gcc_impl_linux-aarch64 15.3.0 h543efd9_7
+      - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_107
+      - sysroot_linux-aarch64
+      - tzdata
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 1300d1ce6d51343ff98b59917686c5c3
+      name: gxx_impl_linux-aarch64
+      run_exports: {}
+      sha256: 25df4cff4be63cdb6c93693b7312b2d5fc71034955d2a7748893585e46605750
+      size: 15475341
+      subdir: linux-aarch64
+      timestamp: 1790302472944
+      version: 15.3.0
+      fn: gxx_impl_linux-aarch64-15.3.0-hcb04d1e_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/gxx_impl_linux-aarch64-15.3.0-hcb04d1e_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h0e8df58_107
+      build_number: 107
+      depends:
+      - __unix
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 709858d98ee8e0e91c4efddc6d02887f
+      name: libstdcxx-devel_linux-aarch64
+      noarch: generic
+      run_exports: {}
+      sha256: 7c821bf495207ca0157b38a9d2c935356ed8dba096ffacd6676adb76c759b89c
+      size: 17521094
+      subdir: noarch
+      timestamp: 1790302146011
+      version: 15.3.0
+      fn: libstdcxx-devel_linux-aarch64-15.3.0-h0e8df58_107.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-aarch64-15.3.0-h0e8df58_107.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h543efd9_7
+      build_number: 7
+      depends:
+      - binutils_impl_linux-aarch64 >=2.46.1
+      - libgcc >=15.3.0
+      - libgcc-devel_linux-aarch64 15.3.0 h6e7e4e0_107
+      - libgomp >=15.3.0
+      - libsanitizer 15.3.0 he541324_7
+      - libstdcxx >=15.3.0
+      - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_107
+      - sysroot_linux-aarch64
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 509460640a88cadf2c9a5a4734134f51
+      name: gcc_impl_linux-aarch64
+      run_exports: {}
+      sha256: b777f7fea75988191524a694b861222eef7d859b55ef200145bdb3559b243e54
+      size: 75249934
+      subdir: linux-aarch64
+      timestamp: 1790302274160
+      version: 15.3.0
+      fn: gcc_impl_linux-aarch64-15.3.0-h543efd9_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-15.3.0-h543efd9_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he541324_7
+      build_number: 7
+      depends:
+      - libgcc >=15.3.0
+      - libstdcxx >=15.3.0
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: baffcd8b96bdc491b795ae6b979f806f
+      name: libsanitizer
+      run_exports:
+        weak:
+        - libsanitizer 15.3.0
+      sha256: 28bd5d6389f032a594dbc8cf6af4fbca85fb6b386dd85b6c8d3ce9cd13aa998b
+      size: 7284100
+      subdir: linux-aarch64
+      timestamp: 1790302233451
+      version: 15.3.0
+      fn: libsanitizer-15.3.0-he541324_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libsanitizer-15.3.0-he541324_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h6e7e4e0_107
+      build_number: 107
+      depends:
+      - __unix
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 163cf0269dc64983bc6edf481a5557fb
+      name: libgcc-devel_linux-aarch64
+      noarch: generic
+      run_exports: {}
+      sha256: e26af963eeca0f3a9b17182b1686f3a08ad3a7633e2da92b95052b320a48480d
+      size: 2346429
+      subdir: noarch
+      timestamp: 1790302128084
+      version: 15.3.0
+      fn: libgcc-devel_linux-aarch64-15.3.0-h6e7e4e0_107.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-aarch64-15.3.0-h6e7e4e0_107.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: default_hf1166c9_103
+      build_number: 103
+      depends:
+      - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_103
+      license: GPL-3.0-only
+      license_family: GPL
+      md5: 9074b4a634a2be79ee49cd85b54a7f34
+      name: binutils_linux-aarch64
+      run_exports: {}
+      sha256: 60e63ac488aac474f8a22ea465d317daa02fccd039cca75e288bd0fc37e8745a
+      size: 36474
+      subdir: linux-aarch64
+      timestamp: 1791565619784
+      version: 2.46.1
+      fn: binutils_linux-aarch64-2.46.1-default_hf1166c9_103.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/binutils_linux-aarch64-2.46.1-default_hf1166c9_103.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: default_h5f4c503_103
+      build_number: 103
+      depends:
+      - ld_impl_linux-aarch64 2.46.1 default_h1979696_103
+      - sysroot_linux-aarch64
+      - zstd >=1.5.7,<1.6.0a0
+      license: GPL-3.0-only
+      license_family: GPL
+      md5: 1ebaa45e5556156b3c7bf5bd5c527634
+      name: binutils_impl_linux-aarch64
+      run_exports: {}
+      sha256: 1827893f9d6aa13794196b1820b8003bfff0105774a323a61026a16cec6dc66d
+      size: 4911258
+      subdir: linux-aarch64
+      timestamp: 1791565579362
+      version: 2.46.1
+      fn: binutils_impl_linux-aarch64-2.46.1-default_h5f4c503_103.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/binutils_impl_linux-aarch64-2.46.1-default_h5f4c503_103.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: default_h1979696_103
+      build_number: 103
+      constrains:
+      - binutils_impl_linux-aarch64 2.46.1
+      depends:
+      - zstd >=1.5.7,<1.6.0a0
+      license: GPL-3.0-only
+      license_family: GPL
+      md5: ca781d8b499c39ddfe10e55a0347d6d9
+      name: ld_impl_linux-aarch64
+      run_exports: {}
+      sha256: 516808982ad26ebdc4a9d8f71ee86ea55d0bc95382b7bca80620e0ac220971f3
+      size: 905349
+      subdir: linux-aarch64
+      timestamp: 1791565559147
+      version: 2.46.1
+      fn: ld_impl_linux-aarch64-2.46.1-default_h1979696_103.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-default_h1979696_103.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hef695bb_7
+      build_number: 7
+      constrains:
+      - libstdcxx-ng ==16.2.0=*_7
+      depends:
+      - libgcc 16.2.0 h205dda4_7
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 6c823668e78160957d1b061ceec15c2c
+      name: libstdcxx
+      run_exports: {}
+      sha256: b241a3acfa9cdb1359112864a1241225533c92642de3000d52ae65ef5d3a9786
+      size: 6236630
+      subdir: linux-aarch64
+      timestamp: 1790302364054
+      version: 16.2.0
+      fn: libstdcxx-16.2.0-hef695bb_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h205dda4_7
+      build_number: 7
+      constrains:
+      - libgcc-ng ==16.2.0=*_7
+      - libgomp 16.2.0 h8acb6b2_7
+      depends:
+      - _openmp_mutex >=4.5
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 489d5c9dc62265b3f6a57f9a106f1caf
+      name: libgcc
+      run_exports: {}
+      sha256: eae7a3449d5a3b5351c5427137c076cc3fc826645c7bfc42dc10772b783826f1
+      size: 627793
+      subdir: linux-aarch64
+      timestamp: 1790302345214
+      version: 16.2.0
+      fn: libgcc-16.2.0-h205dda4_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h8acb6b2_7
+      build_number: 7
+      depends: []
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 259ded79ac497cfbcf5434540e8b81b6
+      name: libgomp
+      run_exports:
+        strong:
+        - _openmp_mutex >=4.5
+      sha256: 4406fd67c5beeb99b9372f9bf07aa3e40ca141e337eceebac3ff64aa72799494
+      size: 617342
+      subdir: linux-aarch64
+      timestamp: 1790302273072
+      version: 16.2.0
+      fn: libgomp-16.2.0-h8acb6b2_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h80f16a2_1
+      build_number: 1
+      depends:
+      - libgcc >=14
+      license: MIT
+      license_family: MIT
+      md5: 8e2136432f02841b9d8b848045f66d7d
+      name: libuv
+      run_exports:
+        weak:
+        - libuv >=1.52.1,<2.0a0
+      sha256: 52f4bc6e340bde53bfe38e45f6cb1080a2d5f8891da9a647087f7cc6a6edfc22
+      size: 457209
+      subdir: linux-aarch64
+      timestamp: 1785914582944
+      version: 1.52.1
+      fn: libuv-1.52.1-h80f16a2_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libuv-1.52.1-h80f16a2_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h2b6f883_1
+      build_number: 1
+      depends:
+      - libgcc >=14
+      license: X11 AND BSD-3-Clause
+      md5: c3b4349171ca987ff33a1de61f7b3f96
+      name: ncurses
+      run_exports:
+        weak:
+        - ncurses >=6.6,<7.0a0
+      sha256: d69a04914139627f0a6bfd19412d6c7f1e37edc896af84a6011e07e8bc1e69fa
+      size: 955422
+      subdir: linux-aarch64
+      timestamp: 1786355019431
+      version: '6.6'
+      fn: ncurses-6.6-h2b6f883_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he30d5cf_1
+      build_number: 1
+      constrains:
+      - xz 5.8.3.*
+      depends:
+      - libgcc >=14
+      license: 0BSD
+      md5: e0e6411a60d00186eec7c73f4118ab67
+      name: liblzma
+      run_exports:
+        weak:
+        - liblzma >=5.8.3,<6.0a0
+      sha256: f760669fd1cea27f689f411c0d5488e26ce50e382c9b63e4ad348f959850124a
+      size: 125578
+      subdir: linux-aarch64
+      timestamp: 1786348561649
+      version: 5.8.3
+      fn: liblzma-5.8.3-he30d5cf_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/liblzma-5.8.3-he30d5cf_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hdc9db2a_3
+      build_number: 3
+      constrains:
+      - zlib 1.3.2 *_3
+      depends: []
+      license: Zlib
+      license_family: Other
+      md5: bd534c2fbe56d8c2ea3b2d8f5e12bca8
+      name: libzlib
+      run_exports:
+        weak:
+        - libzlib >=1.3.2,<2.0a0
+      sha256: 76efa6cc9d7e6f5ee3bbca0939f64054af2bdfb3c3632531f8e633cf6c2ea41e
+      size: 70108
+      subdir: linux-aarch64
+      timestamp: 1785276540870
+      version: 1.3.2
+      fn: libzlib-1.3.2-hdc9db2a_3.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libzlib-1.3.2-hdc9db2a_3.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he30d5cf_2
+      build_number: 2
+      depends:
+      - libgcc >=14
+      license: MIT
+      license_family: MIT
+      md5: aa87887d8ec28a87ae84d996876e728e
+      name: rhash
+      run_exports:
+        weak:
+        - rhash >=1.4.6,<2.0a0
+      sha256: b4e49255aa581788c28f0a4a19ba49756cea968998c599f40feadcfeb80d15fb
+      size: 211434
+      subdir: linux-aarch64
+      timestamp: 1786731457243
+      version: 1.4.6
+      fn: rhash-1.4.6-he30d5cf_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h4777abc_10
+      build_number: 10
+      depends:
+      - libgcc >=14
+      license: bzip2-1.0.6
+      license_family: BSD
+      md5: fd544ef1c672d645bf78e5819cbb8f91
+      name: bzip2
+      run_exports:
+        weak:
+        - bzip2 >=1.0.8,<2.0a0
+      sha256: 24eacc8a20fd7c4616566178562bef7f9344eb4a8700cfc3180fa75a6ff9d39f
+      size: 194694
+      subdir: linux-aarch64
+      timestamp: 1785906301397
+      version: 1.0.8
+      fn: bzip2-1.0.8-h4777abc_10.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h9d15635_7
+      build_number: 7
+      depends:
+      - libzlib >=1.3.2,<2.0a0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: d942e34ac3920ba83f8b2d0169570187
+      name: zstd
+      run_exports:
+        weak:
+        - zstd >=1.5.7,<1.6.0a0
+      sha256: 427fd14bcb3b8659796fecc682716617409350fb5a98e5b7b47558a10d1a2fc7
+      size: 615477
+      subdir: linux-aarch64
+      timestamp: 1786599613561
+      version: 1.5.7
+      fn: zstd-1.5.7-h9d15635_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/zstd-1.5.7-h9d15635_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hdaad0be_1
+      build_number: 1
+      depends:
+      - libgcc >=15
+      license: MIT
+      license_family: MIT
+      md5: f9e5b3e446b526b34a7e25ecec08efd9
+      name: libffi
+      run_exports:
+        weak:
+        - libffi >=3.7.0,<3.8.0a0
+      sha256: b1879d78b622c5f4817fd6d77fe7ae3ab7b501542e3c2f4ac77198c54c62c189
+      size: 63137
+      subdir: linux-aarch64
+      timestamp: 1787753382033
+      version: 3.7.0
+      fn: libffi-3.7.0-hdaad0be_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: 9_cp315
+      build_number: 9
+      constrains:
+      - python 3.15.* *_cp315
+      depends: []
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: b23461631fe2abdbade0cb64babe7344
+      name: python_abi
+      noarch: generic
+      run_exports: {}
+      sha256: 976c4a6db967a62385aa633daaab19a929f986b979a7ad836b8b70e15ca7aefd
+      size: 6800
+      subdir: noarch
+      timestamp: 1788302827589
+      version: '3.15'
+      fn: python_abi-3.15-9_cp315.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he30d5cf_2
+      build_number: 2
+      depends:
+      - libgcc >=14
+      license: BSD-2-Clause
+      license_family: BSD
+      md5: eaaaec4776cd8a7b987c4b1782220141
+      name: libmpdec
+      run_exports: {}
+      sha256: 5d6621a2229777824386164b40c67ff804fe98dd4165354cf73ee73e282a2adf
+      size: 113885
+      subdir: linux-aarch64
+      timestamp: 1786650485380
+      version: 4.0.0
+      fn: libmpdec-4.0.0-he30d5cf_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hd30aa83_1
+      build_number: 1
+      depends:
+      - icu >=79.1,<80.0a0
+      - libgcc >=15
+      - libzlib >=1.3.2,<2.0a0
+      license: blessing
+      md5: 0cfb87d54d75ac462850c2113b1b92b7
+      name: libsqlite
+      run_exports:
+        weak:
+        - libsqlite >=3.54.1,<4.0a0
+      sha256: 237efc9679ed25e880bf553912b67321127334ff0b8edbee614aceb9de578c4f
+      size: 982785
+      subdir: linux-aarch64
+      timestamp: 1793051543409
+      version: 3.54.1
+      fn: libsqlite-3.54.1-hd30aa83_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libsqlite-3.54.1-hd30aa83_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he6ad1d5_0
+      build_number: 0
+      depends:
+      - ca-certificates
+      - libgcc >=15
+      license: Apache-2.0
+      license_family: Apache
+      md5: 92aec5ec417d2ce9ae109e6c5ad377ff
+      name: openssl
+      run_exports:
+        weak:
+        - openssl >=3.6.5,<4.0a0
+      sha256: 238136f1df197ecd89bafd728a34d0642176f3170423d13d8276746d675a9485
+      size: 3716078
+      subdir: linux-aarch64
+      timestamp: 1791097887829
+      version: 3.6.5
+      fn: openssl-3.6.5-he6ad1d5_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: noxft_hf03c496_4
+      build_number: 104
+      constrains:
+      - xorg-libx11 >=1.8.13,<2.0a0
+      depends:
+      - libgcc >=15
+      - libzlib >=1.3.2,<2.0a0
+      license: TCL
+      md5: ebaded4b4b74c2cc43a754ded4eed76f
+      name: tk
+      run_exports:
+        weak:
+        - tk >=8.6.13,<8.7.0a0
+      sha256: a1aa0d0f0b3d539644ff992e6dd0facf950c79df58fc37590ce5be84ff5e3f22
+      size: 3664220
+      subdir: linux-aarch64
+      timestamp: 1787272859143
+      version: 8.6.13
+      fn: tk-8.6.13-noxft_hf03c496_4.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: 20_gnu
+      build_number: 20
+      constrains:
+      - openmp_impl <0.0a0
+      depends:
+      - libgomp >=7.5.0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 468fd3bb9e1f671d36c2cbc677e56f1d
+      name: _openmp_mutex
+      run_exports:
+        strong:
+        - _openmp_mutex >=4.5
+      sha256: a2527b1d81792a0ccd2c05850960df119c2b6d8f5fdec97f2db7d25dc23b1068
+      size: 28926
+      subdir: linux-aarch64
+      timestamp: 1770939656741
+      version: '4.5'
+      fn: _openmp_mutex-4.5-20_gnu.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h095d8e5_2
+      build_number: 2
+      depends:
+      - keyutils >=1.6.3,<2.0a0
+      - libedit >=3.1.20250104,<3.2.0a0
+      - libedit >=3.1.20250104,<4.0a0
+      - libgcc >=15
+      - libstdcxx >=15
+      - openssl >=3.5.7,<4.0a0
+      license: MIT
+      license_family: MIT
+      md5: a4d0da122ba952abf76981e76d0d283c
+      name: krb5
+      run_exports:
+        weak:
+        - krb5 >=1.22.2,<1.23.0a0
+      sha256: 601d79af94d9562ba70e2d4947034ba159aae293a3c860855335a7c76c14400e
+      size: 1538590
+      subdir: linux-aarch64
+      timestamp: 1786762058856
+      version: 1.22.2
+      fn: krb5-1.22.2-h095d8e5_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/krb5-1.22.2-h095d8e5_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h0d23a54_0
+      build_number: 0
+      depends:
+      - libev >=4.33,<5.0a0
+      - libgcc >=15
+      - libstdcxx >=15
+      - libzlib >=1.3.2,<2.0a0
+      - openssl >=3.5.9,<4.0a0
+      - libev >=4.33,<4.34.0a0
+      - c-ares >=1.34.9,<2.0a0
+      license: MIT
+      license_family: MIT
+      md5: 92c5b4d3c79b4bb73285fca715b2c446
+      name: libnghttp2
+      run_exports:
+        weak:
+        - libnghttp2 >=1.70.0,<2.0a0
+      sha256: c818e17dab3511041a57f8657113092058aff8017e119589311436ec37cd7e91
+      size: 953888
+      subdir: linux-aarch64
+      timestamp: 1793191300312
+      version: 1.70.0
+      fn: libnghttp2-1.70.0-h0d23a54_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libnghttp2-1.70.0-h0d23a54_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h29ee22c_0
+      build_number: 0
+      depends:
+      - libgcc >=15
+      license: MIT
+      license_family: MIT
+      md5: c61dc9d27115dab06c3310cc29e07df2
+      name: c-ares
+      run_exports:
+        weak:
+        - c-ares >=1.34.9,<2.0a0
+      sha256: 76683c88b796b7d72ef5d675e86d3b9959d2af1c78343e9ba2ff041d5029e06d
+      size: 246798
+      subdir: linux-aarch64
+      timestamp: 1792507030564
+      version: 1.34.9
+      fn: c-ares-1.34.9-h29ee22c_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/c-ares-1.34.9-h29ee22c_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h37fd031_2
+      build_number: 2
+      depends:
+      - libgcc >=15
+      - libstdcxx >=15
+      - icu >=79.1,<80.0a0
+      license: MIT
+      license_family: MIT
+      md5: 52cd516475ac6fbff4d1449d01f246db
+      name: libpsl
+      run_exports:
+        weak:
+        - libpsl >=0.23.1,<0.24.0a0
+      sha256: ce9d5d8ab141b55242a4c82f067bbc340fcd0e009218ac30b6d80ee1795666db
+      size: 73191
+      subdir: linux-aarch64
+      timestamp: 1793221958603
+      version: 0.23.1
+      fn: libpsl-0.23.1-h37fd031_2.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libpsl-0.23.1-h37fd031_2.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h7572e3e_1
+      build_number: 1
+      depends:
+      - libgcc >=14
+      - libzlib >=1.3.2,<2.0a0
+      - openssl >=3.5.7,<4.0a0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 833be3f226277d894df3c7a7131d9532
+      name: libssh2
+      run_exports:
+        weak:
+        - libssh2 >=1.11.1,<2.0a0
+      sha256: f6fef76c1c8899d7976030871b8cd8016b0a306d2b8519834cd6491d6a42fb82
+      size: 315682
+      subdir: linux-aarch64
+      timestamp: 1786713068743
+      version: 1.11.1
+      fn: libssh2-1.11.1-h7572e3e_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libssh2-1.11.1-h7572e3e_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: py313h6ffeb17_0
+      build_number: 0
+      depends:
+      - libstdcxx >=15
+      - libgcc >=15
+      license: MIT
+      license_family: MIT
+      md5: eb33eb38cecf92d76567bc5561e8bd00
+      name: icu
+      run_exports:
+        weak:
+        - icu >=79.1,<80.0a0
+      sha256: 3a9980bb831de258c56d6861fb7bc5aeaadb7cbc143a684b56b1d178dc9a24e9
+      size: 14885952
+      subdir: linux-aarch64
+      timestamp: 1792691531635
+      version: '79.1'
+      fn: icu-79.1-py313h6ffeb17_0.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/icu-79.1-py313h6ffeb17_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hbd8a1cb_0
+      build_number: 0
+      depends:
+      - __unix
+      license: ISC
+      md5: 3fd02989038a1e1cee627c14c2d73f29
+      name: ca-certificates
+      noarch: generic
+      run_exports: {}
+      sha256: 95619b9c1184be7175392eeb0ee7eeb5ccf25d280951f4225f2d62e725790be3
+      size: 130057
+      subdir: noarch
+      timestamp: 1792772446739
+      version: 2026.10.23
+      fn: ca-certificates-2026.10.23-hbd8a1cb_0.conda
+      url: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h5bc82ec_1
+      build_number: 1
+      depends:
+      - libgcc >=15
+      license: LGPL-2.1-or-later
+      md5: 6d9be306ecb8dfc9ff46f02cb367d5c2
+      name: keyutils
+      run_exports:
+        weak:
+        - keyutils >=1.6.3,<2.0a0
+      sha256: 3999b1472f1e549a0b766428e2823abf20626aac5314b474c9b76bf6eb679def
+      size: 129546
+      subdir: linux-aarch64
+      timestamp: 1786739205968
+      version: 1.6.3
+      fn: keyutils-1.6.3-h5bc82ec_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/keyutils-1.6.3-h5bc82ec_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h80f16a2_3
+      build_number: 3
+      depends:
+      - libgcc >=14
+      license: BSD-2-Clause OR GPL-2.0-or-later
+      license_family: GPL
+      md5: f679b30a53d410d0b5ae0cb8f5b7397e
+      name: libev
+      run_exports:
+        weak:
+        - libev >=4.33,<4.34.0a0
+      sha256: 4475f79a020e9ff2a5a0308c48cb2970a25d55c3dd724a97ab28bfac3be6cd49
+      size: 45746
+      subdir: linux-aarch64
+      timestamp: 1785917328690
+      version: '4.33'
+      fn: libev-4.33-h80f16a2_3.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda
+      channel: https://conda.anaconda.org/conda-forge/
+  host:
+    specs:
+    - source: llvmdev ==23.1.4
+    - variant: libxml2-devel
+      spec: libxml2-devel 2.15.*
+    - variant: zlib
+      spec: zlib 1.*
+    - variant: zstd
+      spec: zstd 1.5.*
+    - spec: libstdcxx >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    - spec: libgcc >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    resolved:
+    - build: h2c72a67_1
+      build_number: 1
+      constrains:
+      - clang       23.1.4
+      - clang-tools 23.1.4
+      - llvm        23.1.4
+      - llvm-tools  23.1.4
+      depends:
+      - libgcc >=15
+      - libllvm23 23.1.4 h680871c_1
+      - libstdcxx >=15
+      - libzlib >=1.3.2,<2.0a0
+      - llvm-tools 23.1.4 hde6636f_1
+      - zstd >=1.5.7,<1.6.0a0
+      license: Apache-2.0 WITH LLVM-exception
+      license_family: Apache
+      md5: 1459694bd9d6cf573f8341601df05289
+      name: llvmdev
+      run_exports: {}
+      sha256: 1169bb837a357bb01d1422efaaf105dd090442794e6569b41e3eed341537fcef
+      size: 66340886
+      subdir: linux-aarch64
+      timestamp: 1792569324544
+      version: 23.1.4
+      fn: llvmdev-23.1.4-h2c72a67_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/llvmdev-23.1.4-h2c72a67_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hde6636f_1
+      build_number: 1
+      constrains:
+      - clang       23.1.4
+      - clang-tools 23.1.4
+      - llvm        23.1.4
+      - llvmdev     23.1.4
+      depends:
+      - libgcc >=15
+      - libllvm23 23.1.4 h680871c_1
+      - libstdcxx >=15
+      - llvm-tools-23 23.1.4 h2c72a67_1
+      license: Apache-2.0 WITH LLVM-exception
+      license_family: Apache
+      md5: 6c210cad61a014bcca08b79048c71828
+      name: llvm-tools
+      run_exports: {}
+      sha256: d0d661649dfd0c5f7b1c58df21ea7255fb0ba147dd233c62dad7c9a8ea3ffc2c
+      size: 51690
+      subdir: linux-aarch64
+      timestamp: 1792569313693
+      version: 23.1.4
+      fn: llvm-tools-23.1.4-hde6636f_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/llvm-tools-23.1.4-hde6636f_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h680871c_1
+      build_number: 1
+      depends:
+      - libgcc >=15
+      - libstdcxx >=15
+      - libxml2
+      - libxml2-16 >=2.15.4
+      - libzlib >=1.3.2,<2.0a0
+      - zstd >=1.5.7,<1.6.0a0
+      license: Apache-2.0 WITH LLVM-exception
+      license_family: Apache
+      md5: ebcac9a5c5134576749b18fd599ab364
+      name: libllvm23
+      run_exports:
+        weak:
+        - libllvm23 >=23.1.4,<23.2.0a0
+      sha256: c7e78371ff7b93cc7ebdea4326dc4b9c83cb08b467b538a4efc3246d54997079
+      size: 45813807
+      subdir: linux-aarch64
+      timestamp: 1792569134061
+      version: 23.1.4
+      fn: libllvm23-23.1.4-h680871c_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libllvm23-23.1.4-h680871c_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h2c72a67_1
+      build_number: 1
+      depends:
+      - libgcc >=15
+      - libllvm23 23.1.4 h680871c_1
+      - libstdcxx >=15
+      - libzlib >=1.3.2,<2.0a0
+      - zstd >=1.5.7,<1.6.0a0
+      license: Apache-2.0 WITH LLVM-exception
+      license_family: Apache
+      md5: ab74da7848b8e6248827a895313ba68d
+      name: llvm-tools-23
+      run_exports: {}
+      sha256: 624e9c13bef833c6c11905459f316c8ce5aa793bd8918bee49334e0b15bd2176
+      size: 25907008
+      subdir: linux-aarch64
+      timestamp: 1792569252396
+      version: 23.1.4
+      fn: llvm-tools-23-23.1.4-h2c72a67_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/llvm-tools-23-23.1.4-h2c72a67_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: ha1111c9_1
+      build_number: 1
+      constrains:
+      - icu <0.0a0
+      depends:
+      - libgcc >=15
+      - libiconv >=1.18,<2.0a0
+      - liblzma >=5.8.3,<6.0a0
+      - libxml2 2.15.4 ha1111c9_1
+      - libxml2-16 2.15.4 h183574b_1
+      - libzlib >=1.3.2,<2.0a0
+      license: MIT
+      license_family: MIT
+      md5: 0e97ed997a7b33d489ee1192d302be06
+      name: libxml2-devel
+      run_exports:
+        weak:
+        - libxml2
+        - libxml2-16 >=2.15.4
+      sha256: 524c44051b6801e31ef7535e88c89b849fa6755ff31bc8f65d345da6e5d63e30
+      size: 80234
+      subdir: linux-aarch64
+      timestamp: 1791465621911
+      version: 2.15.4
+      fn: libxml2-devel-2.15.4-ha1111c9_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libxml2-devel-2.15.4-ha1111c9_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h183574b_1
+      build_number: 1
+      constrains:
+      - icu <0.0a0
+      - libxml2 2.15.4
+      depends:
+      - libgcc >=15
+      - libiconv >=1.18,<2.0a0
+      - liblzma >=5.8.3,<6.0a0
+      - libzlib >=1.3.2,<2.0a0
+      license: MIT
+      license_family: MIT
+      md5: bef66bb00b0a18c129dedf0dee250e28
+      name: libxml2-16
+      run_exports: {}
+      sha256: 935a9ee7eedc0e79b0eb3243fa1d1070fa981f37a492dea3f898ecb49e17ae09
+      size: 629268
+      subdir: linux-aarch64
+      timestamp: 1791465615450
+      version: 2.15.4
+      fn: libxml2-16-2.15.4-h183574b_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libxml2-16-2.15.4-h183574b_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: ha1111c9_1
+      build_number: 1
+      constrains:
+      - icu <0.0a0
+      depends:
+      - libgcc >=15
+      - libiconv >=1.18,<2.0a0
+      - liblzma >=5.8.3,<6.0a0
+      - libxml2-16 2.15.4 h183574b_1
+      - libzlib >=1.3.2,<2.0a0
+      license: MIT
+      license_family: MIT
+      md5: 1ae53d1478445d9f49f3e23e3fc24314
+      name: libxml2
+      run_exports:
+        weak:
+        - libxml2
+        - libxml2-16 >=2.15.4
+      sha256: 4d2fb77baf134ca2c4ba0c4ad760ff59f9c968aecbb7be7bbd530bd175e33953
+      size: 48626
+      subdir: linux-aarch64
+      timestamp: 1791465618975
+      version: 2.15.4
+      fn: libxml2-2.15.4-ha1111c9_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libxml2-2.15.4-ha1111c9_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hdc9db2a_3
+      build_number: 3
+      depends:
+      - libzlib 1.3.2 hdc9db2a_3
+      license: Zlib
+      license_family: Other
+      md5: 254c54ac18eca7bf4f865e661306dc43
+      name: zlib
+      run_exports:
+        weak:
+        - libzlib >=1.3.2,<2.0a0
+      sha256: 3f3c296477cf26474660942f4d8ec104a8eee2cb1abc7c5bfec9ac1102c66451
+      size: 100332
+      subdir: linux-aarch64
+      timestamp: 1785276566528
+      version: 1.3.2
+      fn: zlib-1.3.2-hdc9db2a_3.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/zlib-1.3.2-hdc9db2a_3.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hdc9db2a_3
+      build_number: 3
+      constrains:
+      - zlib 1.3.2 *_3
+      depends: []
+      license: Zlib
+      license_family: Other
+      md5: bd534c2fbe56d8c2ea3b2d8f5e12bca8
+      name: libzlib
+      run_exports:
+        weak:
+        - libzlib >=1.3.2,<2.0a0
+      sha256: 76efa6cc9d7e6f5ee3bbca0939f64054af2bdfb3c3632531f8e633cf6c2ea41e
+      size: 70108
+      subdir: linux-aarch64
+      timestamp: 1785276540870
+      version: 1.3.2
+      fn: libzlib-1.3.2-hdc9db2a_3.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libzlib-1.3.2-hdc9db2a_3.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h9d15635_7
+      build_number: 7
+      depends:
+      - libzlib >=1.3.2,<2.0a0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: d942e34ac3920ba83f8b2d0169570187
+      name: zstd
+      run_exports:
+        weak:
+        - zstd >=1.5.7,<1.6.0a0
+      sha256: 427fd14bcb3b8659796fecc682716617409350fb5a98e5b7b47558a10d1a2fc7
+      size: 615477
+      subdir: linux-aarch64
+      timestamp: 1786599613561
+      version: 1.5.7
+      fn: zstd-1.5.7-h9d15635_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/zstd-1.5.7-h9d15635_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: hef695bb_7
+      build_number: 7
+      constrains:
+      - libstdcxx-ng ==16.2.0=*_7
+      depends:
+      - libgcc 16.2.0 h205dda4_7
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 6c823668e78160957d1b061ceec15c2c
+      name: libstdcxx
+      run_exports: {}
+      sha256: b241a3acfa9cdb1359112864a1241225533c92642de3000d52ae65ef5d3a9786
+      size: 6236630
+      subdir: linux-aarch64
+      timestamp: 1790302364054
+      version: 16.2.0
+      fn: libstdcxx-16.2.0-hef695bb_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h205dda4_7
+      build_number: 7
+      constrains:
+      - libgcc-ng ==16.2.0=*_7
+      - libgomp 16.2.0 h8acb6b2_7
+      depends:
+      - _openmp_mutex >=4.5
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 489d5c9dc62265b3f6a57f9a106f1caf
+      name: libgcc
+      run_exports: {}
+      sha256: eae7a3449d5a3b5351c5427137c076cc3fc826645c7bfc42dc10772b783826f1
+      size: 627793
+      subdir: linux-aarch64
+      timestamp: 1790302345214
+      version: 16.2.0
+      fn: libgcc-16.2.0-h205dda4_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h1ea5142_3
+      build_number: 3
+      depends:
+      - libgcc >=15
+      license: LGPL-2.1-only
+      md5: 951b54a36388613a99820b33b997f690
+      name: libiconv
+      run_exports:
+        weak:
+        - libiconv >=1.18,<2.0a0
+      sha256: d22c666eb887afd2119aac2110e23a0e817e9391bda99293421f7c46dab1564c
+      size: 785924
+      subdir: linux-aarch64
+      timestamp: 1787033793216
+      version: '1.18'
+      fn: libiconv-1.18-h1ea5142_3.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libiconv-1.18-h1ea5142_3.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: he30d5cf_1
+      build_number: 1
+      constrains:
+      - xz 5.8.3.*
+      depends:
+      - libgcc >=14
+      license: 0BSD
+      md5: e0e6411a60d00186eec7c73f4118ab67
+      name: liblzma
+      run_exports:
+        weak:
+        - liblzma >=5.8.3,<6.0a0
+      sha256: f760669fd1cea27f689f411c0d5488e26ce50e382c9b63e4ad348f959850124a
+      size: 125578
+      subdir: linux-aarch64
+      timestamp: 1786348561649
+      version: 5.8.3
+      fn: liblzma-5.8.3-he30d5cf_1.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/liblzma-5.8.3-he30d5cf_1.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: 20_gnu
+      build_number: 20
+      constrains:
+      - openmp_impl <0.0a0
+      depends:
+      - libgomp >=7.5.0
+      license: BSD-3-Clause
+      license_family: BSD
+      md5: 468fd3bb9e1f671d36c2cbc677e56f1d
+      name: _openmp_mutex
+      run_exports:
+        strong:
+        - _openmp_mutex >=4.5
+      sha256: a2527b1d81792a0ccd2c05850960df119c2b6d8f5fdec97f2db7d25dc23b1068
+      size: 28926
+      subdir: linux-aarch64
+      timestamp: 1770939656741
+      version: '4.5'
+      fn: _openmp_mutex-4.5-20_gnu.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
+      channel: https://conda.anaconda.org/conda-forge/
+    - build: h8acb6b2_7
+      build_number: 7
+      depends: []
+      license: GPL-3.0-only WITH GCC-exception-3.1
+      license_family: GPL
+      md5: 259ded79ac497cfbcf5434540e8b81b6
+      name: libgomp
+      run_exports:
+        strong:
+        - _openmp_mutex >=4.5
+      sha256: 4406fd67c5beeb99b9372f9bf07aa3e40ca141e337eceebac3ff64aa72799494
+      size: 617342
+      subdir: linux-aarch64
+      timestamp: 1790302273072
+      version: 16.2.0
+      fn: libgomp-16.2.0-h8acb6b2_7.conda
+      url: https://conda.anaconda.org/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_7.conda
+      channel: https://conda.anaconda.org/conda-forge/
+  run:
+    depends:
+    - spec: libstdcxx >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    - spec: libgcc >=15
+      from: build
+      run_export: gxx_linux-aarch64
+    - spec: libzlib >=1.3.2,<2.0a0
+      from: host
+      run_export: zlib
+    - spec: libxml2
+      from: host
+      run_export: libxml2-devel
+    - spec: libxml2-16 >=2.15.4
+      from: host
+      run_export: libxml2-devel
+    - spec: zstd >=1.5.7,<1.6.0a0
+      from: host
+      run_export: zstd
+    constraints: []
+    run_exports:
+      weak:
+      - libclang-cpp23.1 >=23.1.4,<23.2.0a0
+finalized_cache_sources:
+- url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+  sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+  patches:
+  - patches/0001-Find-conda-gcc-installation.patch
+  - patches/0002-Fix-sysroot-detection-for-linux.patch
+  - patches/0003-clang-add-conda-specific-env-var-CONDA_BUILD_SYSROOT.patch
+  - patches/0004-Fix-normalizeProgramName-s-handling-of-dots-outside-.patch
+  - patches/0005-set-libclang-SOVERSION-unconditionally.patch
+  - patches/0006-Make-PIE-default-on-macOS-too.patch
+  - patches/0007-Find-ROCm-device-library-in-conda-layout.patch
+  - patches/0008-Add-conda-mingw-paths.patch
+  - patches/0009-Look-for-libLTO.dylib-in-the-versioned-ResourceDir.patch
+  filter:
+  - cmake/*
+  - clang/*
+  - clang-tools-extra/*
+system_tools:
+  rattler-build: 0.79.0
+extra_meta:
+  flow_run_id: github_40979626644
+  remote_url: https://github.com/conda-forge/clangdev-feedstock
+  sha: babf9b0ec04c97fffe9fc24ec045deeb91a2c910
+staging_library_name_map:
+  library_to_package:
+    libz.so: zlib
+    libatomic.so.1.2.0: libgcc
+    libcharset.so: libiconv
+    libatomic.so: libgcc
+    libitm.so: libgcc
+    libz.so.1: libzlib
+    libLLVM-23.so: libllvm23
+    libgcc_s_asneeded.so: libgcc
+    libcharset.so.1: libiconv
+    libzstd.so: zstd
+    libRemarks.so.23.1: libllvm23
+    libzstd.so.1.5.7: zstd
+    libstdc++.so: libstdcxx
+    liblzma.so.5.8.3: liblzma
+    libLTO.so.23.1: libllvm23
+    libgomp.so: libgomp
+    libgomp.so.1: _openmp_mutex
+    libRemarks.so: llvmdev
+    libz.so.1.3.2: libzlib
+    libstdc++.so.6: libstdcxx
+    libgcc_s.so.1: libgcc
+    libcharset.so.1.0.0: libiconv
+    libLTO.so: llvmdev
+    libstdc++.so.6.0.36: libstdcxx
+    libxml2.so.16.1.4: libxml2-16
+    liblzma.so.5: liblzma
+    libitm.so.1: libgcc
+    libxml2.so: libxml2-devel
+    libiconv.so: libiconv
+    libLLVM.so.23.1: libllvm23
+    libiconv.so.2.7.0: libiconv
+    libiconv.so.2: libiconv
+    libgomp.so.1.0.0: libgomp
+    libgcc_s.so: libgcc
+    libitm.so.1.0.0: libgcc
+    libatomic.so.1: libgcc
+    libLLVM.so: llvmdev
+    libxml2.so.16: libxml2-16
+    libzstd.so.1: zstd

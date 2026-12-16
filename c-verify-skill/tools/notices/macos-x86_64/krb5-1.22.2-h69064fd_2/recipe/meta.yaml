@@ -1,0 +1,115 @@
+# This file created by conda-build 26.7.0
+# meta.yaml template originally from:
+# /Users/runner/work/1/s/recipe, last modified Sat Aug 15 02:44:52 2026
+# ------------------------------------------------
+
+package:
+  name: krb5
+  version: 1.22.2
+source:
+  url: https://github.com/krb5/krb5/archive/krb5-1.22.2-final.tar.gz
+  sha256: 289f5bb81d1f2f8d5eecebe56a056aeed95d35fd9bb4a7071c5dd7ad4b3fe888
+  patches: null
+build:
+  number: '2'
+  run_exports:
+    - krb5 >=1.22.2,<1.23.0a0
+  missing_dso_whitelist:
+    - /usr/lib/libresolv.9.dylib
+  string: h69064fd_2
+requirements:
+  build:
+    - autoconf 2.72 pl5321had7229c_1
+    - bison 3.8.2 hd7636e7_0
+    - bzip2 1.0.8 h374f1ed_10
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - cctools_impl_osx-64 1030.6.3 llvm21_1_h3a5a8ea_5
+    - cctools_osx-64 1030.6.3 llvm21_1_he201b2c_5
+    - clang-21 21.1.8 default_he2ff43c_5
+    - clang_impl_osx-64 21.1.8 default_ha1a018a_5
+    - clang_osx-64 21.1.8 h64238a7_34
+    - clangxx_impl_osx-64 21.1.8 default_ha1a018a_5
+    - clangxx_osx-64 21.1.8 h64238a7_34
+    - compiler-rt 21.1.8 h694c41f_1
+    - compiler-rt21 21.1.8 he914875_1
+    - compiler-rt21_osx-64 21.1.8 he0f92a2_1
+    - compiler-rt_osx-64 21.1.8 h694c41f_1
+    - flex 2.6.4 hcc69e7b_1004
+    - gettext 0.25.1 he52a196_1
+    - gettext-tools 0.25.1 h3184127_1
+    - ld64_osx-64 956.6 llvm21_1_h1a26d5e_5
+    - libasprintf 0.25.1 h3184127_1
+    - libasprintf-devel 0.25.1 h3184127_1
+    - libclang-cpp21.1 21.1.8 default_he2ff43c_5
+    - libcompiler-rt 21.1.8 he914875_1
+    - libcxx 22.1.8 h19cb2f5_0
+    - libcxx-devel 21.1.8 h7c275be_3
+    - libcxx-headers 21.1.8 h707e725_3
+    - libexpat 2.8.1 hcc62823_1
+    - libffi 3.7.0 h8c408c4_0
+    - libgettextpo 0.25.1 h3184127_1
+    - libgettextpo-devel 0.25.1 h3184127_1
+    - libiconv 1.18 h57a12c2_2
+    - libintl 0.25.1 h3184127_1
+    - libintl-devel 0.25.1 h3184127_1
+    - libllvm21 21.1.8 h56e7563_0
+    - libltdl 2.4.3a h240833e_0
+    - liblzma 5.8.3 hbb4bfdb_1
+    - libmpdec 4.0.0 ha1e9b39_2
+    - libsigtool 0.1.3 h8c25ef7_1
+    - libsqlite 3.53.4 h77d7759_0
+    - libtool 2.5.4 h240833e_0
+    - libxml2 2.15.3 h0712280_0
+    - libxml2-16 2.15.3 h0d7f165_0
+    - libzlib 1.3.2 hbb4bfdb_3
+    - llvm-tools 21.1.8 hb0207f0_0
+    - llvm-tools-21 21.1.8 h879f4bc_0
+    - m4 1.4.21 hf3981d6_0
+    - macosx_deployment_target_osx-64 11.0 h0bd77a9_7
+    - make 4.4.1 ha1e9b39_3
+    - ncurses 6.6 hcc0dc9a_1
+    - openssl 3.6.3 hc881268_1
+    - perl 5.32.1 7_h10d778d_perl5
+    - pkg-config 0.29.2 h63fb7e2_1011
+    - python 3.14.6 hb933c43_102_cp314
+    - python_abi 3.14 8_cp314
+    - readline 8.3 h68b038d_0
+    - sdkroot_env_osx-64 26.0 h62b880e_7
+    - sigtool-codesign 0.1.3 h8c25ef7_1
+    - tapi 1600.0.11.8 h44950e2_3
+    - tk 8.6.13 hb794df6_3
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 hbc1a06c_7
+  host:
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - libcxx 22.1.8 h19cb2f5_0
+    - libedit 3.1.20250104 pl5321hba2e2ab_1
+    - ncurses 6.6 hcc0dc9a_1
+    - openssl 3.5.7 hc881268_1
+  run:
+    - __osx >=11.0
+    - libcxx >=21
+    - libedit >=3.1.20250104,<3.2.0a0
+    - libedit >=3.1.20250104,<4.0a0
+    - openssl >=3.5.7,<4.0a0
+test:
+  commands:
+    - test -f ${PREFIX}/lib/libkrb5${SHLIB_EXT}
+about:
+  home: http://web.mit.edu/kerberos/
+  license: MIT
+  license_file: doc/notice.rst
+  summary: A network authentication protocol.
+  dev_url: https://github.com/krb5/krb5
+extra:
+  recipe-maintainers:
+    - h-vetinari
+    - mariusvniekerk
+    - ocefpaf
+    - pelson
+    - wolfv
+  final: true
+  copy_test_source_files: true
+  flow_run_id: azure_20260814.5.1
+  remote_url: https://github.com/conda-forge/krb5-feedstock
+  sha: 39e6b3c27e0762e320d9518e069c3df9f26b5bf9

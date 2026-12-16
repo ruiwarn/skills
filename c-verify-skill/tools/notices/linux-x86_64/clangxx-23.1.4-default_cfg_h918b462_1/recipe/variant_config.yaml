@@ -1,0 +1,16 @@
+TARGET: x86_64-conda-linux-gnu
+TARGET_NO_VER: x86_64-conda-linux-gnu
+build_platform: linux-64
+c_stdlib: sysroot
+c_stdlib_version: '2.17'
+channel_sources: conda-forge
+channel_targets: conda-forge main
+clang: 23.1.4 default_cfg_h861eeae_1
+cxx_compiler: gxx
+cxx_compiler_version: '15'
+libxml2_devel: '2.15'
+target_platform: linux-64
+variant: default
+with_cfg: true
+zlib: '1'
+zstd: '1.5'

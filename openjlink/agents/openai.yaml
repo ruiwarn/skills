@@ -1,0 +1,6 @@
+interface:
+  display_name: "OpenJlink"
+  short_description: "J-Link debugging, capture, and evidence for your project"
+  default_prompt: "Use $openjlink to debug the current project through the CLI, verify its target and artifacts, and preserve evidence."
+policy:
+  allow_implicit_invocation: true

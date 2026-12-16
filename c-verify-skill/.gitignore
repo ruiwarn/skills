@@ -1,0 +1,10 @@
+/tools/platforms/
+/tools/bootstrap/
+/tools/sources/
+__pycache__/
+*.py[cod]
+.DS_Store
+/artifacts/
+/reports/
+/dist/
+misra-rule-texts*.txt

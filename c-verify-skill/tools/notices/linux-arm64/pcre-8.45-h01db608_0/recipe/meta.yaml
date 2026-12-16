@@ -1,0 +1,78 @@
+# This file created by conda-build 3.21.4
+# meta.yaml template originally from:
+# /drone/src/recipe, last modified Tue Jun 15 21:32:44 2021
+# ------------------------------------------------
+
+package:
+  name: pcre
+  version: '8.45'
+source:
+  patches:
+    - 0001-Define-snprintf-for-old-VS.patch
+  sha256: 4e6ce03e0336e8b4a3d6c2b70b1c5e18590a5673a98186da90d4f33c23defc09
+  url: https://ftp.pcre.org/pub/pcre/pcre-8.45.tar.gz
+build:
+  number: '0'
+  run_exports:
+    - pcre >=8.45,<9.0a0
+  string: h01db608_0
+requirements:
+  build:
+    - _openmp_mutex 4.5 1_gnu
+    - binutils_impl_linux-aarch64 2.35.1 h026399b_2
+    - binutils_linux-aarch64 2.35 hcd9001c_30
+    - gcc_impl_linux-aarch64 9.3.0 h88a1608_19
+    - gcc_linux-aarch64 9.3.0 h5551ba8_30
+    - gxx_impl_linux-aarch64 9.3.0 ha518f31_19
+    - gxx_linux-aarch64 9.3.0 h270f6e9_30
+    - kernel-headers_linux-aarch64 4.18.0 hca5cc2b_10
+    - ld_impl_linux-aarch64 2.35.1 h02ad14f_2
+    - libgcc-devel_linux-aarch64 9.3.0 h246fbc7_19
+    - libgcc-ng 9.3.0 he1ea209_19
+    - libgomp 9.3.0 he1ea209_19
+    - libstdcxx-devel_linux-aarch64 9.3.0 h3261afa_19
+    - libstdcxx-ng 9.3.0 h1ed1776_19
+    - libtool 2.4.6 h7fd3ca4_1007
+    - make 4.3 h309ac5b_1
+    - pkg-config 0.29.2 hb9de7d4_1008
+    - sysroot_linux-aarch64 2.17 h4744778_10
+  host:
+    - _openmp_mutex 4.5 1_gnu
+    - libgcc-ng 9.3.0 he1ea209_19
+    - libgomp 9.3.0 he1ea209_19
+    - libstdcxx-ng 9.3.0 h1ed1776_19
+  run:
+    - libgcc-ng >=9.3.0
+    - libstdcxx-ng >=9.3.0
+test:
+  commands:
+    - pcre-config --version
+    - pcregrep --help
+    - pcretest --help
+    - test -f "${PREFIX}/include/pcre.h"
+    - test -f "${PREFIX}/include/pcre_scanner.h"
+    - test -f "${PREFIX}/include/pcre_stringpiece.h"
+    - test -f "${PREFIX}/include/pcrecpp.h"
+    - test -f "${PREFIX}/include/pcrecpparg.h"
+    - test -f "${PREFIX}/include/pcreposix.h"
+    - test -f "${PREFIX}/lib/libpcre.a"
+    - test -f "${PREFIX}/lib/libpcre${SHLIB_EXT}"
+    - test -f "${PREFIX}/lib/libpcrecpp.a"
+    - test -f "${PREFIX}/lib/libpcrecpp${SHLIB_EXT}"
+    - test -f "${PREFIX}/lib/libpcreposix.a"
+    - test -f "${PREFIX}/lib/libpcreposix${SHLIB_EXT}"
+about:
+  home: http://www.pcre.org/
+  license: BSD-3-Clause
+  license_file: LICENCE
+  summary: Regular expression pattern matching using the same syntax and semantics
+    as Perl 5.
+extra:
+  copy_test_source_files: true
+  final: true
+  recipe-maintainers:
+    - jakirkham
+    - ocefpaf
+    - saraedum
+    - scopatz
+    - sebastian-luna-valero

@@ -1,0 +1,97 @@
+# This file created by conda-build 26.7.1
+# meta.yaml template originally from:
+# /Users/runner/work/1/s/recipe, last modified Wed Aug 26 14:07:34 2026
+# ------------------------------------------------
+
+package:
+  name: libffi
+  version: 3.7.0
+source:
+  url: https://github.com/libffi/libffi/releases/download/v3.7.0/libffi-3.7.0.tar.gz
+  sha256: 2255c5a638dfb51bf67c20a12a7bb70d17feb1e9eababac05f5573146f586436
+  patches:
+    - 0001-arm64-use-a-dedicated-dylib-for-trampolines-so-it-ca.patch
+    - 0002-Add-support-for-ffi_find_closure_for_code_np-on-Appl.patch
+    - 0003-define-extend_hfa_type-with-inline-assembly-for-clan.patch
+build:
+  number: '1'
+  run_exports:
+    - libffi >=3.7.0,<3.8.0a0
+  string: h6b3a05b_1
+requirements:
+  build:
+    - autoconf 2.72 pl5321had7229c_1
+    - automake 1.16.5 pl5321h694c41f_0
+    - ca-certificates 2026.7.22 hbd8a1cb_0
+    - cctools_impl_osx-64 1030.6.3 llvm21_1_hd9d6719_6
+    - cctools_osx-64 1030.6.3 llvm21_1_he201b2c_6
+    - clang-21 21.1.8 default_h0a1f3f9_6
+    - clang_impl_osx-64 21.1.8 default_ha1a018a_6
+    - clang_osx-64 21.1.8 h64238a7_34
+    - compiler-rt 21.1.8 h694c41f_2
+    - compiler-rt21 21.1.8 h8c1e6b9_2
+    - compiler-rt21_osx-64 21.1.8 h8d5f570_2
+    - compiler-rt_osx-64 21.1.8 h694c41f_2
+    - gnuconfig 2025.07.09 hd8ed1ab_0
+    - ld64_osx-64 956.6 llvm21_1_hb373d2a_6
+    - libclang-cpp21.1 21.1.8 default_h0a1f3f9_6
+    - libcompiler-rt 21.1.8 h8c1e6b9_2
+    - libcxx 23.1.0 h19cb2f5_0
+    - libiconv 1.18 h4ae439b_3
+    - libllvm21 21.1.8 hd11396f_1
+    - libltdl 2.4.3a h240833e_0
+    - liblzma 5.8.3 hbb4bfdb_1
+    - libsigtool 0.1.3 h8c25ef7_1
+    - libtool 2.5.4 h240833e_0
+    - libxml2 2.15.3 h0712280_1
+    - libxml2-16 2.15.3 h0d7f165_1
+    - libzlib 1.3.2 hbb4bfdb_3
+    - llvm-tools 21.1.8 h8c1e6b9_1
+    - llvm-tools-21 21.1.8 h36529c3_1
+    - m4 1.4.21 hf3981d6_0
+    - macosx_deployment_target_osx-64 11.0 h0bd77a9_7
+    - make 4.4.1 ha1e9b39_3
+    - ncurses 6.6 hcc0dc9a_1
+    - openssl 3.6.4 h332eb6d_0
+    - patch 2.8 ha3d0635_1003
+    - perl 5.32.1 7_h10d778d_perl5
+    - sdkroot_env_osx-64 26.0 h62b880e_7
+    - sigtool-codesign 0.1.3 h8c25ef7_1
+    - tapi 1600.0.11.8 h44950e2_3
+    - texinfo 7.2 pl5321hf847389_0
+    - zstd 1.5.7 hbc1a06c_7
+  host:
+    - __osx >=11.0
+  run:
+    - __osx >=11.0
+test:
+  requires: null
+  commands:
+    - test -e $PREFIX/lib/libffi${SHLIB_EXT}
+    - test -e $PREFIX/lib/libffi.a
+    - test -e $PREFIX/include/ffi.h
+    - test -e $PREFIX/include/ffitarget.h
+about:
+  home: https://sourceware.org/libffi/
+  license: MIT
+  license_file: LICENSE
+  summary: A Portable Foreign Function Interface Library.
+  description: 'The libffi library provides a portable, high level programming interface
+
+    to various calling conventions. This allows a programmer to call any
+
+    function specified by a call interface description at run-time.
+
+    '
+  doc_url: https://sourceware.org/libffi/
+  dev_url: https://github.com/libffi/libffi
+extra:
+  recipe-maintainers:
+    - isuruf
+    - scopatz
+    - stefan-balke
+  final: true
+  copy_test_source_files: true
+  flow_run_id: azure_20260826.1.1
+  remote_url: https://github.com/conda-forge/libffi-feedstock
+  sha: dc557589925d228815625e735ff1e63236d5fcd7

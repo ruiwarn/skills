@@ -1,0 +1,69 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libexpat
+  version: 2.9.0
+source:
+  url: https://github.com/libexpat/libexpat/releases/download/R_2_9_0/expat-2.9.0.tar.xz
+  sha256: 1e6371862cc31999b368c3b89b49994f0677e1bab5f1b2b85ae3741f5d803051
+build:
+  ignore_run_exports_from:
+    - gxx_linux-aarch64 15.*
+  number: 0
+  string: h4154aff_0
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_103
+    - binutils_linux-aarch64 2.46.1 default_hf1166c9_103
+    - gcc_impl_linux-aarch64 15.3.0 h543efd9_7
+    - gcc_linux-aarch64 15.3.0 h2b28b3f_2
+    - gnuconfig 2025.07.09 hd8ed1ab_0
+    - gxx_impl_linux-aarch64 15.3.0 hcb04d1e_7
+    - gxx_linux-aarch64 15.3.0 h239444a_2
+    - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+    - ld_impl_linux-aarch64 2.46.1 default_h1979696_103
+    - libgcc 16.2.0 h205dda4_7
+    - libgcc-devel_linux-aarch64 15.3.0 h6e7e4e0_107
+    - libgomp 16.2.0 h8acb6b2_7
+    - libsanitizer 15.3.0 he541324_7
+    - libstdcxx 16.2.0 hef695bb_7
+    - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_107
+    - libzlib 1.3.2 hdc9db2a_3
+    - make 4.4.1 hfbd14cd_4
+    - sysroot_linux-aarch64 2.17 h68829e0_18
+    - tzdata 2026e h5d301ff_0
+    - zstd 1.5.7 h9d15635_7
+  run_constrained:
+    - expat 2.9.0.*
+  host:
+    - _openmp_mutex 4.5 20_gnu
+    - libgcc 16.2.0 h205dda4_7
+    - libgomp 16.2.0 h8acb6b2_7
+  run:
+    - libgcc >=15
+test: {}
+about:
+  home: https://libexpat.github.io
+  dev_url: https://github.com/libexpat/libexpat
+  license: MIT
+  license_family: MIT
+  license_file: COPYING
+  summary: Expat XML parser library in C
+extra:
+  feedstock-name: expat
+  recipe-maintainers:
+    - danyeaw
+    - isuruf
+    - kwilcox
+    - mingwandroid
+    - msarahan
+    - ocefpaf
+    - pelson
+    - scopatz
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_40413440740
+  remote_url: https://github.com/conda-forge/expat-feedstock
+  sha: 526798d77bd4c62b7e83a139a6b5f86db26d1e30

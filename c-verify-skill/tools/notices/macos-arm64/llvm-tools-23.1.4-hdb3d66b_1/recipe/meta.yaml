@@ -1,0 +1,95 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: llvm-tools
+  version: 23.1.4
+source:
+  url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.tar.gz
+  sha256: 3e1c70b30f623976c2046d94b8eeab6cac536f107914cb4ed7bac572a03131db
+  patches:
+    - patches/0001-pass-through-QEMU_LD_PREFIX-SDKROOT.patch
+build:
+  activate_in_script: true
+  number: 1
+  string: hdb3d66b_1
+requirements:
+  build:
+    - bzip2 1.0.8 h4e30115_10
+    - c-ares 1.34.9 h74c22ad_0
+    - ca-certificates 2026.10.19 hbd8a1cb_0
+    - clang_bootstrap_osx-arm64 21.1.8 hd5368c5_34
+    - cmake 4.4.4 hf91ab31_0
+    - icu 78.3 py310h579977c_2
+    - krb5 1.22.2 h34f8a20_2
+    - libcurl 8.23.0 h6651222_0
+    - libcxx 21.1.8 h55c6f16_4
+    - libedit 3.1.20260512 pl5321h26f1114_0
+    - libev 4.33 h1a92334_3
+    - libexpat 2.8.5 h6111c0a_0
+    - libffi 3.7.0 h47dc5ef_1
+    - liblzma 5.8.3 h8088a28_1
+    - libmpdec 4.0.0 h84a0fba_2
+    - libnghttp2 1.68.1 h435687b_1
+    - libpsl 0.23.1 hdb0c161_1
+    - libsqlite 3.54.1 hca69786_0
+    - libssh2 1.11.1 hbf2880b_1
+    - libuv 1.52.1 h1a92334_1
+    - libzlib 1.3.2 h8088a28_3
+    - macosx_deployment_target_osx-arm64 11.0 h214bdd9_7
+    - ncurses 6.6 he64c551_1
+    - ninja 1.13.2 h3feff0a_1
+    - openssl 3.6.5 h55eecbc_0
+    - python 3.15.0 h2e4dbab_101_cp315
+    - python_abi 3.15 9_cp315
+    - rhash 1.4.6 h84a0fba_2
+    - tk 8.6.13 hbeba79b_4
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 hf451053_7
+  host:
+    - icu 78.3 py310h579977c_2
+    - libcxx 23.1.4 h55c6f16_0
+    - libiconv 1.18 he4c29f2_3
+    - libllvm23 23.1.4 h759d1ac_1
+    - liblzma 5.8.3 h8088a28_1
+    - libxml2 2.15.4 h550178d_1
+    - libxml2-16 2.15.4 heb56d2d_1
+    - libzlib 1.3.2 h8088a28_3
+    - llvm-tools-23 23.1.4 h79441dc_1
+    - zstd 1.5.7 hf451053_7
+  run:
+    - __osx >=11.0
+    - libllvm23 23.1.4 h759d1ac_1
+    - llvm-tools-23 23.1.4 h79441dc_1
+  run_constrained:
+    - clang       23.1.4
+    - clang-tools 23.1.4
+    - llvm        23.1.4
+    - llvmdev     23.1.4
+test:
+  commands:
+    - $PREFIX/bin/llc -version
+    - test ! -f $PREFIX/bin/llvm-config
+about:
+  home: http://llvm.org/
+  dev_url: https://github.com/llvm/llvm-project
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: llvm/LICENSE.TXT
+  license_family: Apache
+  summary: Development headers and libraries for LLVM
+extra:
+  recipe-maintainers:
+    - JohanMabille
+    - SylvainCorlay
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+    - timsnyder
+    - xhochy
+  feedstock-name: llvmdev
+  final: true
+  copy_test_source_files: true
+  flow_run_id: azure_20261021.2.1
+  remote_url: https://github.com/conda-forge/llvmdev-feedstock
+  sha: eb01e2c416c1bb347af1bb03c6707386d0ca0a15

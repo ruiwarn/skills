@@ -136,7 +136,7 @@ npx skills add <your-github>/test-terminator
 |-------|-----------|
 | `code-review` | TT 保证测试覆盖，code-review 保证代码质量 |
 | `security-review` | TT 找功能缺口，security-review 找安全漏洞 |
-| `c-verify-skill` | TT 的逻辑缺口 + 静态分析的代码级漏洞 = 完整防护 |
+| `openembeddlint` | TT 的逻辑缺口 + 静态分析的代码级漏洞 = 完整防护 |
 | `embedded-cross-review` | 结合嵌入式领域知识，场景拆解更精准 |
 
 ## 为什么不是普通的 Code Review？

@@ -1,0 +1,63 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: libsqlite
+  version: 3.54.1
+source:
+  url: https://www.sqlite.org/2026/sqlite-autoconf-3540100.tar.gz
+  sha256: 926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c987f4f6d64e
+build:
+  run_exports:
+    - libsqlite >=3.54.1,<4.0a0
+  number: 101
+  string: hf5d6505_101
+requirements:
+  build:
+    - vs2022_win-64 19.44.35207 ha74f236_41
+    - vs_win-64 2022.14 ha74f236_41
+    - vswhere 3.1.7 h40126e0_1
+  host:
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+  run:
+    - ucrt >=10.0.20348.0
+    - vc >=14.3,<15
+    - vc14_runtime >=14.44.35208
+test:
+  commands:
+    - if not exist %PREFIX%\\Library\bin\sqlite3.dll exit 1
+    - if not exist %PREFIX%\\Library\lib\sqlite3.lib exit 1
+    - if not exist %PREFIX%\\Library\include\sqlite3.h exit 1
+    - if not exist %PREFIX%\\Library\include\sqlite3ext.h exit 1
+    - if not exist %PREFIX%\\Library\lib\pkgconfig\sqlite3.pc exit 1
+about:
+  home: http://www.sqlite.org/
+  license: blessing
+  license_url: http://www.sqlite.org/copyright.html
+  summary: C library that implements an SQL database engine
+  description: 'SQLite is a small, fast, serverless SQL database engine. Programs
+    that
+
+    link with this library get SQL database access without running a
+
+    separate RDBMS process.
+
+    '
+  doc_url: http://www.sqlite.org/docs.html
+  doc_source_url: https://www.sqlite.org/src/dir?ci=trunk&name=doc
+  dev_url: https://www.sqlite.org/src/dir?ci=trunk
+extra:
+  recipe-maintainers:
+    - flaviomartins
+    - h-vetinari
+    - jakirkham
+    - msarahan
+    - ocefpaf
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_40407563767
+  remote_url: https://github.com/conda-forge/sqlite-feedstock
+  sha: 395e516ef8367a8d462160e8fc80386c2acf36e8

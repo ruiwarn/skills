@@ -1,0 +1,61 @@
+# This file created by conda-build 3.21.4
+# meta.yaml template originally from:
+# D:\a\1\s\recipe, last modified Tue Jun 15 20:22:53 2021
+# ------------------------------------------------
+
+package:
+  name: pcre
+  version: '8.45'
+source:
+  patches:
+    - 0001-Define-snprintf-for-old-VS.patch
+  sha256: 4e6ce03e0336e8b4a3d6c2b70b1c5e18590a5673a98186da90d4f33c23defc09
+  url: https://ftp.pcre.org/pub/pcre/pcre-8.45.tar.gz
+build:
+  number: '0'
+  run_exports:
+    - pcre >=8.45,<9.0a0
+  string: h0e60522_0
+requirements:
+  build:
+    - cmake 3.20.4 h39d44d4_0
+    - vs2015_runtime 14.28.29325 h5e1d092_4
+    - vs2017_win-64 19.16.27038 h2e3bad8_2
+    - vswhere 2.8.4 h57928b3_0
+  host:
+    - vc 14.2 hb210afc_4
+    - vs2015_runtime 14.28.29325 h5e1d092_4
+  run:
+    - vc >=14.1,<15.0a0
+    - vs2015_runtime >=14.16.27012
+test:
+  commands:
+    - pcregrep --help
+    - pcretest --help
+    - if not exist %LIBRARY_INC%\pcre.h exit 1
+    - if not exist %LIBRARY_INC%\pcre_scanner.h exit 1
+    - if not exist %LIBRARY_INC%\pcre_stringpiece.h exit 1
+    - if not exist %LIBRARY_INC%\pcrecpp.h exit 1
+    - if not exist %LIBRARY_INC%\pcrecpparg.h exit 1
+    - if not exist %LIBRARY_INC%\pcreposix.h exit 1
+    - if not exist %LIBRARY_LIB%\pcre.lib exit 1
+    - if not exist %LIBRARY_BIN%\pcre.dll exit 1
+    - if not exist %LIBRARY_LIB%\pcreposix.lib exit 1
+    - if not exist %LIBRARY_BIN%\pcreposix.dll exit 1
+    - if not exist %LIBRARY_LIB%\pcrecpp.lib exit 1
+    - if not exist %LIBRARY_BIN%\pcrecpp.dll exit 1
+about:
+  home: http://www.pcre.org/
+  license: BSD-3-Clause
+  license_file: LICENCE
+  summary: Regular expression pattern matching using the same syntax and semantics
+    as Perl 5.
+extra:
+  copy_test_source_files: true
+  final: true
+  recipe-maintainers:
+    - jakirkham
+    - ocefpaf
+    - saraedum
+    - scopatz
+    - sebastian-luna-valero

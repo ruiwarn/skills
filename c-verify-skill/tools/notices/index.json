@@ -1,0 +1,2200 @@
+{
+  "linux-arm64/_openmp_mutex-4.5-20_gnu": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda"
+  },
+  "linux-arm64/binutils-2.46.1-default_hf1166c9_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/binutils-2.46.1-default_hf1166c9_103.conda"
+  },
+  "linux-arm64/binutils_impl_linux-aarch64-2.46.1-default_h5f4c503_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/binutils_impl_linux-aarch64-2.46.1-default_h5f4c503_103.conda"
+  },
+  "linux-arm64/bzip2-1.0.8-h4777abc_10": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda"
+  },
+  "linux-arm64/c-ares-1.34.9-h29ee22c_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/c-ares-1.34.9-h29ee22c_0.conda"
+  },
+  "linux-arm64/ca-certificates-2026.10.23-hbd8a1cb_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda"
+  },
+  "linux-arm64/clang-23-23.1.4-default_h807fe02_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-23-23.1.4-default_h807fe02_1.conda"
+  },
+  "linux-arm64/clang-23.1.4-default_cfg_h194df64_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-23.1.4-default_cfg_h194df64_1.conda"
+  },
+  "linux-arm64/clang-format-23-23.1.4-default_h01b09c7_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-format-23-23.1.4-default_h01b09c7_1.conda"
+  },
+  "linux-arm64/clang-format-23.1.4-default_haef44a1_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-format-23.1.4-default_haef44a1_1.conda"
+  },
+  "linux-arm64/clang-scan-deps-23.1.4-default_h01b09c7_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-scan-deps-23.1.4-default_h01b09c7_1.conda"
+  },
+  "linux-arm64/clang-tools-23.1.4-default_hf5d077d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang-tools-23.1.4-default_hf5d077d_1.conda"
+  },
+  "linux-arm64/clang_impl_linux-aarch64-23.1.4-default_hdc023f8_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clang_impl_linux-aarch64-23.1.4-default_hdc023f8_1.conda"
+  },
+  "linux-arm64/clangxx-23.1.4-default_cfg_h129fc0e_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clangxx-23.1.4-default_cfg_h129fc0e_1.conda"
+  },
+  "linux-arm64/clangxx_impl_linux-aarch64-23.1.4-default_h8c0cc4a_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/clangxx_impl_linux-aarch64-23.1.4-default_h8c0cc4a_1.conda"
+  },
+  "linux-arm64/cmake-4.4.5-hcbeb305_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/cmake-4.4.5-hcbeb305_0.conda"
+  },
+  "linux-arm64/compiler-rt-23.1.4-h8af1aa0_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/compiler-rt-23.1.4-h8af1aa0_0.conda"
+  },
+  "linux-arm64/compiler-rt23-23.1.4-hde6636f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/compiler-rt23-23.1.4-hde6636f_0.conda"
+  },
+  "linux-arm64/compiler-rt23_linux-aarch64-23.1.4-hde6636f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt23_linux-aarch64-23.1.4-hde6636f_0.conda"
+  },
+  "linux-arm64/compiler-rt_linux-aarch64-23.1.4-h8af1aa0_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt_linux-aarch64-23.1.4-h8af1aa0_0.conda"
+  },
+  "linux-arm64/cppcheck-2.22.0-py315h52e87ba_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/cppcheck-2.22.0-py315h52e87ba_1.conda"
+  },
+  "linux-arm64/icu-78.3-py311h3512406_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/icu-78.3-py311h3512406_2.conda"
+  },
+  "linux-arm64/kernel-headers_linux-aarch64-4.18.0-h05a177a_18": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-aarch64-4.18.0-h05a177a_18.conda"
+  },
+  "linux-arm64/keyutils-1.6.3-h5bc82ec_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/keyutils-1.6.3-h5bc82ec_1.conda"
+  },
+  "linux-arm64/krb5-1.22.2-h095d8e5_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/krb5-1.22.2-h095d8e5_2.conda"
+  },
+  "linux-arm64/ld_impl_linux-aarch64-2.46.1-default_h1979696_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/ld_impl_linux-aarch64-2.46.1-default_h1979696_103.conda"
+  },
+  "linux-arm64/libclang-cpp23.1-23.1.4-default_h01b09c7_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libclang-cpp23.1-23.1.4-default_h01b09c7_1.conda"
+  },
+  "linux-arm64/libclang13-23.1.4-default_h807fe02_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libclang13-23.1.4-default_h807fe02_1.conda"
+  },
+  "linux-arm64/libcompiler-rt-23.1.4-hde6636f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libcompiler-rt-23.1.4-hde6636f_0.conda"
+  },
+  "linux-arm64/libcurl-8.23.0-h86273da_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libcurl-8.23.0-h86273da_0.conda"
+  },
+  "linux-arm64/libedit-3.1.20260512-pl5321hc48eb74_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libedit-3.1.20260512-pl5321hc48eb74_0.conda"
+  },
+  "linux-arm64/libev-4.33-h80f16a2_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda"
+  },
+  "linux-arm64/libexpat-2.9.0-h4154aff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libexpat-2.9.0-h4154aff_0.conda"
+  },
+  "linux-arm64/libffi-3.7.0-hdaad0be_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda"
+  },
+  "linux-arm64/libgcc-16.2.0-h205dda4_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda"
+  },
+  "linux-arm64/libgcc-devel_linux-aarch64-16.2.0-hc0c2482_107": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-aarch64-16.2.0-hc0c2482_107.conda"
+  },
+  "linux-arm64/libgcc-ng-16.2.0-he9431aa_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-ng-16.2.0-he9431aa_7.conda"
+  },
+  "linux-arm64/libgomp-16.2.0-h8acb6b2_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libgomp-16.2.0-h8acb6b2_7.conda"
+  },
+  "linux-arm64/libiconv-1.18-h1ea5142_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libiconv-1.18-h1ea5142_3.conda"
+  },
+  "linux-arm64/libllvm23-23.1.4-h680871c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libllvm23-23.1.4-h680871c_1.conda"
+  },
+  "linux-arm64/liblzma-5.8.3-he30d5cf_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/liblzma-5.8.3-he30d5cf_1.conda"
+  },
+  "linux-arm64/libmpdec-4.0.0-he30d5cf_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libmpdec-4.0.0-he30d5cf_2.conda"
+  },
+  "linux-arm64/libnghttp2-1.71.0-h0d23a54_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libnghttp2-1.71.0-h0d23a54_0.conda"
+  },
+  "linux-arm64/libpsl-0.23.1-hb8431ed_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libpsl-0.23.1-hb8431ed_1.conda"
+  },
+  "linux-arm64/libsqlite-3.54.1-h399dd60_0": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libsqlite-3.54.1-h399dd60_0.conda"
+  },
+  "linux-arm64/libssh2-1.11.1-h7572e3e_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libssh2-1.11.1-h7572e3e_1.conda"
+  },
+  "linux-arm64/libstdcxx-16.2.0-hef695bb_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libstdcxx-16.2.0-hef695bb_7.conda"
+  },
+  "linux-arm64/libstdcxx-devel_linux-aarch64-16.2.0-h082e5f6_107": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-aarch64-16.2.0-h082e5f6_107.conda"
+  },
+  "linux-arm64/libstdcxx-ng-16.2.0-hdbbeba8_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libstdcxx-ng-16.2.0-hdbbeba8_7.conda"
+  },
+  "linux-arm64/libuuid-2.42.4-hd6fdeab_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libuuid-2.42.4-hd6fdeab_0.conda"
+  },
+  "linux-arm64/libuv-1.52.1-h80f16a2_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libuv-1.52.1-h80f16a2_1.conda"
+  },
+  "linux-arm64/libxml2-16-2.15.4-h2e5089f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libxml2-16-2.15.4-h2e5089f_1.conda"
+  },
+  "linux-arm64/libxml2-2.15.4-h92b9305_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libxml2-2.15.4-h92b9305_1.conda"
+  },
+  "linux-arm64/libzlib-1.3.2-hdc9db2a_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/libzlib-1.3.2-hdc9db2a_3.conda"
+  },
+  "linux-arm64/llvm-openmp-23.1.4-hde6636f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/llvm-openmp-23.1.4-hde6636f_0.conda"
+  },
+  "linux-arm64/llvm-tools-23-23.1.4-h2c72a67_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/llvm-tools-23-23.1.4-h2c72a67_1.conda"
+  },
+  "linux-arm64/llvm-tools-23.1.4-hde6636f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/llvm-tools-23.1.4-hde6636f_1.conda"
+  },
+  "linux-arm64/ncurses-6.6-h2b6f883_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/ncurses-6.6-h2b6f883_1.conda"
+  },
+  "linux-arm64/ninja-1.13.2-hdc560ac_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/ninja-1.13.2-hdc560ac_1.conda"
+  },
+  "linux-arm64/openssl-3.6.5-he6ad1d5_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/openssl-3.6.5-he6ad1d5_0.conda"
+  },
+  "linux-arm64/pcre-8.45-h01db608_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/pcre-8.45-h01db608_0.tar.bz2"
+  },
+  "linux-arm64/pygments-2.21.0-pyhcf101f3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda"
+  },
+  "linux-arm64/python-3.15.2-h0c7c799_100_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/python-3.15.2-h0c7c799_100_cp315.conda"
+  },
+  "linux-arm64/python_abi-3.15-9_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda"
+  },
+  "linux-arm64/rhash-1.4.6-he30d5cf_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda"
+  },
+  "linux-arm64/sysroot_linux-aarch64-2.17-h68829e0_18": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-aarch64-2.17-h68829e0_18.conda"
+  },
+  "linux-arm64/tinyxml2-11.0.0-hfb11796_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/tinyxml2-11.0.0-hfb11796_1.conda"
+  },
+  "linux-arm64/tk-8.6.13-noxft_hf03c496_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda"
+  },
+  "linux-arm64/tzdata-2026e-h5d301ff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+  },
+  "linux-arm64/zstd-1.5.7-h9d15635_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-aarch64/zstd-1.5.7-h9d15635_7.conda"
+  },
+  "linux-x86_64/_openmp_mutex-4.5-20_gnu": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda"
+  },
+  "linux-x86_64/binutils-2.46.1-default_h4852527_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/binutils-2.46.1-default_h4852527_103.conda"
+  },
+  "linux-x86_64/binutils_impl_linux-64-2.46.1-default_hfdba357_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-default_hfdba357_103.conda"
+  },
+  "linux-x86_64/bzip2-1.0.8-hda65f42_10": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda"
+  },
+  "linux-x86_64/c-ares-1.34.9-hebe6cf0_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/c-ares-1.34.9-hebe6cf0_0.conda"
+  },
+  "linux-x86_64/ca-certificates-2026.10.23-hbd8a1cb_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda"
+  },
+  "linux-x86_64/clang-23-23.1.4-default_h6e6c352_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-23-23.1.4-default_h6e6c352_1.conda"
+  },
+  "linux-x86_64/clang-23.1.4-default_cfg_h861eeae_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-23.1.4-default_cfg_h861eeae_1.conda"
+  },
+  "linux-x86_64/clang-format-23-23.1.4-default_h0acdd01_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-format-23-23.1.4-default_h0acdd01_1.conda"
+  },
+  "linux-x86_64/clang-format-23.1.4-default_h97129e5_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-format-23.1.4-default_h97129e5_1.conda"
+  },
+  "linux-x86_64/clang-scan-deps-23.1.4-default_h0acdd01_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-scan-deps-23.1.4-default_h0acdd01_1.conda"
+  },
+  "linux-x86_64/clang-tools-23.1.4-default_h5d24189_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang-tools-23.1.4-default_h5d24189_1.conda"
+  },
+  "linux-x86_64/clang_impl_linux-64-23.1.4-default_h0cdc794_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clang_impl_linux-64-23.1.4-default_h0cdc794_1.conda"
+  },
+  "linux-x86_64/clangxx-23.1.4-default_cfg_h918b462_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clangxx-23.1.4-default_cfg_h918b462_1.conda"
+  },
+  "linux-x86_64/clangxx_impl_linux-64-23.1.4-default_ha9b3e3f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/clangxx_impl_linux-64-23.1.4-default_ha9b3e3f_1.conda"
+  },
+  "linux-x86_64/cmake-4.4.5-hff7ac6b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/cmake-4.4.5-hff7ac6b_0.conda"
+  },
+  "linux-x86_64/compiler-rt-23.1.4-ha770c72_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/compiler-rt-23.1.4-ha770c72_0.conda"
+  },
+  "linux-x86_64/compiler-rt23-23.1.4-h7148c6a_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/compiler-rt23-23.1.4-h7148c6a_0.conda"
+  },
+  "linux-x86_64/compiler-rt23_linux-64-23.1.4-h0e38de2_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt23_linux-64-23.1.4-h0e38de2_0.conda"
+  },
+  "linux-x86_64/compiler-rt_linux-64-23.1.4-ha770c72_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt_linux-64-23.1.4-ha770c72_0.conda"
+  },
+  "linux-x86_64/cppcheck-2.22.0-py315h58eed6d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/cppcheck-2.22.0-py315h58eed6d_1.conda"
+  },
+  "linux-x86_64/icu-78.3-py310h44b86e0_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/icu-78.3-py310h44b86e0_2.conda"
+  },
+  "linux-x86_64/kernel-headers_linux-64-3.10.0-he073ed8_18": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-3.10.0-he073ed8_18.conda"
+  },
+  "linux-x86_64/keyutils-1.6.3-h7cc23a3_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/keyutils-1.6.3-h7cc23a3_1.conda"
+  },
+  "linux-x86_64/krb5-1.22.2-hbc21106_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/krb5-1.22.2-hbc21106_2.conda"
+  },
+  "linux-x86_64/ld_impl_linux-64-2.46.1-default_hbd61a6d_103": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-default_hbd61a6d_103.conda"
+  },
+  "linux-x86_64/libclang-cpp23.1-23.1.4-default_h0acdd01_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libclang-cpp23.1-23.1.4-default_h0acdd01_1.conda"
+  },
+  "linux-x86_64/libclang13-23.1.4-default_h6e6c352_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libclang13-23.1.4-default_h6e6c352_1.conda"
+  },
+  "linux-x86_64/libcompiler-rt-23.1.4-h7148c6a_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libcompiler-rt-23.1.4-h7148c6a_0.conda"
+  },
+  "linux-x86_64/libcurl-8.23.0-ha042cf0_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-ha042cf0_0.conda"
+  },
+  "linux-x86_64/libedit-3.1.20260512-pl5321h373387f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda"
+  },
+  "linux-x86_64/libev-4.33-h280c20c_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda"
+  },
+  "linux-x86_64/libexpat-2.9.0-hd2095e1_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.9.0-hd2095e1_0.conda"
+  },
+  "linux-x86_64/libffi-3.7.0-h81df57d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda"
+  },
+  "linux-x86_64/libgcc-16.2.0-ha9f2e26_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda"
+  },
+  "linux-x86_64/libgcc-devel_linux-64-16.2.0-he3ce08f_107": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-he3ce08f_107.conda"
+  },
+  "linux-x86_64/libgcc-ng-16.2.0-h69a702a_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-16.2.0-h69a702a_7.conda"
+  },
+  "linux-x86_64/libgomp-16.2.0-he0feb66_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7.conda"
+  },
+  "linux-x86_64/libiconv-1.18-h0cb94f2_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda"
+  },
+  "linux-x86_64/libllvm23-23.1.4-h474f4eb_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libllvm23-23.1.4-h474f4eb_1.conda"
+  },
+  "linux-x86_64/liblzma-5.8.3-hb03c661_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.3-hb03c661_1.conda"
+  },
+  "linux-x86_64/libmpdec-4.0.0-hb03c661_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libmpdec-4.0.0-hb03c661_2.conda"
+  },
+  "linux-x86_64/libnghttp2-1.71.0-hc5e5977_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0.conda"
+  },
+  "linux-x86_64/libpsl-0.23.1-hd9e3e90_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-hd9e3e90_1.conda"
+  },
+  "linux-x86_64/libsqlite-3.54.1-h13e7031_0": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libsqlite-3.54.1-h13e7031_0.conda"
+  },
+  "linux-x86_64/libssh2-1.11.1-h6154650_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libssh2-1.11.1-h6154650_1.conda"
+  },
+  "linux-x86_64/libstdcxx-16.2.0-h934c35e_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda"
+  },
+  "linux-x86_64/libstdcxx-devel_linux-64-16.2.0-h86e191b_107": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-h86e191b_107.conda"
+  },
+  "linux-x86_64/libstdcxx-ng-16.2.0-hdf11a46_7": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-ng-16.2.0-hdf11a46_7.conda"
+  },
+  "linux-x86_64/libuuid-2.42.4-hcfc3c73_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_0.conda"
+  },
+  "linux-x86_64/libuv-1.52.1-h280c20c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libuv-1.52.1-h280c20c_1.conda"
+  },
+  "linux-x86_64/libxml2-16-2.15.4-hf3af7cc_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libxml2-16-2.15.4-hf3af7cc_1.conda"
+  },
+  "linux-x86_64/libxml2-2.15.4-h7df9aa5_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libxml2-2.15.4-h7df9aa5_1.conda"
+  },
+  "linux-x86_64/libzlib-1.3.2-h25fd6f3_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-h25fd6f3_3.conda"
+  },
+  "linux-x86_64/llvm-openmp-23.1.4-h7148c6a_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/llvm-openmp-23.1.4-h7148c6a_0.conda"
+  },
+  "linux-x86_64/llvm-tools-23-23.1.4-h7399f5f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/llvm-tools-23-23.1.4-h7399f5f_1.conda"
+  },
+  "linux-x86_64/llvm-tools-23.1.4-h7148c6a_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/llvm-tools-23.1.4-h7148c6a_1.conda"
+  },
+  "linux-x86_64/ncurses-6.6-hdb14827_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda"
+  },
+  "linux-x86_64/ninja-1.13.2-h171cf75_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/ninja-1.13.2-h171cf75_1.conda"
+  },
+  "linux-x86_64/openssl-3.6.5-h781a0a9_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda"
+  },
+  "linux-x86_64/pcre-8.45-h9c3ff4c_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/pcre-8.45-h9c3ff4c_0.tar.bz2"
+  },
+  "linux-x86_64/pygments-2.21.0-pyhcf101f3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda"
+  },
+  "linux-x86_64/python-3.15.2-h6e52b48_100_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/python-3.15.2-h6e52b48_100_cp315.conda"
+  },
+  "linux-x86_64/python_abi-3.15-9_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda"
+  },
+  "linux-x86_64/rhash-1.4.6-hb03c661_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/rhash-1.4.6-hb03c661_2.conda"
+  },
+  "linux-x86_64/sysroot_linux-64-2.17-h0157908_18": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.17-h0157908_18.conda"
+  },
+  "linux-x86_64/tinyxml2-11.0.0-hee9eb32_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/tinyxml2-11.0.0-hee9eb32_1.conda"
+  },
+  "linux-x86_64/tk-8.6.13-noxft_h1df4ec4_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda"
+  },
+  "linux-x86_64/tzdata-2026e-h5d301ff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+  },
+  "linux-x86_64/zstd-1.5.7-hb78ec9c_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda"
+  },
+  "macos-arm64/bzip2-1.0.8-h4e30115_10": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/bzip2-1.0.8-h4e30115_10.conda"
+  },
+  "macos-arm64/c-ares-1.34.9-h74c22ad_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/c-ares-1.34.9-h74c22ad_0.conda"
+  },
+  "macos-arm64/ca-certificates-2026.10.23-hbd8a1cb_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda"
+  },
+  "macos-arm64/cctools-1030.6.3-llvm23_1_h54b4f4b_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/cctools-1030.6.3-llvm23_1_h54b4f4b_7.conda"
+  },
+  "macos-arm64/cctools_impl_osx-arm64-1030.6.3-llvm23_1_hf5e010b_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/cctools_impl_osx-arm64-1030.6.3-llvm23_1_hf5e010b_7.conda"
+  },
+  "macos-arm64/clang-23-23.1.4-default_hde1afa0_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-23-23.1.4-default_hde1afa0_1.conda"
+  },
+  "macos-arm64/clang-23.1.4-default_cfg_h10b8b15_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-23.1.4-default_cfg_h10b8b15_1.conda"
+  },
+  "macos-arm64/clang-format-23-23.1.4-default_h8bbc02d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-format-23-23.1.4-default_h8bbc02d_1.conda"
+  },
+  "macos-arm64/clang-format-23.1.4-default_h6615c36_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-format-23.1.4-default_h6615c36_1.conda"
+  },
+  "macos-arm64/clang-scan-deps-23.1.4-default_h8bbc02d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-scan-deps-23.1.4-default_h8bbc02d_1.conda"
+  },
+  "macos-arm64/clang-tools-23.1.4-default_h644c0b2_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang-tools-23.1.4-default_h644c0b2_1.conda"
+  },
+  "macos-arm64/clang_impl_osx-arm64-23.1.4-default_h8bbc02d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clang_impl_osx-arm64-23.1.4-default_h8bbc02d_1.conda"
+  },
+  "macos-arm64/clangxx-23.1.4-default_cfg_h6f8e6dd_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clangxx-23.1.4-default_cfg_h6f8e6dd_1.conda"
+  },
+  "macos-arm64/clangxx_impl_osx-arm64-23.1.4-default_h8b65321_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/clangxx_impl_osx-arm64-23.1.4-default_h8b65321_1.conda"
+  },
+  "macos-arm64/cmake-4.4.5-h07a7c03_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/cmake-4.4.5-h07a7c03_0.conda"
+  },
+  "macos-arm64/compiler-rt-23.1.4-hce30654_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/compiler-rt-23.1.4-hce30654_0.conda"
+  },
+  "macos-arm64/compiler-rt23-23.1.4-hdb3d66b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/compiler-rt23-23.1.4-hdb3d66b_0.conda"
+  },
+  "macos-arm64/compiler-rt23_osx-arm64-23.1.4-hb8825d9_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt23_osx-arm64-23.1.4-hb8825d9_0.conda"
+  },
+  "macos-arm64/compiler-rt_osx-arm64-23.1.4-hce30654_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt_osx-arm64-23.1.4-hce30654_0.conda"
+  },
+  "macos-arm64/cppcheck-2.22.0-py315hf07d58b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/cppcheck-2.22.0-py315hf07d58b_1.conda"
+  },
+  "macos-arm64/icu-78.3-py310h579977c_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/icu-78.3-py310h579977c_2.conda"
+  },
+  "macos-arm64/krb5-1.22.2-h34f8a20_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/krb5-1.22.2-h34f8a20_2.conda"
+  },
+  "macos-arm64/ld64-956.6-llvm23_1_hd841b0c_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/ld64-956.6-llvm23_1_hd841b0c_7.conda"
+  },
+  "macos-arm64/ld64_osx-arm64-956.6-llvm23_1_hc8058f9_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/ld64_osx-arm64-956.6-llvm23_1_hc8058f9_7.conda"
+  },
+  "macos-arm64/libclang-cpp23.1-23.1.4-default_h8bbc02d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libclang-cpp23.1-23.1.4-default_h8bbc02d_1.conda"
+  },
+  "macos-arm64/libclang13-23.1.4-default_hde1afa0_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libclang13-23.1.4-default_hde1afa0_1.conda"
+  },
+  "macos-arm64/libcompiler-rt-23.1.4-hdb3d66b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcompiler-rt-23.1.4-hdb3d66b_0.conda"
+  },
+  "macos-arm64/libcurl-8.23.0-h6651222_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcurl-8.23.0-h6651222_0.conda"
+  },
+  "macos-arm64/libcxx-23.1.4-h55c6f16_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-23.1.4-h55c6f16_2.conda"
+  },
+  "macos-arm64/libcxx-devel-23.1.4-h6dc3340_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-devel-23.1.4-h6dc3340_2.conda"
+  },
+  "macos-arm64/libcxx-headers-23.1.4-h707e725_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libcxx-headers-23.1.4-h707e725_2.conda"
+  },
+  "macos-arm64/libedit-3.1.20260512-pl5321h26f1114_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libedit-3.1.20260512-pl5321h26f1114_0.conda"
+  },
+  "macos-arm64/libev-4.33-h1a92334_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libev-4.33-h1a92334_3.conda"
+  },
+  "macos-arm64/libexpat-2.9.0-h6111c0a_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libexpat-2.9.0-h6111c0a_0.conda"
+  },
+  "macos-arm64/libffi-3.7.0-h47dc5ef_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libffi-3.7.0-h47dc5ef_1.conda"
+  },
+  "macos-arm64/libiconv-1.18-he4c29f2_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libiconv-1.18-he4c29f2_3.conda"
+  },
+  "macos-arm64/libllvm23-23.1.4-h759d1ac_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libllvm23-23.1.4-h759d1ac_1.conda"
+  },
+  "macos-arm64/liblzma-5.8.3-h8088a28_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/liblzma-5.8.3-h8088a28_1.conda"
+  },
+  "macos-arm64/libmpdec-4.0.0-h84a0fba_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libmpdec-4.0.0-h84a0fba_2.conda"
+  },
+  "macos-arm64/libnghttp2-1.71.0-h29223de_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-h29223de_0.conda"
+  },
+  "macos-arm64/libpsl-0.23.1-hdb0c161_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-hdb0c161_1.conda"
+  },
+  "macos-arm64/libsigtool-0.1.3-h98dc951_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libsigtool-0.1.3-h98dc951_1.conda"
+  },
+  "macos-arm64/libsqlite-3.54.1-hca69786_0": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libsqlite-3.54.1-hca69786_0.conda"
+  },
+  "macos-arm64/libssh2-1.11.1-hbf2880b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libssh2-1.11.1-hbf2880b_1.conda"
+  },
+  "macos-arm64/libuv-1.52.1-h1a92334_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libuv-1.52.1-h1a92334_1.conda"
+  },
+  "macos-arm64/libxml2-16-2.15.4-heb56d2d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libxml2-16-2.15.4-heb56d2d_1.conda"
+  },
+  "macos-arm64/libxml2-2.15.4-h550178d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libxml2-2.15.4-h550178d_1.conda"
+  },
+  "macos-arm64/libzlib-1.3.2-h8088a28_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/libzlib-1.3.2-h8088a28_3.conda"
+  },
+  "macos-arm64/llvm-openmp-23.1.4-hdb3d66b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-openmp-23.1.4-hdb3d66b_0.conda"
+  },
+  "macos-arm64/llvm-tools-23-23.1.4-h79441dc_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-tools-23-23.1.4-h79441dc_1.conda"
+  },
+  "macos-arm64/llvm-tools-23.1.4-hdb3d66b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-tools-23.1.4-hdb3d66b_1.conda"
+  },
+  "macos-arm64/ncurses-6.6-he64c551_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/ncurses-6.6-he64c551_1.conda"
+  },
+  "macos-arm64/ninja-1.13.2-h3feff0a_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/ninja-1.13.2-h3feff0a_1.conda"
+  },
+  "macos-arm64/openssl-3.6.5-h55eecbc_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/openssl-3.6.5-h55eecbc_0.conda"
+  },
+  "macos-arm64/pcre-8.45-hbdafb3b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/pcre-8.45-hbdafb3b_0.tar.bz2"
+  },
+  "macos-arm64/pygments-2.21.0-pyhcf101f3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda"
+  },
+  "macos-arm64/python-3.15.2-h2e4dbab_100_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/python-3.15.2-h2e4dbab_100_cp315.conda"
+  },
+  "macos-arm64/python_abi-3.15-9_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda"
+  },
+  "macos-arm64/rhash-1.4.6-h84a0fba_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/rhash-1.4.6-h84a0fba_2.conda"
+  },
+  "macos-arm64/sigtool-codesign-0.1.3-h98dc951_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/sigtool-codesign-0.1.3-h98dc951_1.conda"
+  },
+  "macos-arm64/tapi-1600.0.11.8-hb561403_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/tapi-1600.0.11.8-hb561403_4.conda"
+  },
+  "macos-arm64/tinyxml2-11.0.0-hdca3b7d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/tinyxml2-11.0.0-hdca3b7d_1.conda"
+  },
+  "macos-arm64/tk-8.6.13-hbeba79b_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda"
+  },
+  "macos-arm64/tzdata-2026e-h5d301ff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+  },
+  "macos-arm64/zstd-1.5.7-hf451053_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-arm64/zstd-1.5.7-hf451053_7.conda"
+  },
+  "macos-x86_64/bzip2-1.0.8-h374f1ed_10": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/bzip2-1.0.8-h374f1ed_10.conda"
+  },
+  "macos-x86_64/c-ares-1.34.9-had63097_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/c-ares-1.34.9-had63097_0.conda"
+  },
+  "macos-x86_64/ca-certificates-2026.10.23-hbd8a1cb_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda"
+  },
+  "macos-x86_64/cctools-1030.6.3-llvm23_1_h254e556_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/cctools-1030.6.3-llvm23_1_h254e556_7.conda"
+  },
+  "macos-x86_64/cctools_impl_osx-64-1030.6.3-llvm23_1_h3bd330e_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/cctools_impl_osx-64-1030.6.3-llvm23_1_h3bd330e_7.conda"
+  },
+  "macos-x86_64/clang-23-23.1.4-default_h4ef152c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-23-23.1.4-default_h4ef152c_1.conda"
+  },
+  "macos-x86_64/clang-23.1.4-default_cfg_h72d5512_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-23.1.4-default_cfg_h72d5512_1.conda"
+  },
+  "macos-x86_64/clang-format-23-23.1.4-default_hae96fce_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-format-23-23.1.4-default_hae96fce_1.conda"
+  },
+  "macos-x86_64/clang-format-23.1.4-default_habf4d7d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-format-23.1.4-default_habf4d7d_1.conda"
+  },
+  "macos-x86_64/clang-scan-deps-23.1.4-default_hae96fce_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-scan-deps-23.1.4-default_hae96fce_1.conda"
+  },
+  "macos-x86_64/clang-tools-23.1.4-default_h4d629d3_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang-tools-23.1.4-default_h4d629d3_1.conda"
+  },
+  "macos-x86_64/clang_impl_osx-64-23.1.4-default_hae96fce_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clang_impl_osx-64-23.1.4-default_hae96fce_1.conda"
+  },
+  "macos-x86_64/clangxx-23.1.4-default_cfg_h1f0aee1_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clangxx-23.1.4-default_cfg_h1f0aee1_1.conda"
+  },
+  "macos-x86_64/clangxx_impl_osx-64-23.1.4-default_hd505f51_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/clangxx_impl_osx-64-23.1.4-default_hd505f51_1.conda"
+  },
+  "macos-x86_64/cmake-4.4.5-h8390d68_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/cmake-4.4.5-h8390d68_0.conda"
+  },
+  "macos-x86_64/compiler-rt-23.1.4-h694c41f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/compiler-rt-23.1.4-h694c41f_0.conda"
+  },
+  "macos-x86_64/compiler-rt23-23.1.4-h8c1e6b9_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/compiler-rt23-23.1.4-h8c1e6b9_0.conda"
+  },
+  "macos-x86_64/compiler-rt23_osx-64-23.1.4-h8d5f570_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt23_osx-64-23.1.4-h8d5f570_0.conda"
+  },
+  "macos-x86_64/compiler-rt_osx-64-23.1.4-h694c41f_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt_osx-64-23.1.4-h694c41f_0.conda"
+  },
+  "macos-x86_64/cppcheck-2.22.0-py315ha9a583b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/cppcheck-2.22.0-py315ha9a583b_1.conda"
+  },
+  "macos-x86_64/icu-78.3-py313hbf1d544_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/icu-78.3-py313hbf1d544_2.conda"
+  },
+  "macos-x86_64/krb5-1.22.2-h69064fd_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/krb5-1.22.2-h69064fd_2.conda"
+  },
+  "macos-x86_64/ld64-956.6-llvm23_1_h0b736ef_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/ld64-956.6-llvm23_1_h0b736ef_7.conda"
+  },
+  "macos-x86_64/ld64_osx-64-956.6-llvm23_1_h484b24f_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/ld64_osx-64-956.6-llvm23_1_h484b24f_7.conda"
+  },
+  "macos-x86_64/libclang-cpp23.1-23.1.4-default_hae96fce_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libclang-cpp23.1-23.1.4-default_hae96fce_1.conda"
+  },
+  "macos-x86_64/libclang13-23.1.4-default_h4ef152c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libclang13-23.1.4-default_h4ef152c_1.conda"
+  },
+  "macos-x86_64/libcompiler-rt-23.1.4-h8c1e6b9_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libcompiler-rt-23.1.4-h8c1e6b9_0.conda"
+  },
+  "macos-x86_64/libcurl-8.23.0-h5318221_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libcurl-8.23.0-h5318221_0.conda"
+  },
+  "macos-x86_64/libcxx-23.1.4-h19cb2f5_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libcxx-23.1.4-h19cb2f5_2.conda"
+  },
+  "macos-x86_64/libcxx-devel-23.1.4-h7c275be_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libcxx-devel-23.1.4-h7c275be_2.conda"
+  },
+  "macos-x86_64/libcxx-headers-23.1.4-h707e725_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/libcxx-headers-23.1.4-h707e725_2.conda"
+  },
+  "macos-x86_64/libedit-3.1.20260512-pl5321hba2e2ab_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libedit-3.1.20260512-pl5321hba2e2ab_0.conda"
+  },
+  "macos-x86_64/libev-4.33-ha3d0635_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libev-4.33-ha3d0635_3.conda"
+  },
+  "macos-x86_64/libexpat-2.9.0-h6e061ac_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libexpat-2.9.0-h6e061ac_0.conda"
+  },
+  "macos-x86_64/libffi-3.7.0-h6b3a05b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libffi-3.7.0-h6b3a05b_1.conda"
+  },
+  "macos-x86_64/libiconv-1.18-h4ae439b_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libiconv-1.18-h4ae439b_3.conda"
+  },
+  "macos-x86_64/libllvm23-23.1.4-hd11396f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libllvm23-23.1.4-hd11396f_1.conda"
+  },
+  "macos-x86_64/liblzma-5.8.3-hbb4bfdb_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/liblzma-5.8.3-hbb4bfdb_1.conda"
+  },
+  "macos-x86_64/libmpdec-4.0.0-ha1e9b39_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libmpdec-4.0.0-ha1e9b39_2.conda"
+  },
+  "macos-x86_64/libnghttp2-1.71.0-h180c657_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libnghttp2-1.71.0-h180c657_0.conda"
+  },
+  "macos-x86_64/libpsl-0.23.1-h7ff43d8_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libpsl-0.23.1-h7ff43d8_1.conda"
+  },
+  "macos-x86_64/libsigtool-0.1.3-h8c25ef7_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libsigtool-0.1.3-h8c25ef7_1.conda"
+  },
+  "macos-x86_64/libsqlite-3.54.1-h59ff3a2_0": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libsqlite-3.54.1-h59ff3a2_0.conda"
+  },
+  "macos-x86_64/libssh2-1.11.1-hd53bb72_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libssh2-1.11.1-hd53bb72_1.conda"
+  },
+  "macos-x86_64/libuv-1.52.1-ha3d0635_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libuv-1.52.1-ha3d0635_1.conda"
+  },
+  "macos-x86_64/libxml2-16-2.15.4-h8376fb4_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libxml2-16-2.15.4-h8376fb4_1.conda"
+  },
+  "macos-x86_64/libxml2-2.15.4-hb56241c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libxml2-2.15.4-hb56241c_1.conda"
+  },
+  "macos-x86_64/libzlib-1.3.2-hbb4bfdb_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/libzlib-1.3.2-hbb4bfdb_3.conda"
+  },
+  "macos-x86_64/llvm-openmp-23.1.4-h8c1e6b9_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/llvm-openmp-23.1.4-h8c1e6b9_0.conda"
+  },
+  "macos-x86_64/llvm-tools-23-23.1.4-h36529c3_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/llvm-tools-23-23.1.4-h36529c3_1.conda"
+  },
+  "macos-x86_64/llvm-tools-23.1.4-h8c1e6b9_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/llvm-tools-23.1.4-h8c1e6b9_1.conda"
+  },
+  "macos-x86_64/ncurses-6.6-hcc0dc9a_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/ncurses-6.6-hcc0dc9a_1.conda"
+  },
+  "macos-x86_64/ninja-1.13.2-hebe015c_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/ninja-1.13.2-hebe015c_1.conda"
+  },
+  "macos-x86_64/openssl-3.6.5-h332eb6d_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/openssl-3.6.5-h332eb6d_0.conda"
+  },
+  "macos-x86_64/pcre-8.45-he49afe7_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/pcre-8.45-he49afe7_0.tar.bz2"
+  },
+  "macos-x86_64/pygments-2.21.0-pyhcf101f3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda"
+  },
+  "macos-x86_64/python-3.15.2-h0abcc05_100_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/python-3.15.2-h0abcc05_100_cp315.conda"
+  },
+  "macos-x86_64/python_abi-3.15-9_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda"
+  },
+  "macos-x86_64/rhash-1.4.6-ha1e9b39_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/rhash-1.4.6-ha1e9b39_2.conda"
+  },
+  "macos-x86_64/sigtool-codesign-0.1.3-h8c25ef7_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/sigtool-codesign-0.1.3-h8c25ef7_1.conda"
+  },
+  "macos-x86_64/tapi-1600.0.11.8-h44950e2_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/tapi-1600.0.11.8-h44950e2_4.conda"
+  },
+  "macos-x86_64/tinyxml2-11.0.0-hc569e58_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/tinyxml2-11.0.0-hc569e58_1.conda"
+  },
+  "macos-x86_64/tk-8.6.13-ha6c374e_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/tk-8.6.13-ha6c374e_4.conda"
+  },
+  "macos-x86_64/tzdata-2026e-h5d301ff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+  },
+  "macos-x86_64/zstd-1.5.7-hbc1a06c_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/osx-64/zstd-1.5.7-hbc1a06c_7.conda"
+  },
+  "windows-x86_64/bzip2-1.0.8-h0ad9c76_10": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/bzip2-1.0.8-h0ad9c76_10.conda"
+  },
+  "windows-x86_64/ca-certificates-2026.10.23-h4c7d964_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-h4c7d964_0.conda"
+  },
+  "windows-x86_64/clang-23-23.1.4-default_hacd6ee9_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/clang-23-23.1.4-default_hacd6ee9_1.conda"
+  },
+  "windows-x86_64/clang-23.1.4-default_nocfg_hf5e0f4b_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/clang-23.1.4-default_nocfg_hf5e0f4b_1.conda"
+  },
+  "windows-x86_64/clang-format-23.1.4-default_hacd6ee9_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/clang-format-23.1.4-default_hacd6ee9_1.conda"
+  },
+  "windows-x86_64/clang-tools-23.1.4-default_h81a5ee0_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/clang-tools-23.1.4-default_h81a5ee0_1.conda"
+  },
+  "windows-x86_64/clangxx-23.1.4-default_nocfg_hc5e6570_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/clangxx-23.1.4-default_nocfg_hc5e6570_1.conda"
+  },
+  "windows-x86_64/cmake-4.4.5-hde52c71_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/cmake-4.4.5-hde52c71_0.conda"
+  },
+  "windows-x86_64/compiler-rt-23.1.4-h57928b3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/compiler-rt-23.1.4-h57928b3_0.conda"
+  },
+  "windows-x86_64/compiler-rt23-23.1.4-h49e36cd_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/compiler-rt23-23.1.4-h49e36cd_0.conda"
+  },
+  "windows-x86_64/compiler-rt23_win-64-23.1.4-h49e36cd_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/compiler-rt23_win-64-23.1.4-h49e36cd_0.conda"
+  },
+  "windows-x86_64/cppcheck-2.22.0-py315hd2e221f_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/cppcheck-2.22.0-py315hd2e221f_1.conda"
+  },
+  "windows-x86_64/icu-78.3-h5112557_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/icu-78.3-h5112557_2.conda"
+  },
+  "windows-x86_64/krb5-1.22.2-h719d79b_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/krb5-1.22.2-h719d79b_2.conda"
+  },
+  "windows-x86_64/libclang13-23.1.4-default_hacd6ee9_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libclang13-23.1.4-default_hacd6ee9_1.conda"
+  },
+  "windows-x86_64/libcompiler-rt-23.1.4-h49e36cd_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libcompiler-rt-23.1.4-h49e36cd_0.conda"
+  },
+  "windows-x86_64/libcurl-8.23.0-hdb0ef4a_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libcurl-8.23.0-hdb0ef4a_0.conda"
+  },
+  "windows-x86_64/libexpat-2.9.0-hac47afa_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libexpat-2.9.0-hac47afa_0.conda"
+  },
+  "windows-x86_64/libffi-3.7.0-h3d046cb_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda"
+  },
+  "windows-x86_64/libiconv-1.18-hc1393d2_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda"
+  },
+  "windows-x86_64/libllvm23-23.1.4-h830ff33_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libllvm23-23.1.4-h830ff33_1.conda"
+  },
+  "windows-x86_64/liblzma-5.8.3-hfd05255_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/liblzma-5.8.3-hfd05255_1.conda"
+  },
+  "windows-x86_64/libmpdec-4.0.0-hfd05255_2": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libmpdec-4.0.0-hfd05255_2.conda"
+  },
+  "windows-x86_64/libpsl-0.23.1-h9b16d47_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.1-h9b16d47_1.conda"
+  },
+  "windows-x86_64/libsqlite-3.54.1-hf5d6505_101": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libsqlite-3.54.1-hf5d6505_101.conda"
+  },
+  "windows-x86_64/libssh2-1.11.1-h734d217_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h734d217_1.conda"
+  },
+  "windows-x86_64/libuv-1.52.1-h6a83c73_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libuv-1.52.1-h6a83c73_1.conda"
+  },
+  "windows-x86_64/libxml2-16-2.15.4-h3cfd58e_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-h3cfd58e_1.conda"
+  },
+  "windows-x86_64/libxml2-2.15.4-he095d88_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-he095d88_1.conda"
+  },
+  "windows-x86_64/libzlib-1.3.2-hfd05255_3": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-hfd05255_3.conda"
+  },
+  "windows-x86_64/llvm-openmp-23.1.4-h49e36cd_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.4-h49e36cd_0.conda"
+  },
+  "windows-x86_64/llvm-tools-23.1.4-he5be12e_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/llvm-tools-23.1.4-he5be12e_1.conda"
+  },
+  "windows-x86_64/ninja-1.13.2-h477610d_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/ninja-1.13.2-h477610d_1.conda"
+  },
+  "windows-x86_64/openssl-3.6.5-hf411b9b_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda"
+  },
+  "windows-x86_64/pcre-8.45-h0e60522_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/pcre-8.45-h0e60522_0.tar.bz2"
+  },
+  "windows-x86_64/pygments-2.21.0-pyhcf101f3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda"
+  },
+  "windows-x86_64/python-3.15.2-h53f6dd8_100_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/python-3.15.2-h53f6dd8_100_cp315.conda"
+  },
+  "windows-x86_64/python_abi-3.15-9_cp315": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda"
+  },
+  "windows-x86_64/tinyxml2-11.0.0-h5112557_1": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/tinyxml2-11.0.0-h5112557_1.conda"
+  },
+  "windows-x86_64/tk-8.6.13-h967ab96_4": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda"
+  },
+  "windows-x86_64/tzdata-2026e-h5d301ff_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+  },
+  "windows-x86_64/ucrt-10.0.26100.0-h57928b3_0": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.26100.0-h57928b3_0.conda"
+  },
+  "windows-x86_64/vc-14.5-ha367084_42": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/vc-14.5-ha367084_42.conda"
+  },
+  "windows-x86_64/vc14_runtime-14.51.36247-habf1de7_42": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.51.36247-habf1de7_42.conda"
+  },
+  "windows-x86_64/vcomp14-14.51.36247-habf1de7_42": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/vcomp14-14.51.36247-habf1de7_42.conda"
+  },
+  "windows-x86_64/vs2015_runtime-14.51.36247-h633cb9f_42": {
+    "copied": [
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/vs2015_runtime-14.51.36247-h633cb9f_42.conda"
+  },
+  "windows-x86_64/zstd-1.5.7-h534d264_7": {
+    "copied": [
+      "licenses",
+      "recipe"
+    ],
+    "source_package_url": "https://conda.anaconda.org/conda-forge/win-64/zstd-1.5.7-h534d264_7.conda"
+  }
+}

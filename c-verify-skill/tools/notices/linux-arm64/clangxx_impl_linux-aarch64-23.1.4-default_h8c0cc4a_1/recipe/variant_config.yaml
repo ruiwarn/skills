@@ -1,0 +1,17 @@
+TARGET: aarch64-conda-linux-gnu
+TARGET_NO_VER: aarch64-conda-linux-gnu
+build_platform: linux-aarch64
+c_stdlib: sysroot
+c_stdlib_version: '2.17'
+channel_sources: conda-forge
+channel_targets: conda-forge main
+clang_23: 23.1.4 default_h807fe02_1
+clang_impl_linux_aarch64: 23.1.4 default_hdc023f8_1
+clang_scan_deps: 23.1.4 default_h01b09c7_1
+cxx_compiler: gxx
+cxx_compiler_version: '15'
+libxml2_devel: '2.15'
+target_platform: linux-aarch64
+variant: default
+zlib: '1'
+zstd: '1.5'

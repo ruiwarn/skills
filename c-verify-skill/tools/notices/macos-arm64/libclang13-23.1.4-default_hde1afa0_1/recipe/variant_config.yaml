@@ -1,0 +1,16 @@
+CONDA_BUILD_SYSROOT: /opt/conda-sdks/MacOSX11.0.sdk
+TARGET: arm64-apple-darwin20.0.0
+TARGET_NO_VER: arm64-apple-darwin
+build_platform: osx-arm64
+c_stdlib: macosx_deployment_target
+c_stdlib_version: '11.0'
+channel_sources: conda-forge
+channel_targets: conda-forge main
+cxx_compiler: clang_bootstrap
+cxx_compiler_version: '21'
+libclang_cpp23_1: 23.1.4 default_h8bbc02d_1
+libxml2_devel: '2.15'
+target_platform: osx-arm64
+variant: default
+zlib: '1'
+zstd: '1.5'

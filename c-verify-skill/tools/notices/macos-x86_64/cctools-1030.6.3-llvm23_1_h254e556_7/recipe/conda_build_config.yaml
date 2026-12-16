@@ -1,0 +1,45 @@
+CI: azure
+CONDA_BUILD_SYSROOT: /opt/conda-sdks/MacOSX11.0.sdk
+MACOSX_SDK_VERSION: '11.0'
+c_compiler: clang_bootstrap
+c_stdlib: macosx_deployment_target
+c_stdlib_version: '11.0'
+channel_sources: conda-forge
+channel_targets: conda-forge main
+cpu_optimization_target: nocona
+cran_mirror: https://cran.r-project.org
+cross_macos_machine: x86_64-apple-darwin13.4.0
+cross_platform: osx-64
+cxx_compiler: clang_bootstrap
+cxx_compiler_version: '21'
+extend_keys:
+- ignore_version
+- extend_keys
+- ignore_build_only_deps
+- pin_run_as_build
+fortran_compiler: gfortran
+ignore_build_only_deps:
+- python
+- numpy
+llvm_version: '23.1'
+lua: '5'
+macos_machine: x86_64-apple-darwin13.4.0
+numpy: '1.26'
+perl: 5.26.2
+pin_run_as_build:
+  python:
+    max_pin: x.x
+    min_pin: x.x
+  r-base:
+    max_pin: x.x
+    min_pin: x.x
+python: '3.14'
+r_base: '3.5'
+target_platform: osx-64
+zip_keys:
+- - cross_macos_machine
+  - cross_platform
+- - llvm_version
+  - channel_sources
+  - channel_targets
+zlib: '1'

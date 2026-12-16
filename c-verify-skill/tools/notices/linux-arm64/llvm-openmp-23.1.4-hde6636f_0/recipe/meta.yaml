@@ -1,0 +1,110 @@
+# This file created by conda-build 26.9.1
+# ------------------------------------------------
+
+package:
+  name: llvm-openmp
+  version: 23.1.4
+source:
+  url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-23.1.4.zip
+  sha256: 1033074747807458eb54aad341877db5838fac8d9f0392be543b50cef857d025
+  patches:
+    - patches/0001-don-t-build-z_Linux_asm.S-with-MSVC-ensure-__kmp_inv.patch
+build:
+  ignore_run_exports_from:
+    - gxx_linux-aarch64 15.*
+    - python *
+  run_exports:
+    strong:
+      - _openmp_mutex * *_llvm
+      - _openmp_mutex >=4.5
+      - llvm-openmp >=23.1.4
+  number: 0
+  string: hde6636f_0
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - binutils_impl_linux-aarch64 2.46.1 default_h5f4c503_103
+    - binutils_linux-aarch64 2.46.1 default_hf1166c9_103
+    - bzip2 1.0.8 h4777abc_10
+    - c-ares 1.34.9 h29ee22c_0
+    - ca-certificates 2026.10.19 hbd8a1cb_0
+    - cmake 4.4.4 hcbeb305_0
+    - gcc_impl_linux-aarch64 15.3.0 h543efd9_7
+    - gcc_linux-aarch64 15.3.0 h2b28b3f_2
+    - gxx_impl_linux-aarch64 15.3.0 hcb04d1e_7
+    - gxx_linux-aarch64 15.3.0 h239444a_2
+    - icu 78.3 py311h3512406_2
+    - kernel-headers_linux-aarch64 4.18.0 h05a177a_18
+    - keyutils 1.6.3 h5bc82ec_1
+    - krb5 1.22.2 h095d8e5_2
+    - ld_impl_linux-aarch64 2.46.1 default_h1979696_103
+    - libcurl 8.23.0 h86273da_0
+    - libedit 3.1.20260512 pl5321hc48eb74_0
+    - libev 4.33 h80f16a2_3
+    - libexpat 2.8.5 h4154aff_0
+    - libffi 3.7.0 hdaad0be_1
+    - libgcc 16.2.0 h205dda4_7
+    - libgcc-devel_linux-aarch64 15.3.0 h6e7e4e0_107
+    - libgomp 16.2.0 h8acb6b2_7
+    - liblzma 5.8.3 he30d5cf_1
+    - libmpdec 4.0.0 he30d5cf_2
+    - libnghttp2 1.68.1 ha4b982d_1
+    - libpsl 0.23.1 hb8431ed_1
+    - libsanitizer 15.3.0 he541324_7
+    - libsqlite 3.54.1 h399dd60_0
+    - libssh2 1.11.1 h7572e3e_1
+    - libstdcxx 16.2.0 hef695bb_7
+    - libstdcxx-devel_linux-aarch64 15.3.0 h0e8df58_107
+    - libuuid 2.42.4 hd6fdeab_0
+    - libuv 1.52.1 h80f16a2_1
+    - libzlib 1.3.2 hdc9db2a_3
+    - ncurses 6.6 h2b6f883_1
+    - openssl 3.6.5 he6ad1d5_0
+    - python 3.15.0 h0c7c799_101_cp315
+    - python_abi 3.15 9_cp315
+    - rhash 1.4.6 he30d5cf_2
+    - sysroot_linux-aarch64 2.17 h68829e0_18
+    - tk 8.6.13 noxft_hf03c496_4
+    - tzdata 2026c h151e31d_0
+    - zstd 1.5.7 h9d15635_7
+  run_constrained:
+    - intel-openmp <0.0a0
+    - openmp 23.1.4|23.1.4.*
+  run: []
+test:
+  requires:
+    - clang-22
+    - gxx_linux-aarch64 15.*
+  files:
+    - omp_hello.c
+  commands:
+    - test -f $PREFIX/include/omp.h
+    - test -f $PREFIX/lib/clang/22/include/omp.h
+    - test ! -f $PREFIX/include/omp_lib.mod
+    - test ! -f $PREFIX/include/omp_lib_kinds.mod
+    - test -f $PREFIX/lib/libomp.so
+    - export LNK="-L$PREFIX/lib -Wl,-rpath,$PREFIX/lib"
+    - export LNK="${LNK} -Wl,--allow-shlib-undefined"
+    - $PREFIX/bin/clang-22 -v -fopenmp -I$PREFIX/include $LNK omp_hello.c -o omp_hello
+    - ./omp_hello
+about:
+  home: http://openmp.llvm.org/
+  license: Apache-2.0 WITH LLVM-exception
+  license_file: openmp/LICENSE.TXT
+  summary: The OpenMP API supports multi-platform shared-memory parallel programming
+    in C/C++ and Fortran.
+  dev_url: https://github.com/llvm/llvm-project/
+extra:
+  recipe-maintainers:
+    - beckermr
+    - h-vetinari
+    - inducer
+    - isuruf
+    - jakirkham
+    - katietz
+    - yesimon
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_39560447941
+  remote_url: https://github.com/conda-forge/openmp-feedstock
+  sha: 423f01d8555189ac07b5f9a80b958dea0c42328c

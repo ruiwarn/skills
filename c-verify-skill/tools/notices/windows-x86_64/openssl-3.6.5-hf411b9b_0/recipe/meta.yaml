@@ -1,0 +1,74 @@
+# This file created by conda-build 26.9.0
+# ------------------------------------------------
+
+package:
+  name: openssl
+  version: 3.6.5
+source:
+  url: https://github.com/openssl/openssl/releases/download/openssl-3.6.5/openssl-3.6.5.tar.gz
+  sha256: a2157c2830efdec3788939b00c9b0638306d3f0bbb76dc4832ee503bb397df98
+build:
+  run_exports:
+    - openssl >=3.6.5,<4.0a0
+  number: 0
+  string: hf411b9b_0
+requirements:
+  build:
+    - _openmp_mutex 4.5 20_gnu
+    - libgcc 16.2.0 h110b43a_7
+    - libgomp 16.2.0 h8ee18e1_7
+    - libwinpthread 12.0.0.r4.gg4f2fc60ca h57928b3_10
+    - make 4.4.1 hba3369d_3
+    - perl 5.44.0 1_hfd05255_perl5
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+    - vs2022_win-64 19.44.35207 ha74f236_41
+    - vs_win-64 2022.14 ha74f236_41
+    - vswhere 3.1.7 h40126e0_1
+  run:
+    - ca-certificates
+    - ucrt >=10.0.20348.0
+    - vc >=14.3,<15
+    - vc14_runtime >=14.44.35208
+  host:
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 ha367084_41
+    - vc14_runtime 14.51.36247 habf1de7_41
+    - vcomp14 14.51.36247 habf1de7_41
+test:
+  requires:
+    - pkg-config
+    - ripgrep
+  commands:
+    - copy NUL checksum.txt
+    - '%LIBRARY_BIN%\openssl sha256 checksum.txt'
+    - if not exist "%SSL_CERT_FILE%" exit 1
+    - if not exist "%LIBRARY_INC%"\\openssl\\applink.c exit 1
+    - pkg-config --print-errors --exact-version "3.6.5" openssl
+    - type %CONDA_PREFIX%\etc\conda\activate.d\openssl_activate-win.sh | rg \r & if
+      ERRORLEVEL ==1 (exit 0) else (exit 1)
+    - type %CONDA_PREFIX%\etc\conda\deactivate.d\openssl_deactivate-win.sh | rg \r
+      & if ERRORLEVEL ==1 (exit 0) else (exit 1)
+about:
+  home: https://www.openssl.org/
+  license_file: LICENSE.txt
+  license: Apache-2.0
+  license_family: Apache
+  summary: OpenSSL is an open-source implementation of the SSL and TLS protocols
+  dev_url: https://github.com/openssl/openssl
+  doc_url: https://docs.openssl.org/master/
+extra:
+  recipe-maintainers:
+    - h-vetinari
+    - jakirkham
+    - msarahan
+    - ocefpaf
+    - pelson
+  feedstock-name: openssl
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_37184513589
+  remote_url: https://github.com/conda-forge/openssl-feedstock
+  sha: f0c4979996e075ca6fb7efbd6b65d4fe2cc1fe6f
